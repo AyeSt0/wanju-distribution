@@ -1,8 +1,8 @@
 version: 0.9.1
 files:
   - url: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.1/WanJuBot-0.9.1-setup.exe
-    sha512: Cun4ZmDYNymCdMPga9qFffhmEbffoBKZJSc7CDFUxeFlqmXSmzDKlUMEfyXQUjx/TPKrU0/GHX9WWt44s+OOJA==
-    size: 273209501
+    sha512: XKicW9ggn8M/yuU1eTjdKxwBDbgJfXejl7NTHVBfEgKmjnjIWODP+HMyEI5gGX5IlYRc+1jLKWzmdUSfA8NpJg==
+    size: 273209864
 path: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.1/WanJuBot-0.9.1-setup.exe
-sha512: Cun4ZmDYNymCdMPga9qFffhmEbffoBKZJSc7CDFUxeFlqmXSmzDKlUMEfyXQUjx/TPKrU0/GHX9WWt44s+OOJA==
-releaseDate: '2026-11-29T19:45:27.854Z'
+sha512: XKicW9ggn8M/yuU1eTjdKxwBDbgJfXejl7NTHVBfEgKmjnjIWODP+HMyEI5gGX5IlYRc+1jLKWzmdUSfA8NpJg==
+releaseDate: '2026-11-29T20:11:39.193Z'
