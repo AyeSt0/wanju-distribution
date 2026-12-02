@@ -1,8 +1,8 @@
-version: 0.9.1
+version: 0.9.4
 files:
-  - url: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.1/WanJuCut-0.9.1-setup.exe
-    sha512: R7q9bVyiM99SDtSEIHPQPqZ8ldAODKf7cdCmN6vFfXkeK7m9QfxqZfqZu9aKbCKW7cM63DhW9NStqQ4D4GTKAw==
-    size: 367841613
-path: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.1/WanJuCut-0.9.1-setup.exe
-sha512: R7q9bVyiM99SDtSEIHPQPqZ8ldAODKf7cdCmN6vFfXkeK7m9QfxqZfqZu9aKbCKW7cM63DhW9NStqQ4D4GTKAw==
-releaseDate: '2026-11-29T17:55:42.276Z'
+  - url: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.5/WanJu-Cut-Setup-0.9.4-x64.exe
+    sha512: a0pSg9O/3evhld0x/EqC6UBM4T705gqVdmX6vgOVuwLZWQDNyKRajxw+nYoCi5t1D/9OzIHIh65gEazA4QOHmg==
+    size: 456612573
+path: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.5/WanJu-Cut-Setup-0.9.4-x64.exe
+sha512: a0pSg9O/3evhld0x/EqC6UBM4T705gqVdmX6vgOVuwLZWQDNyKRajxw+nYoCi5t1D/9OzIHIh65gEazA4QOHmg==
+releaseDate: '2026-12-02T13:54:03.591Z'
