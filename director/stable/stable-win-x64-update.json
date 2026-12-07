@@ -1,1 +1,13 @@
-{"schemaVersion":1,"identifier":"com.wanjudirector.app","channel":"stable","version":"0.9.5","hash":"6cjqxonlhf6a","platform":"win","arch":"x64","artifact":{"file":"stable-win-x64-wanju-director.tar.zst"}}
+{
+  "schemaVersion": 1,
+  "identifier": "com.wanjudirector.app",
+  "channel": "stable",
+  "version": "1.0.0",
+  "hash": "13m6985y63gkp",
+  "platform": "win",
+  "arch": "x64",
+  "artifact": {
+    "file": "stable-win-x64-wanju-director.tar.zst"
+  },
+  "releaseNotes": "## v1.0.0 正式版（2026-12-07）\n\n- **苹果同款无极液态玻璃滑块**：外观设置新增「透明 ↔ 色调」0–100% 连续调节与实时预览卡，搭配真实边缘光学折射，严守画布与 3D 视口零模糊。\n- **多第三方供应商与三端同步**：文本与媒体模型全面支持添加多个中转站及同站多密钥，支持三端模型同步中心与共享用量统计。\n- **Windows 更新原生悬浮浮层**：自动更新期间呈现居中品牌进度浮层并自动衔接新版启动。\n- **Android 客户端 v1.0.0 同步升级**：全新自适应品牌图标、低内存机型渲染优化与低内存安全模式、移动端新手引导全面适配。"
+}

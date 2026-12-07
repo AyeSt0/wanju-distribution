@@ -1,8 +1,19 @@
-version: 0.9.4
+version: 1.0.0
 files:
-  - url: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.5/WanJu-Cut-Setup-0.9.4-x64.exe
-    sha512: a0pSg9O/3evhld0x/EqC6UBM4T705gqVdmX6vgOVuwLZWQDNyKRajxw+nYoCi5t1D/9OzIHIh65gEazA4QOHmg==
-    size: 456612573
-path: https://github.com/AyeSt0/wanju-distribution/releases/download/v0.9.5/WanJu-Cut-Setup-0.9.4-x64.exe
-sha512: a0pSg9O/3evhld0x/EqC6UBM4T705gqVdmX6vgOVuwLZWQDNyKRajxw+nYoCi5t1D/9OzIHIh65gEazA4QOHmg==
-releaseDate: '2026-12-02T13:54:03.591Z'
+  - url: WanJu-Cut-Setup-1.0.0-x64.exe
+    sha512: m6h4FKO2MPrQrgKeHKJU+WJX5R/hbFMJYCDwk6vgQOMZgbM0KE2NLbNU/vMvDnMRIKugrvI1ytGyhXO9EfXmPw==
+    size: 381374976
+path: WanJu-Cut-Setup-1.0.0-x64.exe
+sha512: m6h4FKO2MPrQrgKeHKJU+WJX5R/hbFMJYCDwk6vgQOMZgbM0KE2NLbNU/vMvDnMRIKugrvI1ytGyhXO9EfXmPw==
+releaseDate: '2026-12-07T13:47:33.491Z'
+releaseNotes: |
+  ### 新功能
+  - 玩剧剪辑 1.0.0 正式版发布：设置中心全面升级「顶部吸顶横向子标签」与实时滚动高亮联动，在常规与外观、模型与算力、玩剧工程与协同、本端专属设置与关于与更新内一键秒切子模块并平滑回顶。
+  - 新增「三端共享用量统计」与「三端模型同步中心」：支持按本端或三端汇总（助理 · 导演 · 剪辑）查看调用次数、Token 与音视频产出并设预算预警与按端清空；跨端同步遇到同址异密或地址差异时绝不静默覆盖，支持并排差异高亮、双侧独立测试连接与四选一显式决策。
+  - 新增 4 场景渐进式聚光灯新手引导（首页项目舞台、时间线与包装、模型与算力、导演分镜联动）：自动避让开屏与授权弹窗不抢弹，支持一键「不再自动提示」、本页「?」重播及设置内统一管理与重置。
+
+  ### 优化改进
+  - 「对话模型与 API Key」表单置顶呈现并新增独立「测试连接」（填写 API 地址与密钥后即可先测通接口与发现模型数，无需先填模型 ID）及折叠式「高级：自定义请求头」；统一阿里云百炼、火山方舟、豆包语音、小米 MiMo 等内置媒体服务中文名；全面升级原生授权核心组件与打包态安全防护。
+
+  ### 问题修复
+  - 修复 1280×800 吸顶子导航防撞关闭按钮与深色液态玻璃色差接缝、滚动触底高亮末项、同步中心已对齐项防重复保留、0 项目首启聚光灯引导气泡防视口裁切，以及编辑器内重播首页引导提示等全部实测细节问题。
