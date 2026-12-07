@@ -1,19 +1,17 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: WanJu-Cut-Setup-1.0.0-x64.exe
-    sha512: m6h4FKO2MPrQrgKeHKJU+WJX5R/hbFMJYCDwk6vgQOMZgbM0KE2NLbNU/vMvDnMRIKugrvI1ytGyhXO9EfXmPw==
-    size: 381374976
-path: WanJu-Cut-Setup-1.0.0-x64.exe
-sha512: m6h4FKO2MPrQrgKeHKJU+WJX5R/hbFMJYCDwk6vgQOMZgbM0KE2NLbNU/vMvDnMRIKugrvI1ytGyhXO9EfXmPw==
-releaseDate: '2026-12-07T13:47:33.491Z'
+  - url: WanJu-Cut-Setup-1.0.1-x64.exe
+    sha512: c6Ys//zFdQfPKzL/lt2tDKbKwMoQnKw6behFaC+3Km0hZw7I7N+ZklHTIvcD4COaPq1L+YGYGuyLfW1kSN+ZyA==
+    size: 382039102
+path: WanJu-Cut-Setup-1.0.1-x64.exe
+sha512: c6Ys//zFdQfPKzL/lt2tDKbKwMoQnKw6behFaC+3Km0hZw7I7N+ZklHTIvcD4COaPq1L+YGYGuyLfW1kSN+ZyA==
+releaseDate: '2026-12-07T15:35:12.562Z'
 releaseNotes: |
   ### 新功能
-  - 玩剧剪辑 1.0.0 正式版发布：设置中心全面升级「顶部吸顶横向子标签」与实时滚动高亮联动，在常规与外观、模型与算力、玩剧工程与协同、本端专属设置与关于与更新内一键秒切子模块并平滑回顶。
-  - 新增「三端共享用量统计」与「三端模型同步中心」：支持按本端或三端汇总（助理 · 导演 · 剪辑）查看调用次数、Token 与音视频产出并设预算预警与按端清空；跨端同步遇到同址异密或地址差异时绝不静默覆盖，支持并排差异高亮、双侧独立测试连接与四选一显式决策。
-  - 新增 4 场景渐进式聚光灯新手引导（首页项目舞台、时间线与包装、模型与算力、导演分镜联动）：自动避让开屏与授权弹窗不抢弹，支持一键「不再自动提示」、本页「?」重播及设置内统一管理与重置。
+  - 全窗口双区液态玻璃曲面折射引擎：启用 Chromium objectBoundingBox 光学映射，弹窗与浮层四周 5.5% 曲面玻璃边缘呈现真实光学弯曲与微棱镜色散，同时严守预览监看与时间线零模糊。
 
   ### 优化改进
-  - 「对话模型与 API Key」表单置顶呈现并新增独立「测试连接」（填写 API 地址与密钥后即可先测通接口与发现模型数，无需先填模型 ID）及折叠式「高级：自定义请求头」；统一阿里云百炼、火山方舟、豆包语音、小米 MiMo 等内置媒体服务中文名；全面升级原生授权核心组件与打包态安全防护。
+  - 设置页与浮层弹窗中心自动加深柔和景深虚化，搭配半透明径向护眼底色，在 0% 透明档下也能杜绝背景文字干扰选项阅读。
 
   ### 问题修复
-  - 修复 1280×800 吸顶子导航防撞关闭按钮与深色液态玻璃色差接缝、滚动触底高亮末项、同步中心已对齐项防重复保留、0 项目首启聚光灯引导气泡防视口裁切，以及编辑器内重播首页引导提示等全部实测细节问题。
+  - 聚光灯新手引导气泡底栏升级为双行自适应排版，彻底解决多步骤引导时「下一步」按钮溢出弹窗右边界的问题。
