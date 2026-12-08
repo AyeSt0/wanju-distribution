@@ -1,12 +1,13 @@
-version: 1.0.1
+version: 1.1.0
 files:
-  - url: WanJuBot-1.0.1-win-x64-Setup.exe
-    sha512: P5/Huyuh7LkW2WoljnlqgUJEMMYeFNTBsAE2NO4uRE4yJ9190kZGaH7FvW48i1qw+oe4o8bz8EnBJLTiYDA/Ag==
-    size: 292934604
-path: WanJuBot-1.0.1-win-x64-Setup.exe
-sha512: P5/Huyuh7LkW2WoljnlqgUJEMMYeFNTBsAE2NO4uRE4yJ9190kZGaH7FvW48i1qw+oe4o8bz8EnBJLTiYDA/Ag==
-releaseDate: '2026-12-07T15:33:34.005Z'
+  - url: WanJuBot-1.1.0-win-x64-Setup.exe
+    sha512: HObMrbnkzljFUHkMAnth7KTKqg4f4uHbSzaFqNNWpFXX9H6bUzqAJ5ulIAKSoE7c3mIpeHE8Z9X7cGwijUyNNA==
+    size: 292990582
+path: WanJuBot-1.1.0-win-x64-Setup.exe
+sha512: HObMrbnkzljFUHkMAnth7KTKqg4f4uHbSzaFqNNWpFXX9H6bUzqAJ5ulIAKSoE7c3mIpeHE8Z9X7cGwijUyNNA==
+releaseDate: '2026-12-08T17:06:00.053Z'
 releaseNotes: |
-  ### 液态玻璃真实曲面边缘折射与引导排版精修
-  - **全窗口双区液态玻璃光学引擎**：修复 Chromium 滤镜坐标系映射偏差，为所有弹窗、设置面板与卡片启用 `objectBoundingBox` 双区光学折射——中心区采用柔和景深虚化确保选项清晰易读不透乱，四周 5.5% 曲面玻璃边缘呈现真实光学弯曲与微棱镜色散，同时保留悬浮胶囊的饱满液态弯曲质感。
-  - **聚光灯新手引导防越界双行排版**：将引导气泡底部重构为「进度圆点与跳过项 / 上一步与下一步」双行自适应布局，彻底解决多步引导按钮右侧溢出气泡边框的问题。
+  ### 工业级实战协议库上线与全量专家深度跨端蒸馏
+  - **工业级实战协议库（4 套）上线**：在 AI 专家库与大师群聊会诊界面新增可折叠协议库（工业化竖屏短剧全链路制片手册 / 爆款参考片 1:1 物理拆解复刻模板 / 实景门店与品牌 4K 商业片全链路模板 / 影视创作阶段闸门与质量体检模板），支持护栏预览、完整模板弹窗、一键复制 Markdown 与一键预选关联专家开启大师会诊。
+  - **全量 16 位 AI 专家深度跨端蒸馏**：吸收玩剧导演 18 项影视与短剧硬核方法论（删除测试、留存五问、V5 3D 白模预演、FACS 2–3 拍防僵脸、Google Flow / MiniMax H3 / Seedance 2.5 三模型实测路由矩阵与 8 文件国际母版标准）。
+  - **商用音乐版权避坑五铁律**：在声音指导、商业 TVC、竖屏短剧与后期剪辑专家及商业协议中内置 4 类合法商用音源白名单、5 类高危版权禁令与 AI 视频零背景音乐隔离守则。
