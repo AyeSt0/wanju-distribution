@@ -1,13 +1,12 @@
-version: 1.1.0
+version: 1.1.1
 files:
-  - url: WanJu-Cut-Setup-1.1.0-x64.exe
-    sha512: p4+JXzlNszYfTk2tJvRuPB+H7TFyi4IgM9Yefe7bVo+VZM4evjB1kovjZ/dzYoT9Tu/TuVsZ5UxhIdQwMbE3JQ==
-    size: 382092246
-path: WanJu-Cut-Setup-1.1.0-x64.exe
-sha512: p4+JXzlNszYfTk2tJvRuPB+H7TFyi4IgM9Yefe7bVo+VZM4evjB1kovjZ/dzYoT9Tu/TuVsZ5UxhIdQwMbE3JQ==
-releaseDate: '2026-12-08T17:07:27.312Z'
+  - url: WanJu-Cut-Setup-1.1.1-x64.exe
+    sha512: 86ScoeIXBbOwFpRW6sFtd4M0tWdQVNtCp30uXbXfgn2lc7eINBzHN3XnccEWJv6k9GVMcgZDL/ey3ilqhxuRqg==
+    size: 382097205
+path: WanJu-Cut-Setup-1.1.1-x64.exe
+sha512: 86ScoeIXBbOwFpRW6sFtd4M0tWdQVNtCp30uXbXfgn2lc7eINBzHN3XnccEWJv6k9GVMcgZDL/ey3ilqhxuRqg==
+releaseDate: '2026-12-09T11:23:48.361Z'
 releaseNotes: |
-  ### 新功能
-  - 实景 4K 商业 TVC 包装与零版权 BGM 引擎：导出中心新增「商业 4K 包装与零版权 BGM」面板，支持 6 大商业排版流派、4K 电影母版（禁用二次锐化防噪点爆炸 / CRF 15 / H.264 5.2 / 原始帧率直通）、6 种纯本地 48kHz 零版权氛围配乐一键合成及导出后全片视觉 QA 审片条。
-  - 工业化竖屏短剧后期工艺与母版质检：导出中心新增「工业短剧后期工艺与母版质检」面板，提供 3 档定量 YUV 短剧调色滤镜、3 类题材平均镜长（ASL）目标、9:16 移动端安全区（1080×1920 / 底部 370px 安全边距）与 6 款 SIL OFL 1.1 商用安全字体审计、字幕逐条体检及 24.000fps 整数帧 / 0.00s 黑尾 / EBU R128 / 8 文件国际发行母版质检。
-  - 商用音乐版权避坑与安全审计：新增 4 类合法商用音源白名单与 7 类高危版权雷区（Suno/Udio 免费版、剪映/抖音热歌跨平台、CC-BY-NC/ND、个人版曲库、AI 视频混入 BGM 等）一键体检，支持直接生成零版权 48kHz 替代 WAV 落盘当前项目目录。
+  ### 问题修复
+  - 应用内自动更新与覆盖升级防误拦：将更新进度浮窗组件纳入安装目录安全白名单并在旧版卸载前自动预清理，彻底修复更新时被误报安装目录含非应用文件而中断的问题。
+  - 三端模型同步直通 AI 对话面板：从玩剧助理或玩剧导演同步过来的共享对话模型将自动同步至玩剧剪辑 AI 聊天面板的自有 API Key 列表并即时启用，自动规范模型名并过滤纯出图/视频模型，同步后即可直接开聊。
