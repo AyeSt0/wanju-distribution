@@ -1,8 +1,15 @@
-version: 0.9.0
+version: 1.1.2
 files:
-  - url: WanJuCut-0.9.0-setup.exe
-    sha512: 2sYT+nu0FuZWiALIQckez9V9Xl7NSKRQ4ZWG6+Jrpw75QWvdr7rX80q7xVLFDx7qviQujG6eTTAmjVLvmyA9VA==
-    size: 366499877
-path: WanJuCut-0.9.0-setup.exe
-sha512: 2sYT+nu0FuZWiALIQckez9V9Xl7NSKRQ4ZWG6+Jrpw75QWvdr7rX80q7xVLFDx7qviQujG6eTTAmjVLvmyA9VA==
-releaseDate: '2026-11-29T13:33:19.374Z'
+  - url: WanJu-Cut-Setup-1.1.2-x64.exe
+    sha512: shO7B+Y4rOcBqZdoH/LNk778jw3PJzss2TYbfKV26WYXDhZzpxPjB92T2Lcu2p3hCd1iKLYlzDOYvOICJz8ojQ==
+    size: 382101635
+path: WanJu-Cut-Setup-1.1.2-x64.exe
+sha512: shO7B+Y4rOcBqZdoH/LNk778jw3PJzss2TYbfKV26WYXDhZzpxPjB92T2Lcu2p3hCd1iKLYlzDOYvOICJz8ojQ==
+releaseDate: '2026-12-09T17:01:28.229Z'
+releaseNotes: |
+  ### 优化改进
+  - 三端模型同步与导出稳定性增强：支持火山方舟/豆包、Gemini 与兼容接口自动同步并即时刷新对话面板，记录手动删除模型防止复活；修复切换国内平台预设残留 4K 商业交付模式、60fps 光流冗余补帧及升级检测旧版进程误判。
+
+  ### 问题修复
+  - 三端推送自动聚焦并直开工程：接收来自玩剧导演或玩剧助理的在线分镜交付、工程同步与一键快启请求后，玩剧剪辑自动置顶窗口并直接打开新工程时间线，彻底解决「已推送但剪辑端仍停在 0 个项目页」的问题。
+  - 纯文本对话模型零报错兼容：为 DeepSeek 等纯文本模型自动剥离图片附件并在服务端返回视觉格式拒绝时自动降级重试，避免整个对话线程卡死；将缺失外部 CLI、超时与上下文超限等报错全面中文化。

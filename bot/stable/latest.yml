@@ -1,13 +1,13 @@
-version: 1.1.0
+version: 1.1.1
 files:
-  - url: WanJuBot-1.1.0-win-x64-Setup.exe
-    sha512: HObMrbnkzljFUHkMAnth7KTKqg4f4uHbSzaFqNNWpFXX9H6bUzqAJ5ulIAKSoE7c3mIpeHE8Z9X7cGwijUyNNA==
-    size: 292990582
-path: WanJuBot-1.1.0-win-x64-Setup.exe
-sha512: HObMrbnkzljFUHkMAnth7KTKqg4f4uHbSzaFqNNWpFXX9H6bUzqAJ5ulIAKSoE7c3mIpeHE8Z9X7cGwijUyNNA==
-releaseDate: '2026-12-08T17:06:00.053Z'
+  - url: WanJuBot-1.1.1-win-x64-Setup.exe
+    sha512: sgj1VQ+ZdiDePlY4SyYnPwr7ZulQFG/FTWVpv/Cvdmlsw3o2JhNgbzboTwOedz5o+e+2PbjNBRvJP/IrWSQ+8A==
+    size: 293024824
+path: WanJuBot-1.1.1-win-x64-Setup.exe
+sha512: sgj1VQ+ZdiDePlY4SyYnPwr7ZulQFG/FTWVpv/Cvdmlsw3o2JhNgbzboTwOedz5o+e+2PbjNBRvJP/IrWSQ+8A==
+releaseDate: '2026-12-09T16:43:58.737Z'
 releaseNotes: |
-  ### 工业级实战协议库上线与全量专家深度跨端蒸馏
-  - **工业级实战协议库（4 套）上线**：在 AI 专家库与大师群聊会诊界面新增可折叠协议库（工业化竖屏短剧全链路制片手册 / 爆款参考片 1:1 物理拆解复刻模板 / 实景门店与品牌 4K 商业片全链路模板 / 影视创作阶段闸门与质量体检模板），支持护栏预览、完整模板弹窗、一键复制 Markdown 与一键预选关联专家开启大师会诊。
-  - **全量 16 位 AI 专家深度跨端蒸馏**：吸收玩剧导演 18 项影视与短剧硬核方法论（删除测试、留存五问、V5 3D 白模预演、FACS 2–3 拍防僵脸、Google Flow / MiniMax H3 / Seedance 2.5 三模型实测路由矩阵与 8 文件国际母版标准）。
-  - **商用音乐版权避坑五铁律**：在声音指导、商业 TVC、竖屏短剧与后期剪辑专家及商业协议中内置 4 类合法商用音源白名单、5 类高危版权禁令与 AI 视频零背景音乐隔离守则。
+  ### 多集短剧防上下文失控、旗舰工作流专家与三端互通全面加固
+  - **多集自动化产出防上下文失控**：为全部云端对话模型（DeepSeek / 通义千问 / 豆包 / Kimi / GLM / Claude / GPT / Gemini）启用主动上下文窗口管理与 48K 滚动压缩预算；自动识别国产模型与中转站上下文超限响应，并在压缩旧对话时提炼「前序工作连续性摘要」（保留人物、分集编号与已写入文件路径），彻底解决自动化写到第 6 集前后失控或丢失前情的问题。
+  - **新增 3 位旗舰工作流组合专家**：在「AI 专家库 → 短剧与剪辑」首位新增 **短剧总导演**（内置防第 6 集失控分集落盘账本协议 + 60–135s 四拍微集 + V5 白模预演 + 商用音乐五铁律 + 三端交接）与 **爆款复刻导演**，并在「影视与广告」新增 **实景4K商业片总控**。
+  - **三端跨端互通与共享模型同步修复**：放行玩剧助理向玩剧导演（`import-script`）与玩剧剪辑（`import-handoff` / `quick-start`）的合法本地深链唤起；修复跨端拉取内置供应商配置不持久化、导出模型前缀残留与纯媒体模型混入对话列表等问题；补齐知识库非破坏性写入、自定义 Anthropic 协议探活、静默更新前台 UAC 提示与退出时自动清理内置 ADB 服务。
