@@ -1,13 +1,13 @@
-version: 1.1.3
+version: 1.1.4
 files:
-  - url: WanJu-Cut-Setup-1.1.3-x64.exe
-    sha512: GLjWg5c9tFS0jt/71ebNXuHQ6Ed1qv/NgCtFmU9+uqItIDvEe3L7WxufaCP81nYhiOavYmk2yoUVrWQ/nzoEBQ==
-    size: 382107635
-path: WanJu-Cut-Setup-1.1.3-x64.exe
-sha512: GLjWg5c9tFS0jt/71ebNXuHQ6Ed1qv/NgCtFmU9+uqItIDvEe3L7WxufaCP81nYhiOavYmk2yoUVrWQ/nzoEBQ==
-releaseDate: '2026-12-13T14:20:19.103Z'
+  - url: WanJu-Cut-Setup-1.1.4-x64.exe
+    sha512: v4I40m+HpdE7y06j8uvil9yzEeeFaJfOdliuAOHKupbX7/IU+n8yCNATRkYmtgD2GJPW2RAUA9PE0Txq+iPYvg==
+    size: 382109228
+path: WanJu-Cut-Setup-1.1.4-x64.exe
+sha512: v4I40m+HpdE7y06j8uvil9yzEeeFaJfOdliuAOHKupbX7/IU+n8yCNATRkYmtgD2GJPW2RAUA9PE0Txq+iPYvg==
+releaseDate: '2026-12-13T16:01:34.402Z'
 releaseNotes: |
   ### 问题修复
-  - 光流 60fps 导出真正保持 60 帧输出：拆分输入采集与输出帧率并绕过直通，修复 24/30fps 源开启光流 60fps 导出后被降回低帧率的问题。
-  - Windows 托盘常驻一键优雅退出升级：修复开启关闭到托盘时安装器请求应用正常退出空等 25 秒失败的死锁问题，覆盖升级与卸载更顺畅。
-  - 三端推送快启与纯文本模型完善：修复快启丢弃提示词、冷启丢单、深链重复建工程及隐藏首页抢占深链；设置页手动添加与测试纯文本自有模型不再被图片探针拦截，同步不再强行重开已关闭代理并补全 Gemini 端点规范化。
+  - 零复制玩剧工程素材全链路打通：修复零复制分镜素材在实时预览、视频/封面渲染、剪映/NLE 导出与波形混音中的 404/路径拦截问题，并修复跨端粗剪工具传入字幕预设崩溃。
+  - 渲染中断与封面合成稳定性增强：中止导出或更新重启时彻底清理 Chromium 与 FFmpeg 进程树避免锁目录；封面合成补全管道异常防护、硬件 HEVC 回退与原子重命名。
+  - NLE 分轨音频与静音混音修复：分轨导出完整保留音量关键帧与 BGM 闪避并支持取消，同时修复空/越界倒放轨导致混音报错的问题。
