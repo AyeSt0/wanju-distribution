@@ -1,13 +1,15 @@
-version: 1.1.7
+version: 1.2.0
 files:
-  - url: WanJu-Cut-Setup-1.1.7-x64.exe
-    sha512: jGBCDZdE5+hSN7zqm5Y4FyC0pIOnubmmkz21USH+98Un18gI/un2BVv3+TM7AjxjqADLNvKtyghMaem39QtOHw==
-    size: 382158590
-path: WanJu-Cut-Setup-1.1.7-x64.exe
-sha512: jGBCDZdE5+hSN7zqm5Y4FyC0pIOnubmmkz21USH+98Un18gI/un2BVv3+TM7AjxjqADLNvKtyghMaem39QtOHw==
-releaseDate: '2026-12-13T19:16:57.028Z'
+  - url: WanJu-Cut-Setup-1.2.0-x64.exe
+    sha512: BUYYdGab0nuHi1ONNEH4aA3AkSwtGPGh2YLH5/XCQE56u2VI6ZdDhHZkjglDK8AV0UnObM64TZvicw4DB6MF7g==
+    size: 381604423
+path: WanJu-Cut-Setup-1.2.0-x64.exe
+sha512: BUYYdGab0nuHi1ONNEH4aA3AkSwtGPGh2YLH5/XCQE56u2VI6ZdDhHZkjglDK8AV0UnObM64TZvicw4DB6MF7g==
+releaseDate: '2026-12-13T20:21:32.892Z'
 releaseNotes: |
+  ### 新功能
+  - 正式接入 Rust 阶段 1 wanju-core 强类型共享底座：.wjproject 路径安全围栏、1 MiB 分块哈希、跨进程原子写入、.wjshot 归并与用量账本三端统一由 Rust 原生核心接管。
+
   ### 问题修复
-  - 彻底修复应用退出与自动更新时遗留 ffmpeg 与无头浏览器孤儿进程导致 Windows 更新/卸载被占用拦截的问题。
-  - 修复异常变速参数（speed <= 0）触发死循环导致引擎内存溢出崩溃，补齐混音与导出变速边界校验。
-  - 安全边界全面加固：为工程技能封面/图标补齐符号链接越界拦截，收紧代理密钥对社区源与宿主目录导入/重链的权限控制，同步升级加固版原生授权核心。
+  - 修复不可信工程历史树路径穿越与符号链接写删风险、无头浏览器页面片段默认离线防 SSRF，补齐远程技能与撤销回退全链路符号链接拦截。
+  - 修复奇数分辨率视频在转码、调色与裁剪时触发 yuv420p 编码崩溃，修复重命名或移动 .vtt 字幕文件及目录后时间线字幕断链。

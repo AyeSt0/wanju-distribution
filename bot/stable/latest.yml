@@ -1,13 +1,15 @@
-version: 1.1.6
+version: 1.2.0
 files:
-  - url: WanJuBot-1.1.6-win-x64-Setup.exe
-    sha512: bDBCGIjz9nHZ+G8aVJG8Sh626jJn6oNNwQtARFOht+DyyJHbm0dilXmj+AwacIl8h/i1m3DbZ4hsiZ8yzHftmQ==
-    size: 293092724
-path: WanJuBot-1.1.6-win-x64-Setup.exe
-sha512: bDBCGIjz9nHZ+G8aVJG8Sh626jJn6oNNwQtARFOht+DyyJHbm0dilXmj+AwacIl8h/i1m3DbZ4hsiZ8yzHftmQ==
-releaseDate: '2026-12-13T19:11:07.339Z'
+  - url: WanJuBot-1.2.0-win-x64-Setup.exe
+    sha512: OnwJpfQWOSlyZf+rY0Sp0PUMebhlrvtJDzS2O6EksMoY6Mb5JYx6ChzCd9tLEW72Tp+1Ay5sLrd87qASQ+Azow==
+    size: 293182535
+path: WanJuBot-1.2.0-win-x64-Setup.exe
+sha512: OnwJpfQWOSlyZf+rY0Sp0PUMebhlrvtJDzS2O6EksMoY6Mb5JYx6ChzCd9tLEW72Tp+1Ay5sLrd87qASQ+Azow==
+releaseDate: '2026-12-13T20:22:24.869Z'
 releaseNotes: |
-  ### 第 6 轮深度安全与兼容性加固：DuckDB 沙箱、局域网移动桥白名单与中文路径浏览器修复
-  - **DuckDB 数据工具全面沙箱化**：`data_load` 严格收口至当前会话允许目录并拒绝符号链接越界、敏感配置/内部 SQLite 数据库（如 `messages.db`/`config.json`/`wj-license.json`）与私网/环回地址 SSRF；`data_sql` 新增词法与 DuckDB 原生 AST 双层锁定，仅允许查询已加载工作表，杜绝 `read_text`/`glob`/文件路径扫描越权读盘。
-  - **局域网移动 Web 桥最小权限与授权防线收口**：移动 Web 桥由黑名单改为严格默认拒绝白名单，且所有代理请求在认证层强制降权为非管理员客户端，彻底封堵局域网会话直调 `/api/mcp/servers`、工作区备份/清空或 VNC 接口；补齐 Bot API（含 `/hooks/api/bots/:id/messages`）、`bursts/:id/retry`、`setup-request` 与 `data/run` 授权门禁；`GET /api/wj-license` 纳入本机桌面鉴权并对密钥脱敏、隐藏 `leaseToken`。
-  - **中文用户名 Windows 浏览器启动修复 & 原生授权核同步**：`chrome-launcher.cmd` 写入 `chcp 65001 >nul` 并恢复 Windows 启动校验，修复中文 Windows 用户目录下拉起 Chrome 必败的问题；同步升级加固版原生授权核心（Unix `0600` 密钥权限与非 NTFS 硬链接回退）。
+  ### 里程碑版本：Rust 阶段 1 `wanju-core` 强类型共享底座正式接入 & 第 7/8 轮全栈安全收敛清零
+  - **正式接入 Rust 阶段 1 `wanju-core` 强类型共享底座**：与玩剧导演、玩剧剪辑共享同一份加固版原生 Rust 核心，`.wjproject` 路径边界防穿越/防符号链接/防保留设备名校验、1 MiB 分块流式 SHA-256 与元数据缓存、跨进程 RAII 锁原子 JSON 写入、三端共享用量账本 `usage-ledger.jsonl` 与成片清单规范化全面由 Rust 强类型引擎接管（非 Windows/开发态保持无感 JS 回退）。
+  - **第 7 轮高危权限与授权防线彻底收口（第 8 轮全仓复审 0 P0 / 0 P1）**：
+    - 将 `GET /api/mobile-web/status`、`GET /api/domestic-connectors*`、`GET /api/mcp/servers` 与 `GET /api/setup-import*` 纳入本机桌面鉴权，并在日志脱敏中同步擦除国内连接器 Webhook 令牌，杜绝本机未授权进程/Bot Shell 窃取配对码或连接器凭据；
+    - 彻底修复移动 Web 桥在 `bot-patch`/`bots-create`/`channels` 路由中的权限降权绕过，远端手机会话统一受 `fromPairedDevice` 与最小作用域约束，严禁修改审批模式为全放行或指向任意宿主工作目录；
+    - 补齐打包正式版中定时任务（`RoutineManager`）与 `/api/webhooks*` 入口在注销/缺失本地授权时的 Fail-Closed 门禁；收紧 `wanjuSuiteLinkUrl` 拒绝未编码引号及非法 `import-script?file=` 路径参数。
