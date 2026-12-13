@@ -1,15 +1,17 @@
-version: 1.2.0
+version: 1.2.1
 files:
-  - url: WanJuBot-1.2.0-win-x64-Setup.exe
-    sha512: OnwJpfQWOSlyZf+rY0Sp0PUMebhlrvtJDzS2O6EksMoY6Mb5JYx6ChzCd9tLEW72Tp+1Ay5sLrd87qASQ+Azow==
-    size: 293182535
-path: WanJuBot-1.2.0-win-x64-Setup.exe
-sha512: OnwJpfQWOSlyZf+rY0Sp0PUMebhlrvtJDzS2O6EksMoY6Mb5JYx6ChzCd9tLEW72Tp+1Ay5sLrd87qASQ+Azow==
-releaseDate: '2026-12-13T20:22:24.869Z'
+  - url: WanJuBot-1.2.1-win-x64-Setup.exe
+    sha512: vOlwHPOHI4qNKpKroRRCuwAhCQd/MjRl/Ux5RjUkENT0wYKb4tkstTiRur0s9hjfzWA8kI3QXmFoZ4Eb8jTBRQ==
+    size: 293215758
+path: WanJuBot-1.2.1-win-x64-Setup.exe
+sha512: vOlwHPOHI4qNKpKroRRCuwAhCQd/MjRl/Ux5RjUkENT0wYKb4tkstTiRur0s9hjfzWA8kI3QXmFoZ4Eb8jTBRQ==
+releaseDate: '2026-12-13T21:30:26.366Z'
 releaseNotes: |
-  ### 里程碑版本：Rust 阶段 1 `wanju-core` 强类型共享底座正式接入 & 第 7/8 轮全栈安全收敛清零
-  - **正式接入 Rust 阶段 1 `wanju-core` 强类型共享底座**：与玩剧导演、玩剧剪辑共享同一份加固版原生 Rust 核心，`.wjproject` 路径边界防穿越/防符号链接/防保留设备名校验、1 MiB 分块流式 SHA-256 与元数据缓存、跨进程 RAII 锁原子 JSON 写入、三端共享用量账本 `usage-ledger.jsonl` 与成片清单规范化全面由 Rust 强类型引擎接管（非 Windows/开发态保持无感 JS 回退）。
-  - **第 7 轮高危权限与授权防线彻底收口（第 8 轮全仓复审 0 P0 / 0 P1）**：
-    - 将 `GET /api/mobile-web/status`、`GET /api/domestic-connectors*`、`GET /api/mcp/servers` 与 `GET /api/setup-import*` 纳入本机桌面鉴权，并在日志脱敏中同步擦除国内连接器 Webhook 令牌，杜绝本机未授权进程/Bot Shell 窃取配对码或连接器凭据；
-    - 彻底修复移动 Web 桥在 `bot-patch`/`bots-create`/`channels` 路由中的权限降权绕过，远端手机会话统一受 `fromPairedDevice` 与最小作用域约束，严禁修改审批模式为全放行或指向任意宿主工作目录；
-    - 补齐打包正式版中定时任务（`RoutineManager`）与 `/api/webhooks*` 入口在注销/缺失本地授权时的 Fail-Closed 门禁；收紧 `wanjuSuiteLinkUrl` 拒绝未编码引号及非法 `import-script?file=` 路径参数。
+  ### 三端 CLI 引擎同步、全局液态玻璃、更新浮窗重修与全面自评 P1/P2 收口
+  - **三端统一 CLI 引擎同步与全局液态玻璃**：新增 `shared-cli-engines.json` 跨进程锁同步协议，在「三端模型同步中心」统一展示并同步 Codex、Claude Code 与 Google Antigravity CLI 引擎；全站 L1–L3 弹窗补齐全局液态玻璃兜底并移除遮挡通透度的实底覆盖。
+  - **Windows 更新浮窗与品牌图标修复**：重构 `wanju-update-overlay.exe` 彻底消除高 DPI 缩放/Win11 DWM 圆角冲突，并在可执行文件与任务栏嵌入正式「玩剧助理」品牌图标。
+  - **移动桥接、国内连接器与跨端 MCP 实装修复**：
+    - 修复手机扫码直连 `/api/config`、`/api/routines*`、`/api/webhooks` 的 403 轮询风暴与非桌面端 `sec-fetch-dest` 401 阻断，消除手机端无意义远端试用探活；
+    - 新增按回合作用域签发的内部国内连接器执行通道，彻底解决桌面端 AI 助理调用「扫热榜」与飞书/企微/钉钉播报被 403 拦截的问题；
+    - 跨端 MCP 工具 `bot_fetch_hot_topics` 与 `bot_dispatch_crew` 全面接入真实热榜抓取与 Bot/专家真实回合调度；
+    - 优化工程中心（替换必败网盘按钮为打开目录、支持文稿预览编辑、未配置连接器置灰）、邮箱真实 SMTP 认证检测、定时任务未授权返回 `403` 与可见跳过提示、备份全中文化及 DuckDB 放行桌面/文档/`.wjproject` 目录。

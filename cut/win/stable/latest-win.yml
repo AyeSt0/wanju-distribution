@@ -1,15 +1,17 @@
-version: 1.2.0
+version: 1.2.1
 files:
-  - url: WanJu-Cut-Setup-1.2.0-x64.exe
-    sha512: BUYYdGab0nuHi1ONNEH4aA3AkSwtGPGh2YLH5/XCQE56u2VI6ZdDhHZkjglDK8AV0UnObM64TZvicw4DB6MF7g==
-    size: 381604423
-path: WanJu-Cut-Setup-1.2.0-x64.exe
-sha512: BUYYdGab0nuHi1ONNEH4aA3AkSwtGPGh2YLH5/XCQE56u2VI6ZdDhHZkjglDK8AV0UnObM64TZvicw4DB6MF7g==
-releaseDate: '2026-12-13T20:21:32.892Z'
+  - url: WanJu-Cut-Setup-1.2.1-x64.exe
+    sha512: W4h+GGz9u5m0XniMPzN9Dubk7IS8gm2ktYti+c62nAxftd2XzVmQHZoeitv3GyLmUUlEZUkdysZ2MOxf1t0V9w==
+    size: 373610679
+path: WanJu-Cut-Setup-1.2.1-x64.exe
+sha512: W4h+GGz9u5m0XniMPzN9Dubk7IS8gm2ktYti+c62nAxftd2XzVmQHZoeitv3GyLmUUlEZUkdysZ2MOxf1t0V9w==
+releaseDate: '2026-12-13T21:32:43.618Z'
 releaseNotes: |
   ### 新功能
-  - 正式接入 Rust 阶段 1 wanju-core 强类型共享底座：.wjproject 路径安全围栏、1 MiB 分块哈希、跨进程原子写入、.wjshot 归并与用量账本三端统一由 Rust 原生核心接管。
+  - 打通「自有 API Key」双向同步与三端 CLI 引擎（Codex / Claude Code / Google Antigravity）统一同步，在剪辑端配置的自定义中转站与 CLI 引擎可在三端模型同步中心一键对齐至玩剧助理与玩剧导演。
+
+  ### 优化改进
+  - 全站 L1–L3 弹窗（含三端模型同步中心、工程中心等）全面补齐全局液态玻璃兜底；默认开启自动保存版本并保护后台标签页撤销栈；短剧工艺与母版质检支持自动读取当前工程参数；精简冗余语言包与冷启动探活加速启动。
 
   ### 问题修复
-  - 修复不可信工程历史树路径穿越与符号链接写删风险、无头浏览器页面片段默认离线防 SSRF，补齐远程技能与撤销回退全链路符号链接拦截。
-  - 修复奇数分辨率视频在转码、调色与裁剪时触发 yuv420p 编码崩溃，修复重命名或移动 .vtt 字幕文件及目录后时间线字幕断链。
+  - 彻底修复 Windows 更新浮窗高 DPI 裁切右侧 25%、关闭按钮消失、GDI 句柄泄漏与任务栏默认复古图标问题；修复 .wjproject 追加导入导演交付 422、中文镜号撞 ID、HTML 字体预览导出不一致及用量账本跨进程锁缺口。
