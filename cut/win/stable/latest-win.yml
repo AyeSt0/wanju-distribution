@@ -1,13 +1,15 @@
-version: 1.1.5
+version: 1.1.6
 files:
-  - url: WanJu-Cut-Setup-1.1.5-x64.exe
-    sha512: 346F/EpVAG6GVm/oxNLCMCKxZWuHYM+MS9m1/WrBlzPurR1qMD9i47bxSpbWDTRTJTYkX3mwC1ypWM+9kI/OTg==
-    size: 382112837
-path: WanJu-Cut-Setup-1.1.5-x64.exe
-sha512: 346F/EpVAG6GVm/oxNLCMCKxZWuHYM+MS9m1/WrBlzPurR1qMD9i47bxSpbWDTRTJTYkX3mwC1ypWM+9kI/OTg==
-releaseDate: '2026-12-13T16:44:26.511Z'
+  - url: WanJu-Cut-Setup-1.1.6-x64.exe
+    sha512: ztoTUS5NLfgyrUCrMJo4WtXMZUyVgJHu/X8/+5Vct+7MGjhjjvjK4SumxwBXWB+9dbR9dcADgQ6FYm2IL9rVGg==
+    size: 382152746
+path: WanJu-Cut-Setup-1.1.6-x64.exe
+sha512: ztoTUS5NLfgyrUCrMJo4WtXMZUyVgJHu/X8/+5Vct+7MGjhjjvjK4SumxwBXWB+9dbR9dcADgQ6FYm2IL9rVGg==
+releaseDate: '2026-12-13T18:25:24.428Z'
 releaseNotes: |
+  ### 新功能
+  - 三端共享 .wjproject 体验全面升级：全部项目直显共享工程，支持新建、一键升级旧工程与清理失效记录，补拍回流、剪映草稿目录登记与助理宣发渠道选择全链路打通。
+
   ### 问题修复
-  - 授权与自动更新安全全面加固：强制校验本机真实硬件指纹、恢复生成与导出原生会话边界并补齐写接口与本地 AI 代理授权拦截；自动更新强制 HTTPS 并防二次拉取篡改，同步升级加固版原生授权核心。
-  - 1080p 60fps 信息流光流插帧修复：改为保留工程真实源帧率进入后端判定，确保 24/30fps 工程稳定启用 60fps 光流补帧输出，原生 60fps 工程跳过冗余插帧。
-  - 编辑器与 Windows 稳定性加固：限制并发编辑冲突重试上限防队列死锁，为聊天与媒体索引启用 Windows 原子写入重试，并修复 AI 代理异常或重复恢复会话时的 MCP 连接与双流泄漏。
+  - 修复剪映/CapCut 导出含内置字体必崩及字幕轨重叠；打通零复制 wjmedia 视频的自动语音转字幕与代理转码；修复增量同步与追加导入时间线重叠及字幕覆盖问题。
+  - 安全与桌面稳定性加固：外部 quick-start 深链仅预填不自动执行 AI 指令，严格校验 .wjproject 目录边界，修复 Studio 崩溃退避期无法关闭窗口，同步升级加固版原生授权核心。

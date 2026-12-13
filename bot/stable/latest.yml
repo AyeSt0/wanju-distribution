@@ -1,13 +1,19 @@
-version: 1.1.4
+version: 1.1.5
 files:
-  - url: WanJuBot-1.1.4-win-x64-Setup.exe
-    sha512: wT8Xx/tgXFA/GPSPoIX9hT2gxtSV1c7P0EZrnWtUkRQ8X2oWHZfIRTvrLrtU75Msn+FgJG/+3zWbE1zrHXHSJA==
-    size: 293041388
-path: WanJuBot-1.1.4-win-x64-Setup.exe
-sha512: wT8Xx/tgXFA/GPSPoIX9hT2gxtSV1c7P0EZrnWtUkRQ8X2oWHZfIRTvrLrtU75Msn+FgJG/+3zWbE1zrHXHSJA==
-releaseDate: '2026-12-13T16:41:14.538Z'
+  - url: WanJuBot-1.1.5-win-x64-Setup.exe
+    sha512: +oH2UBhNjrhQUhi9MZRJLJG/lHS8X7+UlAdfLs6y36aM8YdpMFSd5s5AJZFbNMaAUPovpIMEairZ2XesqNB06w==
+    size: 293078236
+path: WanJuBot-1.1.5-win-x64-Setup.exe
+sha512: +oH2UBhNjrhQUhi9MZRJLJG/lHS8X7+UlAdfLs6y36aM8YdpMFSd5s5AJZFbNMaAUPovpIMEairZ2XesqNB06w==
+releaseDate: '2026-12-13T18:25:36.550Z'
 releaseNotes: |
-  ### 第三轮深度自评修复：连接器与授权安全加固、更新校验防篡改及稳定性提升
-  - **安全与授权门禁全面加固**：收紧内置热点文档抽取工具的本地文件范围与符号链接校验，禁止读取敏感目录与配置文件并自动脱敏，URL 抓取新增公网地址/DNS 预解析与逐跳重定向校验防止内网探测，生产环境 Webhook 拒绝回环地址；补齐定时任务（Routines）与回合/分叉/批量执行等全部授权路由及调度器运行态拦截；自动更新接入已验签清单的二次比对并强制 HTTPS，杜绝 TOCTOU 与协议降级。
-  - **三端联动、MCP 连接器与大师会诊修复**：修复跨端在线探测误读 `peers` 字段导致误判导演/剪辑未运行的问题；修复国内连接器自定义 HTTP/SSE MCP 弹窗误发 `env` 字段导致保存报 400 的问题；大师群聊会诊超长公告自动安全截断、透传保存错误并实时同步群组状态。
-  - **Windows 进程回收、移动端桥接与原生授权核心升级**：修复 Windows 强制结束 CLI 子进程树 0ms 超时竞态；修复手机 Web 桥接异步异常未捕获及登出未断开活跃 SSE/WS 连接；同步升级加固版原生授权核心（修复并发初始化主密钥竞态及默认开启运行态环境防篡改检查）。
+  ### 三端互通与 `.wjproject` 闭环全面打通 & 第 4/5 轮深度安全稳定性加固
+  - **`.wjproject` 三端闭环全面打通**：
+    - 剧本交付至导演端与剪辑端完整支持「新建专属工程 / 指定工程」选择，绝不再静默污染无关旧工程；自动解包导演 MCP `structuredContent` 展示准确节点数与画布路径；
+    - 彻底打通 `bot_push_connector` 成片推送真实调用飞书/企微/钉钉，支持 `auto` 智能选渠道、`baidu-netdisk` 规范映射与文件名双向匹配，如实反馈不支持自动上传的渠道状态；
+    - 工程中心新增「移除缺失记录」与剪映草稿目录（`kind: "jianying-draft"`）识别及一键打开文件夹，侧栏三端在线胶囊支持携当前 `.wjproject` 一键直跳，补齐 `wanjubot://open-project?view=exports` 与用量 `scope` 别名；
+    - 修复跨分钟/跨小时分镜时间码（`00:58-01:03` / `00:59:58-01:00:03`）解析失真，三端共享用量账本接入跨进程文件锁 `usage-ledger.lock`。
+  - **备份安全、协议防护与存储稳定性深度加固**：
+    - 修复跨机工作区备份遗漏 `.openmausbot-server-child` 活跃租约目录导致目标机启动报错、以及漏排连接器密钥与 `wj-license.json` 导致密钥泄密或覆写目标机授权的问题；
+    - 加固远程 MCP SSE `event: endpoint` 同源校验与禁止重定向、Team Cloud Webhook `PATCH` 目标可见性、Credential Broker 路径遍历、`.wjproject` 新文件目录联接校验、`export-manifest.json` UNC/符号链接防护、`cn-hot-docs` 有界流式读取防 OOM、手机伴侣 WebSocket 坏帧即时释放；
+    - 为 5 处核心 SQLite 连接补齐 `busy_timeout = 5000ms`，同步升级 `panic="unwind"` 加固版原生授权核心。
