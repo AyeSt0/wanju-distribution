@@ -1,13 +1,13 @@
-version: 1.1.3
+version: 1.1.4
 files:
-  - url: WanJuBot-1.1.3-win-x64-Setup.exe
-    sha512: 4Rej3SdGfI/QJCkq34htSghKKvMjbb2GYZ7sOFBcbyOU+O3dSVpdKgdkvmc4tNSzC/6EfHEgd+3lth4BZkWVgA==
-    size: 293033718
-path: WanJuBot-1.1.3-win-x64-Setup.exe
-sha512: 4Rej3SdGfI/QJCkq34htSghKKvMjbb2GYZ7sOFBcbyOU+O3dSVpdKgdkvmc4tNSzC/6EfHEgd+3lth4BZkWVgA==
-releaseDate: '2026-12-13T16:00:29.045Z'
+  - url: WanJuBot-1.1.4-win-x64-Setup.exe
+    sha512: wT8Xx/tgXFA/GPSPoIX9hT2gxtSV1c7P0EZrnWtUkRQ8X2oWHZfIRTvrLrtU75Msn+FgJG/+3zWbE1zrHXHSJA==
+    size: 293041388
+path: WanJuBot-1.1.4-win-x64-Setup.exe
+sha512: wT8Xx/tgXFA/GPSPoIX9hT2gxtSV1c7P0EZrnWtUkRQ8X2oWHZfIRTvrLrtU75Msn+FgJG/+3zWbE1zrHXHSJA==
+releaseDate: '2026-12-13T16:41:14.538Z'
 releaseNotes: |
-  ### 第二轮深度自评修复：Windows 优雅关停、同步中心体验与国内连接器修复
-  - **Windows 优雅关停与静默升级防卡死**：退出、更新重启与切换环境时优先向内嵌服务发送优雅停机消息，完整落盘用量账本、记忆日志与会话库并关闭内嵌浏览器，避免残留进程锁住安装目录导致自动更新超时。
-  - **三端模型同步冲突保护与同步中心修复**：保存单条设置不再全量覆盖导演/剪辑端冲突密钥；同步中心顶部「同步目标产品」开关与已同步项的单项范围调整现可即时生效并持久化，同时明确展示被跳过项原因；服务商连通性测试新增拦截 HTTP 200 响应体错误与空回复。
-  - **国内连接器与工具纠错修复**：修复钉钉加签群机器人双重 URL 编码导致签名必败的问题；玩剧工程「一键推送成片」改发真实成片摘要而非硬编码测试文本；修复工具报错纠错重试漏推 `assistant` 回合导致的 400 角色交替异常。
+  ### 第三轮深度自评修复：连接器与授权安全加固、更新校验防篡改及稳定性提升
+  - **安全与授权门禁全面加固**：收紧内置热点文档抽取工具的本地文件范围与符号链接校验，禁止读取敏感目录与配置文件并自动脱敏，URL 抓取新增公网地址/DNS 预解析与逐跳重定向校验防止内网探测，生产环境 Webhook 拒绝回环地址；补齐定时任务（Routines）与回合/分叉/批量执行等全部授权路由及调度器运行态拦截；自动更新接入已验签清单的二次比对并强制 HTTPS，杜绝 TOCTOU 与协议降级。
+  - **三端联动、MCP 连接器与大师会诊修复**：修复跨端在线探测误读 `peers` 字段导致误判导演/剪辑未运行的问题；修复国内连接器自定义 HTTP/SSE MCP 弹窗误发 `env` 字段导致保存报 400 的问题；大师群聊会诊超长公告自动安全截断、透传保存错误并实时同步群组状态。
+  - **Windows 进程回收、移动端桥接与原生授权核心升级**：修复 Windows 强制结束 CLI 子进程树 0ms 超时竞态；修复手机 Web 桥接异步异常未捕获及登出未断开活跃 SSE/WS 连接；同步升级加固版原生授权核心（修复并发初始化主密钥竞态及默认开启运行态环境防篡改检查）。

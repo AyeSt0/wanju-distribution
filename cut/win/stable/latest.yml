@@ -1,13 +1,13 @@
-version: 1.1.4
+version: 1.1.5
 files:
-  - url: WanJu-Cut-Setup-1.1.4-x64.exe
-    sha512: v4I40m+HpdE7y06j8uvil9yzEeeFaJfOdliuAOHKupbX7/IU+n8yCNATRkYmtgD2GJPW2RAUA9PE0Txq+iPYvg==
-    size: 382109228
-path: WanJu-Cut-Setup-1.1.4-x64.exe
-sha512: v4I40m+HpdE7y06j8uvil9yzEeeFaJfOdliuAOHKupbX7/IU+n8yCNATRkYmtgD2GJPW2RAUA9PE0Txq+iPYvg==
-releaseDate: '2026-12-13T16:01:34.402Z'
+  - url: WanJu-Cut-Setup-1.1.5-x64.exe
+    sha512: 346F/EpVAG6GVm/oxNLCMCKxZWuHYM+MS9m1/WrBlzPurR1qMD9i47bxSpbWDTRTJTYkX3mwC1ypWM+9kI/OTg==
+    size: 382112837
+path: WanJu-Cut-Setup-1.1.5-x64.exe
+sha512: 346F/EpVAG6GVm/oxNLCMCKxZWuHYM+MS9m1/WrBlzPurR1qMD9i47bxSpbWDTRTJTYkX3mwC1ypWM+9kI/OTg==
+releaseDate: '2026-12-13T16:44:26.511Z'
 releaseNotes: |
   ### 问题修复
-  - 零复制玩剧工程素材全链路打通：修复零复制分镜素材在实时预览、视频/封面渲染、剪映/NLE 导出与波形混音中的 404/路径拦截问题，并修复跨端粗剪工具传入字幕预设崩溃。
-  - 渲染中断与封面合成稳定性增强：中止导出或更新重启时彻底清理 Chromium 与 FFmpeg 进程树避免锁目录；封面合成补全管道异常防护、硬件 HEVC 回退与原子重命名。
-  - NLE 分轨音频与静音混音修复：分轨导出完整保留音量关键帧与 BGM 闪避并支持取消，同时修复空/越界倒放轨导致混音报错的问题。
+  - 授权与自动更新安全全面加固：强制校验本机真实硬件指纹、恢复生成与导出原生会话边界并补齐写接口与本地 AI 代理授权拦截；自动更新强制 HTTPS 并防二次拉取篡改，同步升级加固版原生授权核心。
+  - 1080p 60fps 信息流光流插帧修复：改为保留工程真实源帧率进入后端判定，确保 24/30fps 工程稳定启用 60fps 光流补帧输出，原生 60fps 工程跳过冗余插帧。
+  - 编辑器与 Windows 稳定性加固：限制并发编辑冲突重试上限防队列死锁，为聊天与媒体索引启用 Windows 原子写入重试，并修复 AI 代理异常或重复恢复会话时的 MCP 连接与双流泄漏。
