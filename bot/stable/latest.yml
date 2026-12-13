@@ -1,13 +1,13 @@
-version: 1.1.1
+version: 1.1.2
 files:
-  - url: WanJuBot-1.1.1-win-x64-Setup.exe
-    sha512: sgj1VQ+ZdiDePlY4SyYnPwr7ZulQFG/FTWVpv/Cvdmlsw3o2JhNgbzboTwOedz5o+e+2PbjNBRvJP/IrWSQ+8A==
-    size: 293024824
-path: WanJuBot-1.1.1-win-x64-Setup.exe
-sha512: sgj1VQ+ZdiDePlY4SyYnPwr7ZulQFG/FTWVpv/Cvdmlsw3o2JhNgbzboTwOedz5o+e+2PbjNBRvJP/IrWSQ+8A==
-releaseDate: '2026-12-09T16:43:58.737Z'
+  - url: WanJuBot-1.1.2-win-x64-Setup.exe
+    sha512: cGH1AxYL8NIZoKAuGT+cnyUlPHMoHBcVh61K9XvcolWehmpOVwCN2FFJdQynTTt4g8vzUjL7KDNAwpoH+6O99Q==
+    size: 293029082
+path: WanJuBot-1.1.2-win-x64-Setup.exe
+sha512: cGH1AxYL8NIZoKAuGT+cnyUlPHMoHBcVh61K9XvcolWehmpOVwCN2FFJdQynTTt4g8vzUjL7KDNAwpoH+6O99Q==
+releaseDate: '2026-12-13T14:01:06.293Z'
 releaseNotes: |
-  ### 多集短剧防上下文失控、旗舰工作流专家与三端互通全面加固
-  - **多集自动化产出防上下文失控**：为全部云端对话模型（DeepSeek / 通义千问 / 豆包 / Kimi / GLM / Claude / GPT / Gemini）启用主动上下文窗口管理与 48K 滚动压缩预算；自动识别国产模型与中转站上下文超限响应，并在压缩旧对话时提炼「前序工作连续性摘要」（保留人物、分集编号与已写入文件路径），彻底解决自动化写到第 6 集前后失控或丢失前情的问题。
-  - **新增 3 位旗舰工作流组合专家**：在「AI 专家库 → 短剧与剪辑」首位新增 **短剧总导演**（内置防第 6 集失控分集落盘账本协议 + 60–135s 四拍微集 + V5 白模预演 + 商用音乐五铁律 + 三端交接）与 **爆款复刻导演**，并在「影视与广告」新增 **实景4K商业片总控**。
-  - **三端跨端互通与共享模型同步修复**：放行玩剧助理向玩剧导演（`import-script`）与玩剧剪辑（`import-handoff` / `quick-start`）的合法本地深链唤起；修复跨端拉取内置供应商配置不持久化、导出模型前缀残留与纯媒体模型混入对话列表等问题；补齐知识库非破坏性写入、自定义 Anthropic 协议探活、静默更新前台 UAC 提示与退出时自动清理内置 ADB 服务。
+  ### 深度自评修复：跨端深链、共享模型热重载与长会话角色交替加固
+  - **三端跨端深链全面畅通**：放行玩剧助理发往玩剧导演的 `import-script`（`handoff` 安全相对路径）与 `reshoot` 补拍深链；将跨端深链长度上限对齐至 4096 字节并对中文标题（≤80 字）与剪辑提示词动态裁剪，彻底消除离线一键唤起导演或剪辑被拦截的问题。
+  - **共享模型池内置槽位热重载与精确过滤**：跨端拉取 Anthropic / DeepSeek / OpenAI 等内置供应商后自动热重载运行态引擎，无需重启即可生效；禁止 Anthropic 冲突选择「两者保留」时错建兼容接口；全链路透传媒体模型元数据，阻止纯生图/视频插件混入对话同步列表。
+  - **长对话压缩稳定性与旗舰专家联动**：修复自动压缩插入 `assistant` 摘要导致 DeepSeek-Reasoner / Mistral / Claude 报 400 的角色交替缺陷；修复云端单次输出撞 `max_tokens` 时低占用误砍上下文及推理耗尽输出拼出连续 `user` 的问题；将 3 位旗舰总控专家完整绑定至对应工业实战协议与会诊场景。
