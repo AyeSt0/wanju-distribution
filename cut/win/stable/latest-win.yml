@@ -1,15 +1,13 @@
-version: 1.1.6
+version: 1.1.7
 files:
-  - url: WanJu-Cut-Setup-1.1.6-x64.exe
-    sha512: ztoTUS5NLfgyrUCrMJo4WtXMZUyVgJHu/X8/+5Vct+7MGjhjjvjK4SumxwBXWB+9dbR9dcADgQ6FYm2IL9rVGg==
-    size: 382152746
-path: WanJu-Cut-Setup-1.1.6-x64.exe
-sha512: ztoTUS5NLfgyrUCrMJo4WtXMZUyVgJHu/X8/+5Vct+7MGjhjjvjK4SumxwBXWB+9dbR9dcADgQ6FYm2IL9rVGg==
-releaseDate: '2026-12-13T18:25:24.428Z'
+  - url: WanJu-Cut-Setup-1.1.7-x64.exe
+    sha512: jGBCDZdE5+hSN7zqm5Y4FyC0pIOnubmmkz21USH+98Un18gI/un2BVv3+TM7AjxjqADLNvKtyghMaem39QtOHw==
+    size: 382158590
+path: WanJu-Cut-Setup-1.1.7-x64.exe
+sha512: jGBCDZdE5+hSN7zqm5Y4FyC0pIOnubmmkz21USH+98Un18gI/un2BVv3+TM7AjxjqADLNvKtyghMaem39QtOHw==
+releaseDate: '2026-12-13T19:16:57.028Z'
 releaseNotes: |
-  ### 新功能
-  - 三端共享 .wjproject 体验全面升级：全部项目直显共享工程，支持新建、一键升级旧工程与清理失效记录，补拍回流、剪映草稿目录登记与助理宣发渠道选择全链路打通。
-
   ### 问题修复
-  - 修复剪映/CapCut 导出含内置字体必崩及字幕轨重叠；打通零复制 wjmedia 视频的自动语音转字幕与代理转码；修复增量同步与追加导入时间线重叠及字幕覆盖问题。
-  - 安全与桌面稳定性加固：外部 quick-start 深链仅预填不自动执行 AI 指令，严格校验 .wjproject 目录边界，修复 Studio 崩溃退避期无法关闭窗口，同步升级加固版原生授权核心。
+  - 彻底修复应用退出与自动更新时遗留 ffmpeg 与无头浏览器孤儿进程导致 Windows 更新/卸载被占用拦截的问题。
+  - 修复异常变速参数（speed <= 0）触发死循环导致引擎内存溢出崩溃，补齐混音与导出变速边界校验。
+  - 安全边界全面加固：为工程技能封面/图标补齐符号链接越界拦截，收紧代理密钥对社区源与宿主目录导入/重链的权限控制，同步升级加固版原生授权核心。

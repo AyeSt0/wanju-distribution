@@ -1,19 +1,13 @@
-version: 1.1.5
+version: 1.1.6
 files:
-  - url: WanJuBot-1.1.5-win-x64-Setup.exe
-    sha512: +oH2UBhNjrhQUhi9MZRJLJG/lHS8X7+UlAdfLs6y36aM8YdpMFSd5s5AJZFbNMaAUPovpIMEairZ2XesqNB06w==
-    size: 293078236
-path: WanJuBot-1.1.5-win-x64-Setup.exe
-sha512: +oH2UBhNjrhQUhi9MZRJLJG/lHS8X7+UlAdfLs6y36aM8YdpMFSd5s5AJZFbNMaAUPovpIMEairZ2XesqNB06w==
-releaseDate: '2026-12-13T18:25:36.550Z'
+  - url: WanJuBot-1.1.6-win-x64-Setup.exe
+    sha512: bDBCGIjz9nHZ+G8aVJG8Sh626jJn6oNNwQtARFOht+DyyJHbm0dilXmj+AwacIl8h/i1m3DbZ4hsiZ8yzHftmQ==
+    size: 293092724
+path: WanJuBot-1.1.6-win-x64-Setup.exe
+sha512: bDBCGIjz9nHZ+G8aVJG8Sh626jJn6oNNwQtARFOht+DyyJHbm0dilXmj+AwacIl8h/i1m3DbZ4hsiZ8yzHftmQ==
+releaseDate: '2026-12-13T19:11:07.339Z'
 releaseNotes: |
-  ### 三端互通与 `.wjproject` 闭环全面打通 & 第 4/5 轮深度安全稳定性加固
-  - **`.wjproject` 三端闭环全面打通**：
-    - 剧本交付至导演端与剪辑端完整支持「新建专属工程 / 指定工程」选择，绝不再静默污染无关旧工程；自动解包导演 MCP `structuredContent` 展示准确节点数与画布路径；
-    - 彻底打通 `bot_push_connector` 成片推送真实调用飞书/企微/钉钉，支持 `auto` 智能选渠道、`baidu-netdisk` 规范映射与文件名双向匹配，如实反馈不支持自动上传的渠道状态；
-    - 工程中心新增「移除缺失记录」与剪映草稿目录（`kind: "jianying-draft"`）识别及一键打开文件夹，侧栏三端在线胶囊支持携当前 `.wjproject` 一键直跳，补齐 `wanjubot://open-project?view=exports` 与用量 `scope` 别名；
-    - 修复跨分钟/跨小时分镜时间码（`00:58-01:03` / `00:59:58-01:00:03`）解析失真，三端共享用量账本接入跨进程文件锁 `usage-ledger.lock`。
-  - **备份安全、协议防护与存储稳定性深度加固**：
-    - 修复跨机工作区备份遗漏 `.openmausbot-server-child` 活跃租约目录导致目标机启动报错、以及漏排连接器密钥与 `wj-license.json` 导致密钥泄密或覆写目标机授权的问题；
-    - 加固远程 MCP SSE `event: endpoint` 同源校验与禁止重定向、Team Cloud Webhook `PATCH` 目标可见性、Credential Broker 路径遍历、`.wjproject` 新文件目录联接校验、`export-manifest.json` UNC/符号链接防护、`cn-hot-docs` 有界流式读取防 OOM、手机伴侣 WebSocket 坏帧即时释放；
-    - 为 5 处核心 SQLite 连接补齐 `busy_timeout = 5000ms`，同步升级 `panic="unwind"` 加固版原生授权核心。
+  ### 第 6 轮深度安全与兼容性加固：DuckDB 沙箱、局域网移动桥白名单与中文路径浏览器修复
+  - **DuckDB 数据工具全面沙箱化**：`data_load` 严格收口至当前会话允许目录并拒绝符号链接越界、敏感配置/内部 SQLite 数据库（如 `messages.db`/`config.json`/`wj-license.json`）与私网/环回地址 SSRF；`data_sql` 新增词法与 DuckDB 原生 AST 双层锁定，仅允许查询已加载工作表，杜绝 `read_text`/`glob`/文件路径扫描越权读盘。
+  - **局域网移动 Web 桥最小权限与授权防线收口**：移动 Web 桥由黑名单改为严格默认拒绝白名单，且所有代理请求在认证层强制降权为非管理员客户端，彻底封堵局域网会话直调 `/api/mcp/servers`、工作区备份/清空或 VNC 接口；补齐 Bot API（含 `/hooks/api/bots/:id/messages`）、`bursts/:id/retry`、`setup-request` 与 `data/run` 授权门禁；`GET /api/wj-license` 纳入本机桌面鉴权并对密钥脱敏、隐藏 `leaseToken`。
+  - **中文用户名 Windows 浏览器启动修复 & 原生授权核同步**：`chrome-launcher.cmd` 写入 `chcp 65001 >nul` 并恢复 Windows 启动校验，修复中文 Windows 用户目录下拉起 Chrome 必败的问题；同步升级加固版原生授权核心（Unix `0600` 密钥权限与非 NTFS 硬链接回退）。
