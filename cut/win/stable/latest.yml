@@ -1,17 +1,17 @@
-version: 1.2.1
+version: 1.3.0
 files:
-  - url: WanJu-Cut-Setup-1.2.1-x64.exe
-    sha512: W4h+GGz9u5m0XniMPzN9Dubk7IS8gm2ktYti+c62nAxftd2XzVmQHZoeitv3GyLmUUlEZUkdysZ2MOxf1t0V9w==
-    size: 373610679
-path: WanJu-Cut-Setup-1.2.1-x64.exe
-sha512: W4h+GGz9u5m0XniMPzN9Dubk7IS8gm2ktYti+c62nAxftd2XzVmQHZoeitv3GyLmUUlEZUkdysZ2MOxf1t0V9w==
-releaseDate: '2026-12-13T21:32:43.618Z'
+  - url: WanJu-Cut-Setup-1.3.0-x64.exe
+    sha512: 95mQ2kL/ruG34XX9RqnKQ0JQFTEPeuHOsLlUxGMHzokejuRGeSkoU8QRoeG06cPzO7rtzwXBtCvVh7drQPlZkg==
+    size: 345996430
+path: WanJu-Cut-Setup-1.3.0-x64.exe
+sha512: 95mQ2kL/ruG34XX9RqnKQ0JQFTEPeuHOsLlUxGMHzokejuRGeSkoU8QRoeG06cPzO7rtzwXBtCvVh7drQPlZkg==
+releaseDate: '2026-12-14T07:24:15.523Z'
 releaseNotes: |
   ### 新功能
-  - 打通「自有 API Key」双向同步与三端 CLI 引擎（Codex / Claude Code / Google Antigravity）统一同步，在剪辑端配置的自定义中转站与 CLI 引擎可在三端模型同步中心一键对齐至玩剧助理与玩剧导演。
+  - 套件 v1.3.0 里程碑版：新增旧电脑失联/报废自助换绑设备、多账号中转站隔离同步与内置/自定义渠道精细化三端模型同步，同步支持 .wjproject 零复制素材冻结帧抠图与一键封装。
 
   ### 优化改进
-  - 全站 L1–L3 弹窗（含三端模型同步中心、工程中心等）全面补齐全局液态玻璃兜底；默认开启自动保存版本并保护后台标签页撤销栈；短剧工艺与母版质检支持自动读取当前工程参数；精简冗余语言包与冷启动探活加速启动。
+  - 大幅瘦身 Windows 安装包体（精简约 183 MB 冗余推理/语言/类型资源）并全面优化冷启动并行初始化、拖拽与内存/Blob 释放、30 份滑动窗口自动保存与液态玻璃主题对比度。
 
   ### 问题修复
-  - 彻底修复 Windows 更新浮窗高 DPI 裁切右侧 25%、关闭按钮消失、GDI 句柄泄漏与任务栏默认复古图标问题；修复 .wjproject 追加导入导演交付 422、中文镜号撞 ID、HTML 字体预览导出不一致及用量账本跨进程锁缺口。
+  - 修复三端模型同步跨 sharedId 误借基线覆写本地密钥、自动版本保存与历史撤销竞态、Windows 反斜杠符号链接穿越、授权接口越权访问、导出取消残留进程及更新浮窗 GDI 与品牌图标问题。
