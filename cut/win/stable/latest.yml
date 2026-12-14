@@ -1,15 +1,15 @@
-version: 1.4.2
+version: 1.4.3
 files:
-  - url: WanJu-Cut-Setup-1.4.2-x64.exe
-    sha512: vq5CyqShbhUvhkyOv4L4dRuOsDAk9VIf53FuEDpjoXUmf5lTmxs6SApIrD247bK7+a1vDzS4HUOI2kwjUpXaTw==
-    size: 338791162
-path: WanJu-Cut-Setup-1.4.2-x64.exe
-sha512: vq5CyqShbhUvhkyOv4L4dRuOsDAk9VIf53FuEDpjoXUmf5lTmxs6SApIrD247bK7+a1vDzS4HUOI2kwjUpXaTw==
-releaseDate: '2026-12-14T18:14:10.737Z'
+  - url: WanJu-Cut-Setup-1.4.3-x64.exe
+    sha512: c8UKqauVUI48d9SrVLgfMJYVKp+jBhQMBhoDmuMS2Dg6UnseIvz6om7iVMRqQAi37e1B5tkNyXlPmFHTY05pDw==
+    size: 338804422
+path: WanJu-Cut-Setup-1.4.3-x64.exe
+sha512: c8UKqauVUI48d9SrVLgfMJYVKp+jBhQMBhoDmuMS2Dg6UnseIvz6om7iVMRqQAi37e1B5tkNyXlPmFHTY05pDw==
+releaseDate: '2026-12-14T19:08:44.394Z'
 releaseNotes: |
-  ### 优化改进
-  - 液态玻璃弹窗与胶囊全面恢复清晰丝滑的边缘向内折射弯曲与珠光微色散：几何折射与色彩微色散彻底解耦，搭配 1px Fresnel 棱镜边缘高光，深浅双主题均无边缘蓝框与圆角拉扯，中心文字保持零偏移清晰可读。
-  - 增量更新下载引擎全面加固：新增 25 秒逐块静默超时看门狗、基于磁盘落盘字节的 HTTP 206 断点续传重试、自动直连源站兜底，以及下载中断防卡死状态恢复，彻底杜绝更新卡在固定百分比。
+  ### 新功能
+  - 设置（关于与更新、问题排查、授权与激活）及授权拦截提示页新增一键上传诊断日志功能：支持选择问题分类与补充说明，上传后生成可复制回执编号，方便客服快速定位排障。
 
-  ### 问题修复
-  - 防篡改与正版校验提示统一升级：当程序文件或签名异常时，后端与界面明确提示非官方正版安装包或已被篡改并引导前往官网 wanju.kukukaka.cn 重新下载，不再误提示为授权未激活或已过期。
+  ### 优化改进
+  - 诊断日志在上传前自动执行严格本地脱敏，自动过滤 API 密钥、授权卡密、令牌凭证与本机用户名路径，绝不上传聊天原文与工程素材。
+  - 即使在未激活、试用结束或遇到授权/更新异常提示时，也可直接一键上传脱敏诊断日志完成排障上报。
