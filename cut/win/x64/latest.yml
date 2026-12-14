@@ -1,17 +1,16 @@
-version: 1.3.1
+version: 1.4.0
 files:
-  - url: WanJu-Cut-Setup-1.3.1-x64.exe
-    sha512: pVY6r9Z7PtkBhJ8cklYXZr7qw7Xt6144lh26d64WHeWYO7igUnbu+jZ/8Auwr0Il55XkZCYRxMz4BVTk29E3zw==
-    size: 346071887
-path: WanJu-Cut-Setup-1.3.1-x64.exe
-sha512: pVY6r9Z7PtkBhJ8cklYXZr7qw7Xt6144lh26d64WHeWYO7igUnbu+jZ/8Auwr0Il55XkZCYRxMz4BVTk29E3zw==
-releaseDate: '2026-12-14T08:39:41.849Z'
+  - url: WanJu-Cut-Setup-1.4.0-x64.exe
+    sha512: e84xTeqEZjuLnlri6UE1Od8H3Ce4fvy4WNHv1O7OJmB3EsQlKNtgdQCjkOG6tBSrRTSgHg6uwzBZYI8mOGT/Jw==
+    size: 338783863
+path: WanJu-Cut-Setup-1.4.0-x64.exe
+sha512: e84xTeqEZjuLnlri6UE1Od8H3Ce4fvy4WNHv1O7OJmB3EsQlKNtgdQCjkOG6tBSrRTSgHg6uwzBZYI8mOGT/Jw==
+releaseDate: '2026-12-14T14:38:18.806Z'
 releaseNotes: |
   ### 新功能
-  - 为 .wjproject 共享工程配备全新「玩剧工程」专属文件夹图标与 <项目名>.wjproj 双击入口，并在项目库新增「打包分享 (.wjpkg)」与「导入工程包 (.wjpkg)」流式单文件归档迁移功能。
+  - 全新智能 UAC 原子增量更新引擎：默认目录安装也只需后台下载几 MB 增量补丁，5–10 秒原子替换生效、失败自动回滚并降权拉起新版，取消管理员授权时安全留在原界面不中断剪辑。
+  - AI Token 2.0 全面提效：新增批量时间线原子修改引擎、省流/均衡/深度三档思考预设（始终尊重手动选择的原生思考深度）、三端共享轻量辅助模型，以及紧凑化 MCP 模块化工具桥接。
+  - 顶部工作区全新上线液态玻璃「共享工程上下文卡」，直连 `.wjproject` 三端工程快照、角色设定、关键决议与跨端交接简报，支持一键接收与派发交接单。
 
   ### 优化改进
-  - 升级 Windows 更新浮窗接入 NSIS 真实分阶段进度条、百分比、实时已用时间与预计安装耗时提示（超 60 秒自动柔和安抚），三端更新视觉与交互全面统一。
-
-  ### 问题修复
-  - 紧急修复已激活付费用户在 AI 剪辑助手发消息时误报「当前未激活玩剧剪辑授权或试用已过期」的问题（对齐主进程与 Studio 服务的授权存储目录），并彻底修复自动更新完成后主窗口静默藏在任务栏不弹到前台的缺陷。
+  - 安装包与运行时深度瘦身（安全精简 36.2 MB / 1,874 个冗余开发依赖文件），全面打磨液态玻璃无障碍对比度、减弱透明度/动态效果回退与键盘焦点环，并补齐长工程时间轴性能防泄漏与 `.wjpkg` 跨机迁移自动重绑。
