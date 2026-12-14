@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.3",
-  "hash": "e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce",
-  "releaseNotes": "### 新功能\n- 设置（关于与更新、问题排查、授权与激活）及授权拦截提示页新增一键上传诊断日志功能：支持选择问题分类与补充说明，上传后生成可复制回执编号，方便客服快速定位排障。\n\n### 优化改进\n- 诊断日志在上传前自动执行严格本地脱敏，自动过滤 API 密钥、授权卡密、令牌凭证与本机用户名路径，绝不上传聊天原文与工程素材。\n- 即使在未激活、试用结束或遇到授权/更新异常提示时，也可直接一键上传脱敏诊断日志完成排障上报。",
+  "version": "1.4.4",
+  "hash": "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0",
+  "releaseNotes": "### 优化改进\n- 晶莹液态玻璃光学全面升级：彻底消除弹窗外围灰边暗环与 0% 透明下的重度毛玻璃雾感，采用均匀光泽斜向高光与单通道平滑向内折射，深浅双主题均呈现清透立体的液态玻璃质感。\n- 本机 CLI 引擎（Codex / Claude Code / Google Antigravity）升级为实时模型发现与「跟随本机 CLI 配置（自动）」，支持自定义模型输入、三端共享实时模型列表，完整保留时间轴工具操作与画面识图能力。\n\n### 问题修复\n- 紧急修复点击「同步中心」触发界面黑屏崩溃的问题，并为工作台、设置弹窗、同步中心与对话面板全面接入容错恢复保护（支持一键重试恢复或上传脱敏诊断日志）。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373838752,
-    "sha256": "41832d73c64d03d05e33d609ef626a86b27bc5905794fd67c1ae458e69143dfb",
-    "tarSha256": "e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce"
+    "size": 373886403,
+    "sha256": "99bd75cb4d543f4fa653cd4bc8fe0ffbc2b2ae708a285c300cfd9c7fdd41991f",
+    "tarSha256": "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0"
   },
   "patches": {
-    "88bbd292195ecab9784d1169631952414af1a61b7dabcc531f088b8154e9b216": {
-      "file": "stable-win-x64-88bbd292195ecab9784d1169631952414af1a61b7dabcc531f088b8154e9b216.patch",
-      "size": 97162,
-      "sha256": "402081b6273ffdaf32deb751f0e251018e5d5e47420d7a30160217621768a758"
+    "e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce": {
+      "file": "stable-win-x64-e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce.patch",
+      "size": 95853,
+      "sha256": "5d43b3bfbad32a752823e8178b461d3b70e71a8c6e1c72812cdb9dac87c9a5a9"
     }
   }
 }

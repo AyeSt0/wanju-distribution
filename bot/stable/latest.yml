@@ -1,18 +1,19 @@
-version: 1.4.3
+version: 1.4.4
 files:
-  - url: WanJuBot-1.4.3-win-x64-Setup.exe
-    sha512: 0c3UpPZtsNX5Dj4oaMwp0zQhhx1S2KaoWyXrE9WyAxVWXtHGP5JxcUS9idPLpiZbcJhe/zHFojc/H8OwuSGGEg==
-    size: 268304083
-path: WanJuBot-1.4.3-win-x64-Setup.exe
-sha512: 0c3UpPZtsNX5Dj4oaMwp0zQhhx1S2KaoWyXrE9WyAxVWXtHGP5JxcUS9idPLpiZbcJhe/zHFojc/H8OwuSGGEg==
-releaseDate: '2026-12-14T19:11:23.662Z'
+  - url: WanJuBot-1.4.4-win-x64-Setup.exe
+    sha512: 5Fs9DLGpHAlzKBccjEo0q4X7EaHehxWOx8dZ7XP3s+HcHsUNAzr50IF7DasCsQutS6jBI0C6n3+74nJd1ihC0w==
+    size: 268310034
+path: WanJuBot-1.4.4-win-x64-Setup.exe
+sha512: 5Fs9DLGpHAlzKBccjEo0q4X7EaHehxWOx8dZ7XP3s+HcHsUNAzr50IF7DasCsQutS6jBI0C6n3+74nJd1ihC0w==
+releaseDate: '2026-12-14T20:14:04.693Z'
 releaseNotes: |
   ### 新增
-  - **全新上线玩剧助理 Android 双模客户端**：正式发布原生 Android 安装包，支持「连接桌面助理」与「独立直连模式」双模式一键切换——桌面模式通过扫码或 6 位配对码进入独立隔离工作台远程协同，弱网单飞自动重连且零密钥越权风险；独立直连模式支持在手机端使用自有 OpenAI 兼容 / Anthropic / Gemini API Key 独立对话，密钥采用 Android Keystore 硬件级 AES-256-GCM 加密保存，并完整保留各模型原生思考深度选择。
-  - **一键本地脱敏上传诊断日志**：在「设置 → 关于与更新」与授权校验异常页面新增脱敏诊断日志上传入口，自动收集近期更新与运行日志并在本机完成 API Key、授权卡密、登录凭据与系统用户名脱敏后压缩上传，生成可复制回执编号协助快速排查；未激活或校验异常状态下同样可用。
+  - **本机 CLI 引擎实时模型发现与三端同步增强**：移除已退市的硬编码默认模型，Codex / Claude Code / Antigravity 三类 CLI 引擎默认自动跟随本机 CLI 配置；新增本机 CLI 配置与实时会话模型列表自动扫描能力，并在三端模型同步中心提供支持一键点选与自由输入的模型组合框，完整保留跨端模型上下文窗口与输出上限元数据，同时自动迁移旧版陈旧默认值。
 
   ### 优化
-  - **移动端真机交互与安全基线**：Android 端全面适配官方自适应应用图标、状态栏/全面屏安全区、键盘自适应布局、Android 11+ 系统文件选择器、分层硬件返回键与低内存自动降级液态玻璃，公网模型接口强制要求 HTTPS 加密传输。
+  - **水晶通透液态玻璃光学升级**：全面重构浅/深色双模液态玻璃光学管线，采用单阶段无暗边高斯模糊与 C¹ 连续向内平滑折射位移映射，彻底消除浅色模式边缘暗晕与发灰问题，显著提升界面通透度与 145° 镜面微光层次感。
+  - **清理本地桌面冗余云端入口**：移除本地桌面端未配置的冗余云电脑密钥与付费入口，仅在已实际配置云端环境时展示云端电脑选项，界面更简洁专注。
 
   ### 修复
-  - **加固手机端异常恢复与防篡改提示**：弱网重连严格按单调代际丢弃过期探测结果并在后台自动暂停计时器，收到 401/403 立即停止重连杜绝请求风暴；检测到非官方正版签名或异常环境时展示清晰的正版下载与诊断上传引导。
+  - **首包等待、模型回退与错误提示全链路优化**：首包救援超时调整为 60 秒并全面中文化，消除重复的中间状态提示；当引擎未就绪或已出现明确错误卡片时及时收起冗余等待行，已连接订阅引擎仅展示「停止」与「切换模型」；拦截自指式模型回退并将不支持模型的拒绝提示本地化为清晰中文与一键「切换模型」引导。
+  - **设置与三端模型同步中心防白屏隔离**：新增弹窗级错误边界组件包覆设置页与三端模型同步中心，并加固空值与数组边界防护，遇到异常时可直接局部重试、重新加载或上传脱敏诊断日志，杜绝主工作台白屏。
