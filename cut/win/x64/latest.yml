@@ -1,16 +1,15 @@
-version: 1.4.0
+version: 1.4.1
 files:
-  - url: WanJu-Cut-Setup-1.4.0-x64.exe
-    sha512: e84xTeqEZjuLnlri6UE1Od8H3Ce4fvy4WNHv1O7OJmB3EsQlKNtgdQCjkOG6tBSrRTSgHg6uwzBZYI8mOGT/Jw==
-    size: 338783863
-path: WanJu-Cut-Setup-1.4.0-x64.exe
-sha512: e84xTeqEZjuLnlri6UE1Od8H3Ce4fvy4WNHv1O7OJmB3EsQlKNtgdQCjkOG6tBSrRTSgHg6uwzBZYI8mOGT/Jw==
-releaseDate: '2026-12-14T14:38:18.806Z'
+  - url: WanJu-Cut-Setup-1.4.1-x64.exe
+    sha512: VNP6iXVQ2Cs2Th5trp723cgidogyUtYLLMbSwQnVnFQAzOMWCyh7gUPLKH5bXgLc5QT3YyIYjeEAJlS6dYQ1+g==
+    size: 338785968
+path: WanJu-Cut-Setup-1.4.1-x64.exe
+sha512: VNP6iXVQ2Cs2Th5trp723cgidogyUtYLLMbSwQnVnFQAzOMWCyh7gUPLKH5bXgLc5QT3YyIYjeEAJlS6dYQ1+g==
+releaseDate: '2026-12-14T16:29:30.391Z'
 releaseNotes: |
-  ### 新功能
-  - 全新智能 UAC 原子增量更新引擎：默认目录安装也只需后台下载几 MB 增量补丁，5–10 秒原子替换生效、失败自动回滚并降权拉起新版，取消管理员授权时安全留在原界面不中断剪辑。
-  - AI Token 2.0 全面提效：新增批量时间线原子修改引擎、省流/均衡/深度三档思考预设（始终尊重手动选择的原生思考深度）、三端共享轻量辅助模型，以及紧凑化 MCP 模块化工具桥接。
-  - 顶部工作区全新上线液态玻璃「共享工程上下文卡」，直连 `.wjproject` 三端工程快照、角色设定、关键决议与跨端交接简报，支持一键接收与派发交接单。
-
   ### 优化改进
-  - 安装包与运行时深度瘦身（安全精简 36.2 MB / 1,874 个冗余开发依赖文件），全面打磨液态玻璃无障碍对比度、减弱透明度/动态效果回退与键盘焦点环，并补齐长工程时间轴性能防泄漏与 `.wjpkg` 跨机迁移自动重绑。
+  - 液态玻璃光学微色散边缘全面校准：重构圆角玻璃向内折射曲面与浅色模式微色散衰减，大型弹窗切换为 Fresnel 棱镜边缘高光，彻底消除浅色模式边缘蓝框与圆角拉扯，保持通透晶莹质感。
+  - 全端界面信息层级与创作者文案精修：去除设置、同步中心、项目库与共享工程上下文卡中的冗余工程后缀与技术批注，优化设置页液态玻璃实时预览排版与高对比度状态徽标。
+
+  ### 问题修复
+  - 修复从 v1.3.1 覆盖升级到新版时安装程序提示「无法卸载旧版本程序文件（错误码 2）」的问题，并增强增量更新临时文件兼容与旧版后台渲染进程回收。
