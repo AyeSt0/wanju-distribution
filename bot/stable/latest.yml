@@ -1,21 +1,18 @@
-version: 1.3.0
+version: 1.3.1
 files:
-  - url: WanJuBot-1.3.0-win-x64-Setup.exe
-    sha512: /WLLL9tIubAVAlWt+xYBo4rdL+NA/3yQS0WyRg+Vfi1slbRN+ctegzqjr4gJSATYxli42E84Bp6Ghx7zWkO9Rw==
-    size: 268586359
-path: WanJuBot-1.3.0-win-x64-Setup.exe
-sha512: /WLLL9tIubAVAlWt+xYBo4rdL+NA/3yQS0WyRg+Vfi1slbRN+ctegzqjr4gJSATYxli42E84Bp6Ghx7zWkO9Rw==
-releaseDate: '2026-12-14T07:15:55.486Z'
+  - url: WanJuBot-1.3.1-win-x64-Setup.exe
+    sha512: UbZOtGa+cw+gzNZXwXWizFNU2++P3VPLIDWRbbPAOgygplvqsE2vLdFJlvQXYrJPbhlM4jPFK3Gd9odrHY2Zhg==
+    size: 268655373
+path: WanJuBot-1.3.1-win-x64-Setup.exe
+sha512: UbZOtGa+cw+gzNZXwXWizFNU2++P3VPLIDWRbbPAOgygplvqsE2vLdFJlvQXYrJPbhlM4jPFK3Gd9odrHY2Zhg==
+releaseDate: '2026-12-14T08:43:43.950Z'
 releaseNotes: |
   ### 新增
-  - **旧电脑失联/报废自助换绑设备与手机伴侣重新配对页**：授权弹窗新增旧机离线自助解绑入口；移动 Web 桥接新增独立 `<PairPage>` 配对页（支持 6 位配对码与令牌重新配对），弱网/断连后可直接在手机端无缝恢复。
-  - **多账号中转站隔离同步与 CLI 引擎全范围管理**：三端模型同步中心全面支持同域名多账号中转站、`media_plugin`/协议隔离与单槽位 `bot:anthropic` 冲突防护；CLI 引擎同步支持在排除助理时仍可直接管理导演/剪辑端同步目标与启停状态。
+  - **`.wjproject` 专属文件夹图标、`.wjproj` 双击入口与 `.wjpkg` 单文件打包分享**：新建与打开三端共享工程自动生成专属深空三色文件夹图标（`wanju-project.ico` + `desktop.ini`）与 `<项目名>.wjproj` 双击入口；工程中心新增「打包分享 (.wjpkg)」与「导入工程包 (.wjpkg)」，流式支持大体积工程一键打包迁移并内建 ZIP 中央目录防穿越/防符号链接安全校验。
+  - **更新浮窗真实分阶段进度与实时耗时预计**：NSIS 静默升级实时上报各阶段进度至浮窗，统一展示进度条、百分比、实时已用时间与预计安装耗时（超 60 秒自动柔和提示杀毒扫描）。
 
   ### 优化
-  - **Windows 安装包体大幅瘦身 ~113.7 MB**：安全清理打包期冗余 Chromium/Electron 多语言包、测试文件、无用服务端构建子树与非必要工具链，同步优化单次 DPAPI 解封与监听防抖以降低内存与磁盘 I/O。
-  - **优雅关停与更新浮窗顺滑升级**：更新浮窗延后至 `before-quit-for-update` 拉起并接入 NSIS 中止标记、安装互斥锁与 30fps 缓存 GDI；退出前完整等待跨端桥接、移动 Web 桥与用量账本落盘，消除升级占用与数据丢失。
-  - **暗黑液态玻璃容器与交互统一**：统一全站暗黑液态玻璃 `@container` 层次、工程中心体验与统一确认弹窗，并同步升级最新加固版原生 Rust 核心。
+  - **精简纯本机模式顶部标题栏**：单机本地使用时自动隐藏顶栏冗余的「本机」标签，仅在连接远程/团队工作区时展示当前环境名，界面更清爽。
 
   ### 修复
-  - **修复三端模型同步中心内置渠道循环差异与并发监听覆盖**：修复内置模型槽位因远端备注或扩展模型列表导致反复停留在「可自动合并」的问题；为共享模型池监听补齐 `mtime` 闩锁与并发外写保护、瞬态锁/坏 JSON 降级容错及跨 ID 同步自复制清理。
-  - **修复自动更新取消残窗与离网报错文案**：规范离线/弱网错误提示、`.wjproject` 路径清洗与深链参数校验，并补齐 Electron 自动更新单测覆盖。
+  - **彻底修复自动更新完成后应用静默藏在任务栏不自动弹出的问题**：新增「更新浮窗 Win32 前台交接 + 客户端 `--updated` 前台脉冲置顶」双层拉起机制，升级完成后主窗口自动跃至前台。

@@ -1,17 +1,17 @@
-version: 1.3.0
+version: 1.3.1
 files:
-  - url: WanJu-Cut-Setup-1.3.0-x64.exe
-    sha512: 95mQ2kL/ruG34XX9RqnKQ0JQFTEPeuHOsLlUxGMHzokejuRGeSkoU8QRoeG06cPzO7rtzwXBtCvVh7drQPlZkg==
-    size: 345996430
-path: WanJu-Cut-Setup-1.3.0-x64.exe
-sha512: 95mQ2kL/ruG34XX9RqnKQ0JQFTEPeuHOsLlUxGMHzokejuRGeSkoU8QRoeG06cPzO7rtzwXBtCvVh7drQPlZkg==
-releaseDate: '2026-12-14T07:24:15.523Z'
+  - url: WanJu-Cut-Setup-1.3.1-x64.exe
+    sha512: pVY6r9Z7PtkBhJ8cklYXZr7qw7Xt6144lh26d64WHeWYO7igUnbu+jZ/8Auwr0Il55XkZCYRxMz4BVTk29E3zw==
+    size: 346071887
+path: WanJu-Cut-Setup-1.3.1-x64.exe
+sha512: pVY6r9Z7PtkBhJ8cklYXZr7qw7Xt6144lh26d64WHeWYO7igUnbu+jZ/8Auwr0Il55XkZCYRxMz4BVTk29E3zw==
+releaseDate: '2026-12-14T08:39:41.849Z'
 releaseNotes: |
   ### 新功能
-  - 套件 v1.3.0 里程碑版：新增旧电脑失联/报废自助换绑设备、多账号中转站隔离同步与内置/自定义渠道精细化三端模型同步，同步支持 .wjproject 零复制素材冻结帧抠图与一键封装。
+  - 为 .wjproject 共享工程配备全新「玩剧工程」专属文件夹图标与 <项目名>.wjproj 双击入口，并在项目库新增「打包分享 (.wjpkg)」与「导入工程包 (.wjpkg)」流式单文件归档迁移功能。
 
   ### 优化改进
-  - 大幅瘦身 Windows 安装包体（精简约 183 MB 冗余推理/语言/类型资源）并全面优化冷启动并行初始化、拖拽与内存/Blob 释放、30 份滑动窗口自动保存与液态玻璃主题对比度。
+  - 升级 Windows 更新浮窗接入 NSIS 真实分阶段进度条、百分比、实时已用时间与预计安装耗时提示（超 60 秒自动柔和安抚），三端更新视觉与交互全面统一。
 
   ### 问题修复
-  - 修复三端模型同步跨 sharedId 误借基线覆写本地密钥、自动版本保存与历史撤销竞态、Windows 反斜杠符号链接穿越、授权接口越权访问、导出取消残留进程及更新浮窗 GDI 与品牌图标问题。
+  - 紧急修复已激活付费用户在 AI 剪辑助手发消息时误报「当前未激活玩剧剪辑授权或试用已过期」的问题（对齐主进程与 Studio 服务的授权存储目录），并彻底修复自动更新完成后主窗口静默藏在任务栏不弹到前台的缺陷。
