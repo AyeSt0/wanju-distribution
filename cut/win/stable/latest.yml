@@ -1,14 +1,15 @@
-version: 1.4.5
+version: 1.4.6
 files:
-  - url: WanJu-Cut-Setup-1.4.5-x64.exe
-    sha512: Qz4AWdwUMSHbFhnIxiO9hUuiVPAK9NE2JzRBQWVOQukBJEYIRWYyK4endGuliyLcpi6fS9KuJuLnaM8zH0XqnA==
-    size: 338809714
-path: WanJu-Cut-Setup-1.4.5-x64.exe
-sha512: Qz4AWdwUMSHbFhnIxiO9hUuiVPAK9NE2JzRBQWVOQukBJEYIRWYyK4endGuliyLcpi6fS9KuJuLnaM8zH0XqnA==
-releaseDate: '2026-12-15T08:57:35.267Z'
+  - url: WanJu-Cut-Setup-1.4.6-x64.exe
+    sha512: wc1NACv+YCrJhNoNEAD4ms7Dx5uTRe/HTAvcZWwf5Nc1ap9jHuj0zjBvbuHrhXrhLZRoBQLmu/3riRJzWRHjLA==
+    size: 338813641
+path: WanJu-Cut-Setup-1.4.6-x64.exe
+sha512: wc1NACv+YCrJhNoNEAD4ms7Dx5uTRe/HTAvcZWwf5Nc1ap9jHuj0zjBvbuHrhXrhLZRoBQLmu/3riRJzWRHjLA==
+releaseDate: '2026-12-15T10:23:38.460Z'
 releaseNotes: |
   ### 优化改进
-  - 在「同步中心」或三端同步选定的本机 CLI 引擎模型（Codex / Claude Code / Google Antigravity）现在会在新建对话会话时自动生效；设为「跟随本机 CLI 配置」则沿用本机默认，遇到失效模型自动平滑回退不报错。
+  - 工程包（.wjpkg）导入升级为原生 Rust 流式解压引擎并强化严格 ZIP 头与目录一致性校验，全面防御混合归档与解压炸弹风险。
 
   ### 问题修复
-  - 修复画布文字便签面板在状态切换时可能触发渲染中断的问题，并补齐覆盖全端组件的钩子顺序防回归检查。
+  - 修复封面绘制、镜头抽帧、静帧导出、质检拼图条与本地抠图在路径含 %d 字符时导出失败或画面异常的问题。
+  - 删除工程前自动拦截活跃导出并释放后台会话目录句柄，避免 Windows 文件锁报错；修复永久授权长期在线使用时的 30 分钟租约自动续签。

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.5",
-  "hash": "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72",
-  "releaseNotes": "### 优化改进\n- 在「同步中心」或三端同步选定的本机 CLI 引擎模型（Codex / Claude Code / Google Antigravity）现在会在新建对话会话时自动生效；设为「跟随本机 CLI 配置」则沿用本机默认，遇到失效模型自动平滑回退不报错。\n\n### 问题修复\n- 修复画布文字便签面板在状态切换时可能触发渲染中断的问题，并补齐覆盖全端组件的钩子顺序防回归检查。",
+  "version": "1.4.6",
+  "hash": "c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4",
+  "releaseNotes": "### 优化改进\n- 工程包（.wjpkg）导入升级为原生 Rust 流式解压引擎并强化严格 ZIP 头与目录一致性校验，全面防御混合归档与解压炸弹风险。\n\n### 问题修复\n- 修复封面绘制、镜头抽帧、静帧导出、质检拼图条与本地抠图在路径含 %d 字符时导出失败或画面异常的问题。\n- 删除工程前自动拦截活跃导出并释放后台会话目录句柄，避免 Windows 文件锁报错；修复永久授权长期在线使用时的 30 分钟租约自动续签。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373821686,
-    "sha256": "e299154f46ae88405e10727ddad8ef63840a294a1220de55becd52f80bbe8cd1",
-    "tarSha256": "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72"
+    "size": 373866304,
+    "sha256": "1043c31e9ef9993ec73d6ee4367074442c6b584df9be32384fdc0c5a79e258c4",
+    "tarSha256": "c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4"
   },
   "patches": {
-    "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0": {
-      "file": "stable-win-x64-24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0.patch",
-      "size": 17563,
-      "sha256": "8f7afeaff00da138dd4f194780ff85a39a7f2590cd9edeced70836f1663acd3a"
+    "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72": {
+      "file": "stable-win-x64-7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72.patch",
+      "size": 28356,
+      "sha256": "2bbfa5db634e6671d65a395752a0d253f09a1a2ebebaa4306602347752fb94dc"
     }
   }
 }
