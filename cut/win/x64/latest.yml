@@ -1,15 +1,14 @@
-version: 1.4.4
+version: 1.4.5
 files:
-  - url: WanJu-Cut-Setup-1.4.4-x64.exe
-    sha512: j85IoTf8qNmaJxsPn/I1KQgev/Dtl8Rv+6un1lSmkM+1ZK8eH05wByq1W7eIr7WZz7TzdkpAx7tPpi8F/CwX1Q==
-    size: 338809886
-path: WanJu-Cut-Setup-1.4.4-x64.exe
-sha512: j85IoTf8qNmaJxsPn/I1KQgev/Dtl8Rv+6un1lSmkM+1ZK8eH05wByq1W7eIr7WZz7TzdkpAx7tPpi8F/CwX1Q==
-releaseDate: '2026-12-14T20:06:55.084Z'
+  - url: WanJu-Cut-Setup-1.4.5-x64.exe
+    sha512: Qz4AWdwUMSHbFhnIxiO9hUuiVPAK9NE2JzRBQWVOQukBJEYIRWYyK4endGuliyLcpi6fS9KuJuLnaM8zH0XqnA==
+    size: 338809714
+path: WanJu-Cut-Setup-1.4.5-x64.exe
+sha512: Qz4AWdwUMSHbFhnIxiO9hUuiVPAK9NE2JzRBQWVOQukBJEYIRWYyK4endGuliyLcpi6fS9KuJuLnaM8zH0XqnA==
+releaseDate: '2026-12-15T08:57:35.267Z'
 releaseNotes: |
   ### 优化改进
-  - 晶莹液态玻璃光学全面升级：彻底消除弹窗外围灰边暗环与 0% 透明下的重度毛玻璃雾感，采用均匀光泽斜向高光与单通道平滑向内折射，深浅双主题均呈现清透立体的液态玻璃质感。
-  - 本机 CLI 引擎（Codex / Claude Code / Google Antigravity）升级为实时模型发现与「跟随本机 CLI 配置（自动）」，支持自定义模型输入、三端共享实时模型列表，完整保留时间轴工具操作与画面识图能力。
+  - 在「同步中心」或三端同步选定的本机 CLI 引擎模型（Codex / Claude Code / Google Antigravity）现在会在新建对话会话时自动生效；设为「跟随本机 CLI 配置」则沿用本机默认，遇到失效模型自动平滑回退不报错。
 
   ### 问题修复
-  - 紧急修复点击「同步中心」触发界面黑屏崩溃的问题，并为工作台、设置弹窗、同步中心与对话面板全面接入容错恢复保护（支持一键重试恢复或上传脱敏诊断日志）。
+  - 修复画布文字便签面板在状态切换时可能触发渲染中断的问题，并补齐覆盖全端组件的钩子顺序防回归检查。

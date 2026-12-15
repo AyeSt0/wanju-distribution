@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.4",
-  "hash": "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0",
-  "releaseNotes": "### 优化改进\n- 晶莹液态玻璃光学全面升级：彻底消除弹窗外围灰边暗环与 0% 透明下的重度毛玻璃雾感，采用均匀光泽斜向高光与单通道平滑向内折射，深浅双主题均呈现清透立体的液态玻璃质感。\n- 本机 CLI 引擎（Codex / Claude Code / Google Antigravity）升级为实时模型发现与「跟随本机 CLI 配置（自动）」，支持自定义模型输入、三端共享实时模型列表，完整保留时间轴工具操作与画面识图能力。\n\n### 问题修复\n- 紧急修复点击「同步中心」触发界面黑屏崩溃的问题，并为工作台、设置弹窗、同步中心与对话面板全面接入容错恢复保护（支持一键重试恢复或上传脱敏诊断日志）。",
+  "version": "1.4.5",
+  "hash": "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72",
+  "releaseNotes": "### 优化改进\n- 在「同步中心」或三端同步选定的本机 CLI 引擎模型（Codex / Claude Code / Google Antigravity）现在会在新建对话会话时自动生效；设为「跟随本机 CLI 配置」则沿用本机默认，遇到失效模型自动平滑回退不报错。\n\n### 问题修复\n- 修复画布文字便签面板在状态切换时可能触发渲染中断的问题，并补齐覆盖全端组件的钩子顺序防回归检查。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373886403,
-    "sha256": "99bd75cb4d543f4fa653cd4bc8fe0ffbc2b2ae708a285c300cfd9c7fdd41991f",
-    "tarSha256": "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0"
+    "size": 373821686,
+    "sha256": "e299154f46ae88405e10727ddad8ef63840a294a1220de55becd52f80bbe8cd1",
+    "tarSha256": "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72"
   },
   "patches": {
-    "e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce": {
-      "file": "stable-win-x64-e91f2fc36e54644f92f0773a6bff4b0f2d7b38026bb1d0ce0fb22113330e5cce.patch",
-      "size": 95853,
-      "sha256": "5d43b3bfbad32a752823e8178b461d3b70e71a8c6e1c72812cdb9dac87c9a5a9"
+    "24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0": {
+      "file": "stable-win-x64-24a3aeb755142270f0be128286ee7189dabdd957758cfaeac5235a9686b2b7d0.patch",
+      "size": 17563,
+      "sha256": "8f7afeaff00da138dd4f194780ff85a39a7f2590cd9edeced70836f1663acd3a"
     }
   }
 }
