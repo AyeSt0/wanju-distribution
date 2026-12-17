@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.6",
-  "hash": "c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4",
-  "releaseNotes": "### 优化改进\n- 工程包（.wjpkg）导入升级为原生 Rust 流式解压引擎并强化严格 ZIP 头与目录一致性校验，全面防御混合归档与解压炸弹风险。\n\n### 问题修复\n- 修复封面绘制、镜头抽帧、静帧导出、质检拼图条与本地抠图在路径含 %d 字符时导出失败或画面异常的问题。\n- 删除工程前自动拦截活跃导出并释放后台会话目录句柄，避免 Windows 文件锁报错；修复永久授权长期在线使用时的 30 分钟租约自动续签。",
+  "version": "1.4.7",
+  "hash": "b2d28c40a8bfc8a375f2101025bad0596c2965df74550da8060d7a4767c37242",
+  "releaseNotes": "### 优化改进\n- 工程包（.wjpkg）导出与导入升级为原子占位发布，显式路径严格原样写入不误覆写同名文件，导入打开失败时自动回滚登记并清理残留副本。\n- 同步升级原生 Rust 授权核心与崩溃可恢复更新器，强化跨进程文件锁、共享用量台账按字节无损清理及基础依赖安全版本。\n\n### 问题修复\n- 全面加固撤销三向合并、回收站并发恢复与工程索引写入保护，防止轨道属性丢失、同路径覆盖或损坏索引被静默清空。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373866304,
-    "sha256": "1043c31e9ef9993ec73d6ee4367074442c6b584df9be32384fdc0c5a79e258c4",
-    "tarSha256": "c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4"
+    "size": 373887129,
+    "sha256": "389db4d1f076e447b5a86a1cd1e0dfb91e3e5f9cdd5d50265996c4ed7bb5f080",
+    "tarSha256": "b2d28c40a8bfc8a375f2101025bad0596c2965df74550da8060d7a4767c37242"
   },
   "patches": {
-    "7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72": {
-      "file": "stable-win-x64-7407a1e591c3be666f74ae98c1ea73eb775368ba05eb3cfbd01dd5c5acb8eb72.patch",
-      "size": 28356,
-      "sha256": "2bbfa5db634e6671d65a395752a0d253f09a1a2ebebaa4306602347752fb94dc"
+    "c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4": {
+      "file": "stable-win-x64-c79349318f3de6478a8d6c99ba7e8afe834799128461a14efea20614e971f0b4.patch",
+      "size": 275653,
+      "sha256": "cf515488c91011b65b8f98d993e2c22da88e9e80562bb6500d7a97de5027a232"
     }
   }
 }

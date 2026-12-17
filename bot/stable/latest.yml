@@ -1,13 +1,13 @@
-version: 1.4.6
+version: 1.4.7
 files:
-  - url: WanJuBot-1.4.6-win-x64-Setup.exe
-    sha512: rcO1/tFBdAeT91j7etLPZ+BoyfiRzcSBxmBzWaZrwUdMc9qcVGoi/niVVxA63eJoJc4oXrnyLl1Y+IEVEA4jwA==
-    size: 268311874
-path: WanJuBot-1.4.6-win-x64-Setup.exe
-sha512: rcO1/tFBdAeT91j7etLPZ+BoyfiRzcSBxmBzWaZrwUdMc9qcVGoi/niVVxA63eJoJc4oXrnyLl1Y+IEVEA4jwA==
-releaseDate: '2026-12-15T10:07:20.402Z'
+  - url: WanJuBot-1.4.7-win-x64-Setup.exe
+    sha512: io2vaVLtoGsI06nVb0b1jWwOBf2Genef5BxOVOtJQdgD/DtNGxMpIzSwxRml2+5PbpaUWaYJkbkFBysHwZ70Xg==
+    size: 268364988
+path: WanJuBot-1.4.7-win-x64-Setup.exe
+sha512: io2vaVLtoGsI06nVb0b1jWwOBf2Genef5BxOVOtJQdgD/DtNGxMpIzSwxRml2+5PbpaUWaYJkbkFBysHwZ70Xg==
+releaseDate: '2026-12-17T11:27:23.352Z'
 releaseNotes: |
   ### 安全与修复
-  - **工程包导入全面升级为原生 Rust 安全流式解压**：导入 `.wjpkg` 工程包时优先调用内置原生 Rust 安全流式解压核心，并彻底移除系统 `tar` 解压回退改为纯流式 ZIP 解压校验；新增文件头偏移 0 ZIP 魔数强校验、中央目录与局部文件头逐项文件名及压缩方式一致性核对、Windows 重解析点拦截、实时解压字节上限熔断与 CRC-32 完整性核验，彻底杜绝多态压缩包与解压炸弹风险。
-  - **修复永久付费授权长期在线静默超时问题**：补全永久付费授权（无到期时间）的 30 分钟定期租约后台刷新调度，长时间保持客户端打开且未切换窗口时也能自动续期，避免在线状态下误触发离线宽限期到期拦截。
-  - **Android 端渲染进程自愈、桌面协同断线恢复与异步桥接升级**：为壳页与桌面协同双 WebView 补齐 `onRenderProcessGone` 渲染进程崩溃自动重建逻辑（不再导致整机闪退）；新增桌面协同主框架断网与 `401`/`403` 鉴权失效自动收起并切回重连/重新配对界面、前后台切换自动续探，并将配对与心跳探针全面改为后台线程池异步回调，彻底消除桌面不可达时的界面卡顿。
+  - **剧组跨端委托持久化回执与崩溃恢复加固**：为剧组跨端委托建立独立的持久化状态回执（`preparing` / `queued` / `dispatching` / `interrupted` / `cancelled` / `handed-off` / `indeterminate`），在委托文稿准备完成前锁定排队与即时转交，避免未完成简报被提前派发或覆盖；同时为排队执行的剧组委托补齐完整长文回写链路，消除 12,000 字符截断问题，并在异常中断或取消后按确切处置状态安全恢复且不重复回放。
+  - **跨端工程身份校验与共享文件锁加固**：跨端工具调用优先按 `projectDir` 精确定位工程并严格校验 `projectId` 一致性，阻断 UNC/设备路径与失效目录推送；写入共享项目记忆与剧组文稿时在工程锁内二次核对 `project.json` 身份，并通过跨平台共享文件锁与重命名后二次陈旧校验（支持自动还原并发活跃锁）加固多端并发写入与共享用量账本完整性。
+  - **升级内置原生 Rust 授权核心与可崩溃续传更新器**：同步升级 `wanju_license_core.dll` 与 `wanju-updater.exe`，引入 `launch-pending` → `launch-started` → `committed` 事务化更新标记、Windows 原生写穿原子替换与失败自动回滚能力，并同步升级内置中继依赖 `ws` 至 `8.23.3`、更新器内嵌 `semver` 至 `7.8.6`。

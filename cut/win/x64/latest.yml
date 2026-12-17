@@ -1,15 +1,15 @@
-version: 1.4.6
+version: 1.4.7
 files:
-  - url: WanJu-Cut-Setup-1.4.6-x64.exe
-    sha512: wc1NACv+YCrJhNoNEAD4ms7Dx5uTRe/HTAvcZWwf5Nc1ap9jHuj0zjBvbuHrhXrhLZRoBQLmu/3riRJzWRHjLA==
-    size: 338813641
-path: WanJu-Cut-Setup-1.4.6-x64.exe
-sha512: wc1NACv+YCrJhNoNEAD4ms7Dx5uTRe/HTAvcZWwf5Nc1ap9jHuj0zjBvbuHrhXrhLZRoBQLmu/3riRJzWRHjLA==
-releaseDate: '2026-12-15T10:23:38.460Z'
+  - url: WanJu-Cut-Setup-1.4.7-x64.exe
+    sha512: h9ndeG19i9Id4FqUNX5bxMzdgyzRibaHH8Bqi5TSdGP4vjj/cpv9IqJ3qQ7wu/kve62EkFwG2T3VVA2ls3GyWQ==
+    size: 338823053
+path: WanJu-Cut-Setup-1.4.7-x64.exe
+sha512: h9ndeG19i9Id4FqUNX5bxMzdgyzRibaHH8Bqi5TSdGP4vjj/cpv9IqJ3qQ7wu/kve62EkFwG2T3VVA2ls3GyWQ==
+releaseDate: '2026-12-17T11:36:14.652Z'
 releaseNotes: |
   ### 优化改进
-  - 工程包（.wjpkg）导入升级为原生 Rust 流式解压引擎并强化严格 ZIP 头与目录一致性校验，全面防御混合归档与解压炸弹风险。
+  - 工程包（.wjpkg）导出与导入升级为原子占位发布，显式路径严格原样写入不误覆写同名文件，导入打开失败时自动回滚登记并清理残留副本。
+  - 同步升级原生 Rust 授权核心与崩溃可恢复更新器，强化跨进程文件锁、共享用量台账按字节无损清理及基础依赖安全版本。
 
   ### 问题修复
-  - 修复封面绘制、镜头抽帧、静帧导出、质检拼图条与本地抠图在路径含 %d 字符时导出失败或画面异常的问题。
-  - 删除工程前自动拦截活跃导出并释放后台会话目录句柄，避免 Windows 文件锁报错；修复永久授权长期在线使用时的 30 分钟租约自动续签。
+  - 全面加固撤销三向合并、回收站并发恢复与工程索引写入保护，防止轨道属性丢失、同路径覆盖或损坏索引被静默清空。
