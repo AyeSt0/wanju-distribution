@@ -1,12 +1,12 @@
-version: 1.4.9
+version: 1.4.10
 files:
-  - url: WanJu-Cut-Setup-1.4.9-x64.exe
-    sha512: ChabyVKSNwr/0VVqAb1nNvZFz0te4e8s4KCjaSucQ/9Knh8G+DrjG03Srnr2yACWyRZDk9t3AEewp7FeGmscag==
-    size: 338824177
-path: WanJu-Cut-Setup-1.4.9-x64.exe
-sha512: ChabyVKSNwr/0VVqAb1nNvZFz0te4e8s4KCjaSucQ/9Knh8G+DrjG03Srnr2yACWyRZDk9t3AEewp7FeGmscag==
-releaseDate: '2026-12-17T18:36:31.790Z'
+  - url: WanJu-Cut-Setup-1.4.10-x64.exe
+    sha512: gsLpah7ym03EjoecDOq0HBMIZBRjYa+H5bzRkSvnyiggkpHu7KDRk2HjAuYH97afGExycpNW5YHIQrA0Zd+m+w==
+    size: 338824633
+path: WanJu-Cut-Setup-1.4.10-x64.exe
+sha512: gsLpah7ym03EjoecDOq0HBMIZBRjYa+H5bzRkSvnyiggkpHu7KDRk2HjAuYH97afGExycpNW5YHIQrA0Zd+m+w==
+releaseDate: '2026-12-17T19:48:43.407Z'
 releaseNotes: |
   ### 优化改进
-  - Prompt Cache 缓存命中率 2.0 升级：重复文件读取改为 24 KB 高水位持久化批折叠，避免小改重读反复击穿热缓存前缀。
-  - 官方 OpenAI 接口自动启用免费 24 小时提示词缓存保留与稳定会话路由，长时间预览/渲染后继续 AI 剪辑依然高命中省流。
+  - 多端卡密 2.0 适配：激活与核验同步上报桌面平台与主机名，自助换机升级为按设备大类定向换绑，不再影响同卡密下的手机端授权。
+  - 延续 Prompt Cache 2.0 24 KB 持久化批折叠与官方 OpenAI 24 小时免费缓存保留，长片剪辑更省流。

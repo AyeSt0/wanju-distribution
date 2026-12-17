@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.9",
-  "hash": "d9ff78597655f4089cf41087532d5cbeadade9f744b6a4a9945e0936a9d49e75",
-  "releaseNotes": "### 缓存命中率 2.0 升级与体验修复\n- **Prompt Cache / KV-Cache 缓存命中率 2.0 全面升级**：对所有接入 Claude 模型的第三方 OpenAI 兼容中转站开启 `cache_control` 断点缓存（内置 HTTP 400/422 自动无感回退，兼顾极限省流与中转站零报错）；在多轮工具循环中新增第 4 个滚动断点，缓存中间工具调用历史；官方 OpenAI Chat/Responses 接口自动启用免费 `24h` 缓存保留，OpenRouter 同步附加 `x-session-id` 粘性路由头。\n- **修复私密桌面英文报错与设置跳转失效**：全面中文化私密桌面镜像未准备、非托管容器及 VPS 桌面状态提示（零底层英文术语残留），统一更正旧版「设置 → 桌面与浏览器」文案为「设置 → 本端专属设置」，并修复「打开私密桌面设置」按钮未精准定位设置分区的问题。\n- **Android 端包含 v1.4.8 启动闪退热修**：同步集成延迟状态栏主题设置与窗口挂载防护，确保 Android 11–14 及应用宝模拟环境稳定冷启动。",
+  "version": "1.4.10",
+  "hash": "32a0514e116d10509781cf6c61cc5f87f10e59f82f71f8b816d9e7437dfa0b15",
+  "releaseNotes": "### 多端卡密 2.0 升级、扫码伴侣免占手机席位与安卓运行态图标强化\n- **多端卡密 2.0 全面适配（桌面与移动双轨席位）**：桌面端与 Android 端正式上报平台标识、机型/主机名与硬件特征标签；支持套装/团队卡密附赠移动席位、单品桌面卡清晰提示与独立移动端授权校验，同一手机同时安装「玩剧助理 Android」与「玩剧导演 Android」共用 1 个移动席位；自助换机升级为按设备大类定向换绑，手机换新机绝不误踢 Windows 电脑。\n- **扫码连电脑伴侣模式免占手机席位**：Android 端扫码或输入 6 位配对码连接已激活的桌面助理时直接放行，无需消耗手机独立席位；仅在「独立直连模式」下校验移动端授权或 24 小时试用。\n- **Android 13+ 原生 Ed25519 离线验签与运行时任务栏图标绑定**：移动端离线宽限期新增原生 Ed25519 租约签名校验与完整声明核验，并主动绑定 `ActivityManager.TaskDescription` 官方「B」品牌图标与多端席位占用视图。",
   "artifact": {
     "file": "stable-win-x64-wanju-bot.tar.zst",
-    "size": 307695323,
-    "sha256": "5db222a8517b094e6673c74171b381da7923fad56b26560c8002b625f1270f3b",
-    "tarSha256": "d9ff78597655f4089cf41087532d5cbeadade9f744b6a4a9945e0936a9d49e75"
+    "size": 307679521,
+    "sha256": "813c92b4fbcd2a17152f207d44eb76e25c0cfb09d576ac8eafc5fd3907bd77a6",
+    "tarSha256": "32a0514e116d10509781cf6c61cc5f87f10e59f82f71f8b816d9e7437dfa0b15"
   },
   "patches": {
-    "c0c314477bd550a0b4e7a148fc5ec19449e65ad53fe0f619c6c873c1b039a5b3": {
-      "file": "stable-win-x64-c0c314477bd550a0b4e7a148fc5ec19449e65ad53fe0f619c6c873c1b039a5b3.patch",
-      "size": 378072,
-      "sha256": "0a06f78eb77d86088ddc68de5925e69ac4fcf3d2201ac2c20fbf8fec15a2c805"
+    "d9ff78597655f4089cf41087532d5cbeadade9f744b6a4a9945e0936a9d49e75": {
+      "file": "stable-win-x64-d9ff78597655f4089cf41087532d5cbeadade9f744b6a4a9945e0936a9d49e75.patch",
+      "size": 294906,
+      "sha256": "2980747f044bd115c6acd197b3c207f7be8e8934b47bb8cc75ea7c13107377f8"
     }
   }
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.9",
-  "hash": "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda",
-  "releaseNotes": "### 优化改进\n- Prompt Cache 缓存命中率 2.0 升级：重复文件读取改为 24 KB 高水位持久化批折叠，避免小改重读反复击穿热缓存前缀。\n- 官方 OpenAI 接口自动启用免费 24 小时提示词缓存保留与稳定会话路由，长时间预览/渲染后继续 AI 剪辑依然高命中省流。",
+  "version": "1.4.10",
+  "hash": "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e",
+  "releaseNotes": "### 优化改进\n- 多端卡密 2.0 适配：激活与核验同步上报桌面平台与主机名，自助换机升级为按设备大类定向换绑，不再影响同卡密下的手机端授权。\n- 延续 Prompt Cache 2.0 24 KB 持久化批折叠与官方 OpenAI 24 小时免费缓存保留，长片剪辑更省流。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373938687,
-    "sha256": "92d9a03b9ce3b50cfb0f8b0db45ed748c0ed7efe3f217fdbe7cf28348c8e2e9f",
-    "tarSha256": "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda"
+    "size": 373926175,
+    "sha256": "fe824d594fd3e9ca7de971908e00472ecb57f32d790e9a756b6d2949a9c056be",
+    "tarSha256": "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e"
   },
   "patches": {
-    "1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2": {
-      "file": "stable-win-x64-1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2.patch",
-      "size": 9659,
-      "sha256": "c0354d6accf2ae550ae0d1c23a4700b3729cbee9b6a241fad43bab79552a9013"
+    "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda": {
+      "file": "stable-win-x64-8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda.patch",
+      "size": 8415,
+      "sha256": "0b539368eeae597b1102dcd1aef9578558cd6fd04135441c4fc0b290732cd2a8"
     }
   }
 }
