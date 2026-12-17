@@ -1,15 +1,12 @@
-version: 1.4.7
+version: 1.4.8
 files:
-  - url: WanJu-Cut-Setup-1.4.7-x64.exe
-    sha512: h9ndeG19i9Id4FqUNX5bxMzdgyzRibaHH8Bqi5TSdGP4vjj/cpv9IqJ3qQ7wu/kve62EkFwG2T3VVA2ls3GyWQ==
-    size: 338823053
-path: WanJu-Cut-Setup-1.4.7-x64.exe
-sha512: h9ndeG19i9Id4FqUNX5bxMzdgyzRibaHH8Bqi5TSdGP4vjj/cpv9IqJ3qQ7wu/kve62EkFwG2T3VVA2ls3GyWQ==
-releaseDate: '2026-12-17T11:36:14.652Z'
+  - url: WanJu-Cut-Setup-1.4.8-x64.exe
+    sha512: ZUcArUkMI/bBBCenlEYSUySToGoB+hrPGeVfVuzsdKfdvRcpLPVy3Gz5qI0tQJf6UQJWO4l4+jKTi//poUP00Q==
+    size: 338824369
+path: WanJu-Cut-Setup-1.4.8-x64.exe
+sha512: ZUcArUkMI/bBBCenlEYSUySToGoB+hrPGeVfVuzsdKfdvRcpLPVy3Gz5qI0tQJf6UQJWO4l4+jKTi//poUP00Q==
+releaseDate: '2026-12-17T15:48:43.922Z'
 releaseNotes: |
   ### 优化改进
-  - 工程包（.wjpkg）导出与导入升级为原子占位发布，显式路径严格原样写入不误覆写同名文件，导入打开失败时自动回滚登记并清理残留副本。
-  - 同步升级原生 Rust 授权核心与崩溃可恢复更新器，强化跨进程文件锁、共享用量台账按字节无损清理及基础依赖安全版本。
-
-  ### 问题修复
-  - 全面加固撤销三向合并、回收站并发恢复与工程索引写入保护，防止轨道属性丢失、同路径覆盖或损坏索引被静默清空。
+  - 真液态玻璃光学全面升级：0% 透明档位取消底层遮罩预模糊，带来清透水晶外壳、宽幅向内圆角折射倒角、3D 边缘高光与跟随指针镜面微光。
+  - 设置弹窗新增高对比度通透独立卡片（瓷白/黑曜石），彻底解决深色 4K 视频缩略图背景下文字可视性不足的问题，双模对比度均超过 12:1。
