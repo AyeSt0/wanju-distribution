@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.8",
-  "hash": "1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2",
-  "releaseNotes": "### 优化改进\n- 真液态玻璃光学全面升级：0% 透明档位取消底层遮罩预模糊，带来清透水晶外壳、宽幅向内圆角折射倒角、3D 边缘高光与跟随指针镜面微光。\n- 设置弹窗新增高对比度通透独立卡片（瓷白/黑曜石），彻底解决深色 4K 视频缩略图背景下文字可视性不足的问题，双模对比度均超过 12:1。",
+  "version": "1.4.9",
+  "hash": "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda",
+  "releaseNotes": "### 优化改进\n- Prompt Cache 缓存命中率 2.0 升级：重复文件读取改为 24 KB 高水位持久化批折叠，避免小改重读反复击穿热缓存前缀。\n- 官方 OpenAI 接口自动启用免费 24 小时提示词缓存保留与稳定会话路由，长时间预览/渲染后继续 AI 剪辑依然高命中省流。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373916115,
-    "sha256": "cc9d9b24980d11f329e7a942de040542da42adf9b2917131b55985c4bd3b41af",
-    "tarSha256": "1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2"
+    "size": 373938687,
+    "sha256": "92d9a03b9ce3b50cfb0f8b0db45ed748c0ed7efe3f217fdbe7cf28348c8e2e9f",
+    "tarSha256": "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda"
   },
   "patches": {
-    "b2d28c40a8bfc8a375f2101025bad0596c2965df74550da8060d7a4767c37242": {
-      "file": "stable-win-x64-b2d28c40a8bfc8a375f2101025bad0596c2965df74550da8060d7a4767c37242.patch",
-      "size": 26889,
-      "sha256": "e328cd018a1337565dcd54c4b7e5f393f9efebb96b7ae1b7d438f818c47114a1"
+    "1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2": {
+      "file": "stable-win-x64-1a9a4fa7219a889fd0e624197e96b842a54c1820f03260b7744016156589cda2.patch",
+      "size": 9659,
+      "sha256": "c0354d6accf2ae550ae0d1c23a4700b3729cbee9b6a241fad43bab79552a9013"
     }
   }
 }

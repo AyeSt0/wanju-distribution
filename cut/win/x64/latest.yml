@@ -1,12 +1,12 @@
-version: 1.4.8
+version: 1.4.9
 files:
-  - url: WanJu-Cut-Setup-1.4.8-x64.exe
-    sha512: ZUcArUkMI/bBBCenlEYSUySToGoB+hrPGeVfVuzsdKfdvRcpLPVy3Gz5qI0tQJf6UQJWO4l4+jKTi//poUP00Q==
-    size: 338824369
-path: WanJu-Cut-Setup-1.4.8-x64.exe
-sha512: ZUcArUkMI/bBBCenlEYSUySToGoB+hrPGeVfVuzsdKfdvRcpLPVy3Gz5qI0tQJf6UQJWO4l4+jKTi//poUP00Q==
-releaseDate: '2026-12-17T15:48:43.922Z'
+  - url: WanJu-Cut-Setup-1.4.9-x64.exe
+    sha512: ChabyVKSNwr/0VVqAb1nNvZFz0te4e8s4KCjaSucQ/9Knh8G+DrjG03Srnr2yACWyRZDk9t3AEewp7FeGmscag==
+    size: 338824177
+path: WanJu-Cut-Setup-1.4.9-x64.exe
+sha512: ChabyVKSNwr/0VVqAb1nNvZFz0te4e8s4KCjaSucQ/9Knh8G+DrjG03Srnr2yACWyRZDk9t3AEewp7FeGmscag==
+releaseDate: '2026-12-17T18:36:31.790Z'
 releaseNotes: |
   ### 优化改进
-  - 真液态玻璃光学全面升级：0% 透明档位取消底层遮罩预模糊，带来清透水晶外壳、宽幅向内圆角折射倒角、3D 边缘高光与跟随指针镜面微光。
-  - 设置弹窗新增高对比度通透独立卡片（瓷白/黑曜石），彻底解决深色 4K 视频缩略图背景下文字可视性不足的问题，双模对比度均超过 12:1。
+  - Prompt Cache 缓存命中率 2.0 升级：重复文件读取改为 24 KB 高水位持久化批折叠，避免小改重读反复击穿热缓存前缀。
+  - 官方 OpenAI 接口自动启用免费 24 小时提示词缓存保留与稳定会话路由，长时间预览/渲染后继续 AI 剪辑依然高命中省流。

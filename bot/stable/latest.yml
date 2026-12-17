@@ -1,13 +1,13 @@
-version: 1.4.8
+version: 1.4.9
 files:
-  - url: WanJuBot-1.4.8-win-x64-Setup.exe
-    sha512: Ta3OsqBWeQ7hZim4nf9Emq3WIDIGSY+jFtPIr7kj3j0EuiuT8ekQvOGQNXPZ/rmBY7xvt45J8HAK2fcJuruRuw==
-    size: 268365200
-path: WanJuBot-1.4.8-win-x64-Setup.exe
-sha512: Ta3OsqBWeQ7hZim4nf9Emq3WIDIGSY+jFtPIr7kj3j0EuiuT8ekQvOGQNXPZ/rmBY7xvt45J8HAK2fcJuruRuw==
-releaseDate: '2026-12-17T15:06:25.958Z'
+  - url: WanJuBot-1.4.9-win-x64-Setup.exe
+    sha512: e8WEly6TO/9v9dqm7UK090p224iWWHJGtmmnkvA+KebUgoqQX03Jtl+xx30ZorIDlK0FkVvCjMbLbsoBkCX4xg==
+    size: 268366708
+path: WanJuBot-1.4.9-win-x64-Setup.exe
+sha512: e8WEly6TO/9v9dqm7UK090p224iWWHJGtmmnkvA+KebUgoqQX03Jtl+xx30ZorIDlK0FkVvCjMbLbsoBkCX4xg==
+releaseDate: '2026-12-17T18:37:06.347Z'
 releaseNotes: |
-  ### 新增与全面升级
-  - **玩剧助理 Android 端全面焕新（真液态玻璃极简交互 + 正版卡密与 24 小时试用体系）**：全面重构移动端界面为与桌面端统一的浅/深双模通透液态玻璃设计，新增悬浮胶囊输入框、多会话侧边抽屉、Markdown 代码块一键复制、状态栏明暗原生联动；正式接入玩剧正版卡密激活、24 小时免费试用、设备指纹复制、自助换机与解绑（卡密严格加密存放于 Android Keystore，支持 72 小时离线宽限）；内置 DeepSeek / 智谱 / 通义千问 / 兼容中转 / Claude / Gemini / 局域网 Ollama 快捷配置与一键拉取实时模型列表，彻底移除旧版硬编码失效模型。
-  - **全面替换为玩剧助理官方品牌图标**：将应用打包母版图标与全部 16 项 Android 启动器/自适应/启动屏/通知图标统一替换为玩剧助理官方青瞳「B」字标。
-  - **桌面端真液态玻璃光学升级**：将 0% 透明档位遮罩预模糊降至 0px 并采用 1.2–2px 清透水晶外壳、宽幅 C¹ 向内光学倒角折射、3D 液面高光边缘、跟随指针的镜面微光反射及高对比度设置卡片，在清透通透感与文字可读性之间达到最佳平衡。
+  ### 缓存命中率 2.0 升级与体验修复
+  - **Prompt Cache / KV-Cache 缓存命中率 2.0 全面升级**：对所有接入 Claude 模型的第三方 OpenAI 兼容中转站开启 `cache_control` 断点缓存（内置 HTTP 400/422 自动无感回退，兼顾极限省流与中转站零报错）；在多轮工具循环中新增第 4 个滚动断点，缓存中间工具调用历史；官方 OpenAI Chat/Responses 接口自动启用免费 `24h` 缓存保留，OpenRouter 同步附加 `x-session-id` 粘性路由头。
+  - **修复私密桌面英文报错与设置跳转失效**：全面中文化私密桌面镜像未准备、非托管容器及 VPS 桌面状态提示（零底层英文术语残留），统一更正旧版「设置 → 桌面与浏览器」文案为「设置 → 本端专属设置」，并修复「打开私密桌面设置」按钮未精准定位设置分区的问题。
+  - **Android 端包含 v1.4.8 启动闪退热修**：同步集成延迟状态栏主题设置与窗口挂载防护，确保 Android 11–14 及应用宝模拟环境稳定冷启动。
