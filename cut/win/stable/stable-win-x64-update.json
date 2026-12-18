@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.10",
-  "hash": "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e",
-  "releaseNotes": "### 优化改进\n- 多端卡密 2.0 适配：激活与核验同步上报桌面平台与主机名，自助换机升级为按设备大类定向换绑，不再影响同卡密下的手机端授权。\n- 延续 Prompt Cache 2.0 24 KB 持久化批折叠与官方 OpenAI 24 小时免费缓存保留，长片剪辑更省流。",
+  "version": "1.4.11",
+  "hash": "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73",
+  "releaseNotes": "### 优化改进\n- 对齐玩剧全套件 v1.4.11 版本基线，配合玩剧导演与玩剧助理紧急热修保持三端工程互通、版本校验与增量热更新通道一致。\n- 同步支持极速 KB 级增量热更新通道，保留多端卡密 2.0 桌面定向换机与 Prompt Cache 2.0 省流体验。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373926175,
-    "sha256": "fe824d594fd3e9ca7de971908e00472ecb57f32d790e9a756b6d2949a9c056be",
-    "tarSha256": "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e"
+    "size": 373926514,
+    "sha256": "5ccf51b676773d77a56ad3f04972c90b6648d71e957663879dc5b5bd98a74c63",
+    "tarSha256": "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73"
   },
   "patches": {
-    "8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda": {
-      "file": "stable-win-x64-8a8647bfe598cfabfa9310e6b405c4247565728f9496d316dcc11f28e2a3feda.patch",
-      "size": 8415,
-      "sha256": "0b539368eeae597b1102dcd1aef9578558cd6fd04135441c4fc0b290732cd2a8"
+    "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e": {
+      "file": "stable-win-x64-c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e.patch",
+      "size": 6686,
+      "sha256": "801992c1c0467f2f269aa4f0e73ff48aea2ada39d5dfada523a0529e5ba7ec43"
     }
   }
 }
