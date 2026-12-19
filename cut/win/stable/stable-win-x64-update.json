@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.11",
-  "hash": "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73",
-  "releaseNotes": "### 优化改进\n- 对齐玩剧全套件 v1.4.11 版本基线，配合玩剧导演与玩剧助理紧急热修保持三端工程互通、版本校验与增量热更新通道一致。\n- 同步支持极速 KB 级增量热更新通道，保留多端卡密 2.0 桌面定向换机与 Prompt Cache 2.0 省流体验。",
+  "version": "1.5.0",
+  "hash": "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2",
+  "releaseNotes": "### 新功能\n- 模型设置按用途分组，图片、视频、配音和转写可分别选择默认模型。对话模型与迁移备份有了独立入口。\n\n### 优化改进\n- 从本机共享服务选择对话模型时，可使用免密连接和已配置的请求头。切换供应商后，模型列表随连接刷新。\n\n### 问题修复\n- 修复新建工程后画幅或分辨率不符合选择的问题。升级旧工程时保留自动帧率，恢复缺失画布时不覆盖损坏的设置。\n- 修复剪辑窗口提示错位及部分窄窗口操作不便的问题。共享工程未能登记时，会提示如何找回已保存的文件。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373926514,
-    "sha256": "5ccf51b676773d77a56ad3f04972c90b6648d71e957663879dc5b5bd98a74c63",
-    "tarSha256": "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73"
+    "size": 373894917,
+    "sha256": "ef48421af9453c9c96d859a6ad62f4165bbafc2615be772d23ca1933b9e2ef4c",
+    "tarSha256": "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2"
   },
   "patches": {
-    "c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e": {
-      "file": "stable-win-x64-c6556e7818a6fc5ce9ea122b06af57b4d880ca1b0d81778151d499bfe68e9c6e.patch",
-      "size": 6686,
-      "sha256": "801992c1c0467f2f269aa4f0e73ff48aea2ada39d5dfada523a0529e5ba7ec43"
+    "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73": {
+      "file": "stable-win-x64-01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73.patch",
+      "size": 116482,
+      "sha256": "ef0aa3e01a34d43dfc606016b0ac4a277a6edf6c4481f8bd7572f1325cfb9ea1"
     }
   }
 }

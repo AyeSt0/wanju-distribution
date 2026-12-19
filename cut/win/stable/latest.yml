@@ -1,12 +1,18 @@
-version: 1.4.11
+version: 1.5.0
 files:
-  - url: WanJu-Cut-Setup-1.4.11-x64.exe
-    sha512: xUKspfr1dg2Ahu0EN0/TtI+Wea84xlEgVKNDRUySo1+TgTY5DphsDMZBYPXmc3eZLhN9yrAhzD8z7vyBdX/Ocw==
-    size: 338825530
-path: WanJu-Cut-Setup-1.4.11-x64.exe
-sha512: xUKspfr1dg2Ahu0EN0/TtI+Wea84xlEgVKNDRUySo1+TgTY5DphsDMZBYPXmc3eZLhN9yrAhzD8z7vyBdX/Ocw==
-releaseDate: '2026-12-18T16:45:12.565Z'
+  - url: WanJu-Cut-Setup-1.5.0-x64.exe
+    sha512: rsjscjThorShUVZRs89gB3GkmoXyCAT0i9XSO3L7byA5FQKGf6NcyQZAx7ugkUTmvSDPXkKqsS5CQSPhzGPjfw==
+    size: 338831236
+path: WanJu-Cut-Setup-1.5.0-x64.exe
+sha512: rsjscjThorShUVZRs89gB3GkmoXyCAT0i9XSO3L7byA5FQKGf6NcyQZAx7ugkUTmvSDPXkKqsS5CQSPhzGPjfw==
+releaseDate: '2026-12-19T08:30:01.363Z'
 releaseNotes: |
+  ### 新功能
+  - 模型设置按用途分组，图片、视频、配音和转写可分别选择默认模型。对话模型与迁移备份有了独立入口。
+
   ### 优化改进
-  - 对齐玩剧全套件 v1.4.11 版本基线，配合玩剧导演与玩剧助理紧急热修保持三端工程互通、版本校验与增量热更新通道一致。
-  - 同步支持极速 KB 级增量热更新通道，保留多端卡密 2.0 桌面定向换机与 Prompt Cache 2.0 省流体验。
+  - 从本机共享服务选择对话模型时，可使用免密连接和已配置的请求头。切换供应商后，模型列表随连接刷新。
+
+  ### 问题修复
+  - 修复新建工程后画幅或分辨率不符合选择的问题。升级旧工程时保留自动帧率，恢复缺失画布时不覆盖损坏的设置。
+  - 修复剪辑窗口提示错位及部分窄窗口操作不便的问题。共享工程未能登记时，会提示如何找回已保存的文件。
