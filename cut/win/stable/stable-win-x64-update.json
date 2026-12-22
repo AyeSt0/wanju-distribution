@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.0",
-  "hash": "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2",
-  "releaseNotes": "### 新功能\n- 模型设置按用途分组，图片、视频、配音和转写可分别选择默认模型。对话模型与迁移备份有了独立入口。\n\n### 优化改进\n- 从本机共享服务选择对话模型时，可使用免密连接和已配置的请求头。切换供应商后，模型列表随连接刷新。\n\n### 问题修复\n- 修复新建工程后画幅或分辨率不符合选择的问题。升级旧工程时保留自动帧率，恢复缺失画布时不覆盖损坏的设置。\n- 修复剪辑窗口提示错位及部分窄窗口操作不便的问题。共享工程未能登记时，会提示如何找回已保存的文件。",
+  "version": "1.5.1",
+  "hash": "e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9",
+  "releaseNotes": "### 优化改进\n- 加固打包瘦身策略与发布前内置引擎实装导入门禁，杜绝第三方运行库子目录被误清理。\n\n### 问题修复\n- 紧急修复内置自有密钥 AI 剪辑引擎启动报缺损模块导致无法对话与自动剪辑的问题。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373894917,
-    "sha256": "ef48421af9453c9c96d859a6ad62f4165bbafc2615be772d23ca1933b9e2ef4c",
-    "tarSha256": "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2"
+    "size": 373948279,
+    "sha256": "52f7c1d05c34c501b9e693d80d8137c1fd41ca4af8064d345752a7f37bdacc4d",
+    "tarSha256": "e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9"
   },
   "patches": {
-    "01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73": {
-      "file": "stable-win-x64-01e6537d3fc7a2630fd6fd793daa17da63735c9e848506c2652be20f124a5a73.patch",
-      "size": 116482,
-      "sha256": "ef0aa3e01a34d43dfc606016b0ac4a277a6edf6c4481f8bd7572f1325cfb9ea1"
+    "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2": {
+      "file": "stable-win-x64-f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2.patch",
+      "size": 81651,
+      "sha256": "99507c43b836fe93c0d769561863794774a83d721da51da33cd9932129d8c2e9"
     }
   }
 }

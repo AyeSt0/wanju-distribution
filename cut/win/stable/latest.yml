@@ -1,18 +1,14 @@
-version: 1.5.0
+version: 1.5.1
 files:
-  - url: WanJu-Cut-Setup-1.5.0-x64.exe
-    sha512: rsjscjThorShUVZRs89gB3GkmoXyCAT0i9XSO3L7byA5FQKGf6NcyQZAx7ugkUTmvSDPXkKqsS5CQSPhzGPjfw==
-    size: 338831236
-path: WanJu-Cut-Setup-1.5.0-x64.exe
-sha512: rsjscjThorShUVZRs89gB3GkmoXyCAT0i9XSO3L7byA5FQKGf6NcyQZAx7ugkUTmvSDPXkKqsS5CQSPhzGPjfw==
-releaseDate: '2026-12-19T08:30:01.363Z'
+  - url: WanJu-Cut-Setup-1.5.1-x64.exe
+    sha512: xvk7zEHxG54Efbc8m8nSAb6Z0dVEMHpfl99CmSg1NXTvWp4vPRnQmmIywHs5NTjrncYCi9A5xJl9S0wiajfkiA==
+    size: 338873086
+path: WanJu-Cut-Setup-1.5.1-x64.exe
+sha512: xvk7zEHxG54Efbc8m8nSAb6Z0dVEMHpfl99CmSg1NXTvWp4vPRnQmmIywHs5NTjrncYCi9A5xJl9S0wiajfkiA==
+releaseDate: '2026-12-22T10:37:52.122Z'
 releaseNotes: |
-  ### 新功能
-  - 模型设置按用途分组，图片、视频、配音和转写可分别选择默认模型。对话模型与迁移备份有了独立入口。
-
   ### 优化改进
-  - 从本机共享服务选择对话模型时，可使用免密连接和已配置的请求头。切换供应商后，模型列表随连接刷新。
+  - 加固打包瘦身策略与发布前内置引擎实装导入门禁，杜绝第三方运行库子目录被误清理。
 
   ### 问题修复
-  - 修复新建工程后画幅或分辨率不符合选择的问题。升级旧工程时保留自动帧率，恢复缺失画布时不覆盖损坏的设置。
-  - 修复剪辑窗口提示错位及部分窄窗口操作不便的问题。共享工程未能登记时，会提示如何找回已保存的文件。
+  - 紧急修复内置自有密钥 AI 剪辑引擎启动报缺损模块导致无法对话与自动剪辑的问题。
