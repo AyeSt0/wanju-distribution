@@ -1,14 +1,18 @@
-version: 1.5.1
+version: 1.5.2
 files:
-  - url: WanJu-Cut-Setup-1.5.1-x64.exe
-    sha512: xvk7zEHxG54Efbc8m8nSAb6Z0dVEMHpfl99CmSg1NXTvWp4vPRnQmmIywHs5NTjrncYCi9A5xJl9S0wiajfkiA==
-    size: 338873086
-path: WanJu-Cut-Setup-1.5.1-x64.exe
-sha512: xvk7zEHxG54Efbc8m8nSAb6Z0dVEMHpfl99CmSg1NXTvWp4vPRnQmmIywHs5NTjrncYCi9A5xJl9S0wiajfkiA==
-releaseDate: '2026-12-22T10:37:52.122Z'
+  - url: WanJu-Cut-Setup-1.5.2-x64.exe
+    sha512: ldYjXIXwoWy1qdnW5i6pjYrVBSL9esvhIJVEd9ro+8Tj6+ZpaHbAxpFYCwaTW+s9aI5+yzJTo4FZclzHxjipIQ==
+    size: 338882435
+path: WanJu-Cut-Setup-1.5.2-x64.exe
+sha512: ldYjXIXwoWy1qdnW5i6pjYrVBSL9esvhIJVEd9ro+8Tj6+ZpaHbAxpFYCwaTW+s9aI5+yzJTo4FZclzHxjipIQ==
+releaseDate: '2026-12-23T04:02:00.675Z'
 releaseNotes: |
+  ### 新功能
+  - AI 对话报错条、工作台错误提示 Toast 与渲染异常兜底均支持一键上传脱敏诊断日志并自动复制回执编号。
+
   ### 优化改进
-  - 加固打包瘦身策略与发布前内置引擎实装导入门禁，杜绝第三方运行库子目录被误清理。
+  - 全面汉化内置 AI 引擎报错、重试提示、桌面通知与启动失败页，并升级原生更新核心崩溃自愈与防锁能力。
 
   ### 问题修复
-  - 紧急修复内置自有密钥 AI 剪辑引擎启动报缺损模块导致无法对话与自动剪辑的问题。
+  - 隐藏默认露出的不可用代理项；修复更新安装失败后卡在「重启并更新」死循环的问题，支持直接重新下载。
+  - 修复首次启用试用或激活卡密后需重启才启动三端共享模型同步的问题。

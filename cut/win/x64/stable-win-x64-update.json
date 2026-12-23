@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.1",
-  "hash": "e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9",
-  "releaseNotes": "### 优化改进\n- 加固打包瘦身策略与发布前内置引擎实装导入门禁，杜绝第三方运行库子目录被误清理。\n\n### 问题修复\n- 紧急修复内置自有密钥 AI 剪辑引擎启动报缺损模块导致无法对话与自动剪辑的问题。",
+  "version": "1.5.2",
+  "hash": "ace958de5a04ae9ea81ec56630d41746ee7c8204adb7201313ef48bd9ec73a05",
+  "releaseNotes": "### 新功能\n- AI 对话报错条、工作台错误提示 Toast 与渲染异常兜底均支持一键上传脱敏诊断日志并自动复制回执编号。\n\n### 优化改进\n- 全面汉化内置 AI 引擎报错、重试提示、桌面通知与启动失败页，并升级原生更新核心崩溃自愈与防锁能力。\n\n### 问题修复\n- 隐藏默认露出的不可用代理项；修复更新安装失败后卡在「重启并更新」死循环的问题，支持直接重新下载。\n- 修复首次启用试用或激活卡密后需重启才启动三端共享模型同步的问题。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373948279,
-    "sha256": "52f7c1d05c34c501b9e693d80d8137c1fd41ca4af8064d345752a7f37bdacc4d",
-    "tarSha256": "e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9"
+    "size": 374001454,
+    "sha256": "89823e261f216ccb82bc89e634a8c9c68663679ee4c6bcdea5c34e639aa03c6a",
+    "tarSha256": "ace958de5a04ae9ea81ec56630d41746ee7c8204adb7201313ef48bd9ec73a05"
   },
   "patches": {
-    "f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2": {
-      "file": "stable-win-x64-f89f9af7b83185d3271f0090f82bea5539c7a8eccd78c52752689682fdc95eb2.patch",
-      "size": 81651,
-      "sha256": "99507c43b836fe93c0d769561863794774a83d721da51da33cd9932129d8c2e9"
+    "e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9": {
+      "file": "stable-win-x64-e093b749fbfce07a032cd93a21551c60f97a7b97b72bd161048dce8ee64a5ff9.patch",
+      "size": 188799,
+      "sha256": "09d8595fa81d843dfebbf9403f9fa8a9b423e6a9fe99df44ea120178db93a028"
     }
   }
 }
