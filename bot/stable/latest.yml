@@ -1,17 +1,15 @@
-version: 1.5.2
+version: 1.5.3
 files:
-  - url: WanJuBot-1.5.2-win-x64-Setup.exe
-    sha512: R/MS1M32EY3MHqWH1jNnSfOsDNO8XA80+5VmvMAe7YRntsbtdHGJ4JG5QZyOH5R8XbM+XHHITNc0o1D88xtCTA==
-    size: 268381664
-path: WanJuBot-1.5.2-win-x64-Setup.exe
-sha512: R/MS1M32EY3MHqWH1jNnSfOsDNO8XA80+5VmvMAe7YRntsbtdHGJ4JG5QZyOH5R8XbM+XHHITNc0o1D88xtCTA==
-releaseDate: '2026-12-23T04:00:01.600Z'
+  - url: WanJuBot-1.5.3-win-x64-Setup.exe
+    sha512: Uy9XZVcPFgXpOAKCjf91VqIaFkURva8t3KqvWzaED4iIQPtfi8SqPapTEXphW1u+l0wKzqw/mlXVG29yhmTEEg==
+    size: 268382809
+path: WanJuBot-1.5.3-win-x64-Setup.exe
+sha512: Uy9XZVcPFgXpOAKCjf91VqIaFkURva8t3KqvWzaED4iIQPtfi8SqPapTEXphW1u+l0wKzqw/mlXVG29yhmTEEg==
+releaseDate: '2026-12-23T11:20:04.350Z'
 releaseNotes: |
   ### 桌面端（Windows）
-  - **全场景报错一键上传诊断日志**：对话错误条、更新失败提示、单条消息与弹窗渲染异常兜底全部内嵌「上传日志」入口，自动预填当前报错并生成可复制回执单号；修复 `ModalErrorBoundary` 遮挡上传弹窗以及手机协同/局域网浏览器误显本机上报按钮的问题。
-  - **核心创作与三端联动修复**：优化 `ChatRepeatGuard` 豁免多步填表、上传、静默命令等正常写入工具防止误拦截；修复交接给玩剧剪辑时未落盘剧本、冷启动丢工程目录关联与阶段回退的问题；补齐主渲染进程异常恢复页、`DESKTOP_DEVICE_LIMIT` 自助换机入口与内置更新核心崩溃自愈升级。
-  - **体验与安全清理**：公告页屏蔽中文环境下无关海外活动卡片，同步升级 `better-auth`、`es-toolkit`、`http-cache-semantics` 安全依赖。
+  - **中文界面与运行提示彻底清扫**：全面清理中文语言包与公告历史中的残留海外服务文案，将防空转守卫与模型步数上限的运行期停止/提示文案全量转为清晰简体中文，并保持多步交接与续跑分类一致。
+  - **增量更新前台唤醒与安装稳健性优化**：Windows 增量更新重启现自动携带 `--updated` 标志主动前置唤醒窗口（不再落入后台）；取消 UAC 授权或安装失败时自动恢复进程工作目录；增量打包校验改用 4 MiB 流式分块哈希，突破大工程单缓冲上限。
 
   ### 移动端（Android）
-  - **修复免费桌面协同被手机授权拦截（P0）**：已配对桌面协同的快捷入口与抽屉重进不再受手机端 24 小时独立试用过期阻拦，真正落实「扫码连已激活电脑免费使用」。
-  - **独立对话与报错上传体验全面升级**：图片与文档附件真正传入大模型（不再只传文件名）；报错条行内一键上传日志采用持久化状态不丢回执；激活失败保留已输入卡密方便直接点击「换绑手机」；修复非 GMS 机型扫码泄漏摄像头与修改服务地址误清已粘贴密钥、过滤 Gemini 思考块。
+  - **与桌面端 v1.5.3 同步发版**：同步版本号与双端兼容校验，保持独立对话与免费桌面扫码协同稳定体验。

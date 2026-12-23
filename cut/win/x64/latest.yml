@@ -1,18 +1,15 @@
-version: 1.5.2
+version: 1.5.3
 files:
-  - url: WanJu-Cut-Setup-1.5.2-x64.exe
-    sha512: ldYjXIXwoWy1qdnW5i6pjYrVBSL9esvhIJVEd9ro+8Tj6+ZpaHbAxpFYCwaTW+s9aI5+yzJTo4FZclzHxjipIQ==
-    size: 338882435
-path: WanJu-Cut-Setup-1.5.2-x64.exe
-sha512: ldYjXIXwoWy1qdnW5i6pjYrVBSL9esvhIJVEd9ro+8Tj6+ZpaHbAxpFYCwaTW+s9aI5+yzJTo4FZclzHxjipIQ==
-releaseDate: '2026-12-23T04:02:00.675Z'
+  - url: WanJu-Cut-Setup-1.5.3-x64.exe
+    sha512: IBUj6ruOOW5bKGJL1QiNNI3/bcX3Jc95vioG4j6quQf2xS/+oR3FR9Z4HztnBJhnhJ0XHfObPbgqoBO3Q0by/g==
+    size: 338883506
+path: WanJu-Cut-Setup-1.5.3-x64.exe
+sha512: IBUj6ruOOW5bKGJL1QiNNI3/bcX3Jc95vioG4j6quQf2xS/+oR3FR9Z4HztnBJhnhJ0XHfObPbgqoBO3Q0by/g==
+releaseDate: '2026-12-23T11:22:02.551Z'
 releaseNotes: |
-  ### 新功能
-  - AI 对话报错条、工作台错误提示 Toast 与渲染异常兜底均支持一键上传脱敏诊断日志并自动复制回执编号。
-
   ### 优化改进
-  - 全面汉化内置 AI 引擎报错、重试提示、桌面通知与启动失败页，并升级原生更新核心崩溃自愈与防锁能力。
+  - 导出与工程服务端报错全面中文化，导出的剪映草稿辅助说明同步改为中文「字幕样式说明.txt」与「原片素材说明.txt」。
+  - 全面修复工作台服务端静态类型检查并实现全仓四套工程零报错。
 
   ### 问题修复
-  - 隐藏默认露出的不可用代理项；修复更新安装失败后卡在「重启并更新」死循环的问题，支持直接重新下载。
-  - 修复首次启用试用或激活卡密后需重启才启动三端共享模型同步的问题。
+  - 清扫中文界面残留的英文术语与无关外部文案，参数化代理过期提示，准确显示对应引擎名称。
