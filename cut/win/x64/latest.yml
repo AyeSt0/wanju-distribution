@@ -1,15 +1,17 @@
-version: 1.5.3
+version: 1.5.4
 files:
-  - url: WanJu-Cut-Setup-1.5.3-x64.exe
-    sha512: IBUj6ruOOW5bKGJL1QiNNI3/bcX3Jc95vioG4j6quQf2xS/+oR3FR9Z4HztnBJhnhJ0XHfObPbgqoBO3Q0by/g==
-    size: 338883506
-path: WanJu-Cut-Setup-1.5.3-x64.exe
-sha512: IBUj6ruOOW5bKGJL1QiNNI3/bcX3Jc95vioG4j6quQf2xS/+oR3FR9Z4HztnBJhnhJ0XHfObPbgqoBO3Q0by/g==
-releaseDate: '2026-12-23T11:22:02.551Z'
+  - url: WanJu-Cut-Setup-1.5.4-x64.exe
+    sha512: GlnpKvfePHb0KVUqB26HHfhRug0+RYAALbepCX/oKecOcQx50Y9vJH3iYurjkyXypglb8NJXlM1o95KluNFUOQ==
+    size: 338919696
+path: WanJu-Cut-Setup-1.5.4-x64.exe
+sha512: GlnpKvfePHb0KVUqB26HHfhRug0+RYAALbepCX/oKecOcQx50Y9vJH3iYurjkyXypglb8NJXlM1o95KluNFUOQ==
+releaseDate: '2026-12-23T14:16:16.553Z'
 releaseNotes: |
   ### 优化改进
-  - 导出与工程服务端报错全面中文化，导出的剪映草稿辅助说明同步改为中文「字幕样式说明.txt」与「原片素材说明.txt」。
-  - 全面修复工作台服务端静态类型检查并实现全仓四套工程零报错。
+  - 修复辅助模型未读取服务配置密钥、首轮省流模式漏注精简思考提示、退回导演补拍未写入离线交接单，以及三端用量统计重复计数问题并新增缓存命中率展示。
+  - 全端 AI 引擎启动、导出渲染、服务端接口与弹窗报错全面中文化，统一保留并展示 HTTP 状态码、进程退出码与机器错误码便于快速排障。
 
   ### 问题修复
-  - 清扫中文界面残留的英文术语与无关外部文案，参数化代理过期提示，准确显示对应引擎名称。
+  - 修复玩剧助理离线发送至玩剧剪辑时深链携带工程目录被静默丢弃的问题，现自动直绑对应三端共享工程。
+  - 修复剪映草稿导出中视频与文字/字幕图层 Z 序错位及自定义字体绝对路径不可迁移的问题，并同步修复批量导出吞掉 60fps 与母版预设的去重缺陷。
+  - 加固剪辑工具原子写盘、合并编辑延迟提交、字幕烧录自定义字体与空白行容错，并升级内置路由依赖修复安全告警。
