@@ -1,18 +1,8 @@
-version: 1.5.4
+version: 1.5.5
 files:
-  - url: WanJuBot-1.5.4-win-x64-Setup.exe
-    sha512: ZEM32S0ul+6sVdisCHIFwgzRGFnQhxUonMr/AbDe6LKT1hOPjPe7NsJuaAs8l2jxj5sJzhDdLGykT876pUlulA==
-    size: 268397562
-path: WanJuBot-1.5.4-win-x64-Setup.exe
-sha512: ZEM32S0ul+6sVdisCHIFwgzRGFnQhxUonMr/AbDe6LKT1hOPjPe7NsJuaAs8l2jxj5sJzhDdLGykT876pUlulA==
-releaseDate: '2026-12-23T13:52:11.880Z'
-releaseNotes: |
-  ### 桌面端（Windows）
-  - **AI 专家知识检索全驱动打通与「投喂蒸馏」一期上线（P0）**：新增驱动无关的内置工具 `expert_knowledge_search` 与 `expert_knowledge_read`，彻底打通国内模型与中转站对专家知识包的按需检索；AI 专家中心新增「投喂蒸馏」预览入库、编辑与导出，并在官方知识包升级时严格保留用户已投喂的 `knowledge/fed/` 资料；同步修复导入长中文专家招募 400 崩溃、代码块 `#` 误拆与重名冲突。
-  - **三端协同与统计精度全面对齐**：`.wjpkg` 跨机导入优先按相对路径解析导出清单并自动重绑 `cut/.film/director-handoff.json`；三端共享用量账本统一非缓存输入口径并兼容历史记录，消除跨端统计偏差；副模型槽位补齐 `preset:` 与 Gemini 兼容，Claude Code 引擎支持深度推理档位，局域网伴侣桥接优先固定端口 `17865` 减少重启断连。
-  - **体验与提示词清扫**：清理内置技能 XML 标签、系统提示词与模板链接残留，阻止旧短剧技能与已招募专家冲突，官方短剧技能升级改为原子切换并用统一弹窗替代原生确认框。
-  - **全场景报错中文化并规范附带状态码与错误码**：全端对话错误条、渲染异常兜底、更新/授权弹窗、本地接口与移动端桥接统一接入中文报错转译层，网络/模型接口/系统异常均转为清晰简体中文并保留 `HTTP xxx` 与机器错误码（原始详情收进折叠区并支持一键诊断上报）。
-
-  ### 移动端（Android）
-  - **核心附件、扫码与保存能力闭环（P0）**：将本机代理请求上限由 512 KiB 放宽至 12 MiB 根治手机发图 413 拒发；修复系统文件选择器灰显全部文本/剧本文件的问题；内置纯 JS `jsQR` 解码与「从相册选二维码」彻底适配无 GMS 国产机型并修复切后台摄像头泄漏。
-  - **桌面协同与离线授权全面加固**：桌面协同页新增原生媒体下载与保存相册（`MediaStore`），修复二次进入按返回键落入 `about:blank` 空白页与 `wanjubot://pair?address=...` 深链丢参；内置纯 JS Ed25519 验签覆盖 Android 8–12 离线校验并消除启动竞态；修复滑块拖动断触及后台重连打断输入法与清空诊断草稿。
+  - url: WanJuBot-1.5.5-win-x64-Setup.exe
+    sha512: HNQ/eIcnBHq04eyzCxijW8KO2iCZb5kaZ/PlUdDJ6NkM39cftpq2H4BphChQuWpWJNb+7/w8/Dz+llHUcfOHAQ==
+    size: 268407285
+path: WanJuBot-1.5.5-win-x64-Setup.exe
+sha512: HNQ/eIcnBHq04eyzCxijW8KO2iCZb5kaZ/PlUdDJ6NkM39cftpq2H4BphChQuWpWJNb+7/w8/Dz+llHUcfOHAQ==
+releaseDate: '2026-12-24T05:22:36.250Z'
