@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.5",
-  "hash": "fe7c8f2ec0eb43508a0654d28f43aee2d92cfa477b691682a58f127ed2044379",
+  "version": "1.6.0",
+  "hash": "fc9c07d81bf0ae16e6fb4d465d8c56be82d0b01ef1a9ccda912fbae25a4a2301",
   "artifact": {
     "file": "stable-win-x64-wanju-bot.tar.zst",
-    "size": 307716376,
-    "sha256": "ec7701164312643092855165b3693fa90fe8ab2a52f189a411ecc5edad4820e1",
-    "tarSha256": "fe7c8f2ec0eb43508a0654d28f43aee2d92cfa477b691682a58f127ed2044379"
+    "size": 307740911,
+    "sha256": "76b63b055652487d59d641a898c3fd8d1f7785faedfd746e6ae7a060782f95da",
+    "tarSha256": "fc9c07d81bf0ae16e6fb4d465d8c56be82d0b01ef1a9ccda912fbae25a4a2301"
   },
   "patches": {
-    "fc04bad570ffc233e64b7e769c81b0743bfa3c3c28b636c9a1c6e57c02fc34ba": {
-      "file": "stable-win-x64-fc04bad570ffc233e64b7e769c81b0743bfa3c3c28b636c9a1c6e57c02fc34ba.patch",
-      "size": 378030,
-      "sha256": "3f4a8166e988f97ac7b272e521d2e4a61c150637f991229373a807b6cb46e17b"
+    "fe7c8f2ec0eb43508a0654d28f43aee2d92cfa477b691682a58f127ed2044379": {
+      "file": "stable-win-x64-fe7c8f2ec0eb43508a0654d28f43aee2d92cfa477b691682a58f127ed2044379.patch",
+      "size": 782721,
+      "sha256": "38e653fa7e613def335357073a3e06b8ea601b2515928f7df63a453aa5f4a33c"
     }
   }
 }

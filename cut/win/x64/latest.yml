@@ -1,16 +1,16 @@
-version: 1.5.5
+version: 1.6.0
 files:
-  - url: WanJu-Cut-Setup-1.5.5-x64.exe
-    sha512: lAhfJXLcXbSu6geDSJqulw+p+1loDTs3bGiBBkGfZkDzL6e3nc9xRzYzS9FRf8669KsZXbR4DYY67jVzSoRe4w==
-    size: 338929234
-path: WanJu-Cut-Setup-1.5.5-x64.exe
-sha512: lAhfJXLcXbSu6geDSJqulw+p+1loDTs3bGiBBkGfZkDzL6e3nc9xRzYzS9FRf8669KsZXbR4DYY67jVzSoRe4w==
-releaseDate: '2026-12-24T05:29:05.276Z'
+  - url: WanJu-Cut-Setup-1.6.0-x64.exe
+    sha512: JuoriDyrA+u8iu/oSgNfMaV2bMpPg/zAwvO38hjLRNfOcQPke38+PNXU4nVE6j/5PPS5paLDvtYXkCtIODeouw==
+    size: 338933659
+path: WanJu-Cut-Setup-1.6.0-x64.exe
+sha512: JuoriDyrA+u8iu/oSgNfMaV2bMpPg/zAwvO38hjLRNfOcQPke38+PNXU4nVE6j/5PPS5paLDvtYXkCtIODeouw==
+releaseDate: '2026-12-24T09:44:53.846Z'
 releaseNotes: |
   ### 优化改进
-  - 升级内置 Rust 授权与原子增量更新核心（支持多产品别名授权、消除 Windows 重启后 PID 复用锁死锁、工程包覆盖原子回滚与只读配置清理），同步补齐安装防护白名单。
+  - 全面对齐原生 Rust 授权核心的多产品与别名授权范围，统一本地与离线验签兼容性；同步升级内置原子更新与跨进程锁核心。
 
   ### 问题修复
-  - 修复中文化编码器报错阻断硬件加速自动降级的问题，以及登录鉴权中文化导致对话「切换账号」按钮隐藏与无音轨/超时提示分支失配的问题。
-  - 修复通过快捷入口打开已有三端共享工程时静默覆写原有画幅与帧率的问题，并修复已打开标签页丢失跨端交接提示词的问题。
-  - 修复时间轴播放速度与片段变速相消（如 2× 片段配合 0.5× 预览）时的音频静音、截断与越界播放，并加固跨源样式表字体采集与批量字幕注入校验。
+  - 修复跨进程共享锁在 Windows 重启后 PID 复用死锁问题，并将进程时间探测切换为异步非阻塞方式彻底消除服务卡顿。
+  - 根治 AI 代理异步启动期间关闭标签或中断时遗留孤儿后台进程的问题，并修复并发编辑合并重试可能复活已删内容的边界缺陷。
+  - 清理内置 AI 引擎报错多余重复的 `-32603` 后缀，全面中文化字幕转写与翻译失败提示并保留状态码与错误码，同时加固批量字幕样式注入校验。
