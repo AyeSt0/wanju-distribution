@@ -1,8 +1,8 @@
-version: 1.6.0
+version: 1.6.1
 files:
-  - url: WanJuBot-1.6.0-win-x64-Setup.exe
-    sha512: Q0XXmmNCPix9kgn/5L2PkQNZ22XriGYGakjzCA5U4Ob7kO7m/Y63Xuj/5+ADcZV2/LSsh2XVLMfnbI+66XXwNw==
-    size: 268425325
-path: WanJuBot-1.6.0-win-x64-Setup.exe
-sha512: Q0XXmmNCPix9kgn/5L2PkQNZ22XriGYGakjzCA5U4Ob7kO7m/Y63Xuj/5+ADcZV2/LSsh2XVLMfnbI+66XXwNw==
-releaseDate: '2026-12-24T09:44:04.185Z'
+  - url: WanJuBot-1.6.1-win-x64-Setup.exe
+    sha512: 7Ve88KOxHvPow8cEs8Ge9HLEuRIuatU6Yjs/rzNcKY9flaS94xweOd6nfrGj2usanHVt6aAp5Shvxwa449Bcjw==
+    size: 268426793
+path: WanJuBot-1.6.1-win-x64-Setup.exe
+sha512: 7Ve88KOxHvPow8cEs8Ge9HLEuRIuatU6Yjs/rzNcKY9flaS94xweOd6nfrGj2usanHVt6aAp5Shvxwa449Bcjw==
+releaseDate: '2026-12-24T17:37:17.193Z'

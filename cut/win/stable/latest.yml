@@ -1,16 +1,15 @@
-version: 1.6.0
+version: 1.6.1
 files:
-  - url: WanJu-Cut-Setup-1.6.0-x64.exe
-    sha512: JuoriDyrA+u8iu/oSgNfMaV2bMpPg/zAwvO38hjLRNfOcQPke38+PNXU4nVE6j/5PPS5paLDvtYXkCtIODeouw==
-    size: 338933659
-path: WanJu-Cut-Setup-1.6.0-x64.exe
-sha512: JuoriDyrA+u8iu/oSgNfMaV2bMpPg/zAwvO38hjLRNfOcQPke38+PNXU4nVE6j/5PPS5paLDvtYXkCtIODeouw==
-releaseDate: '2026-12-24T09:44:53.846Z'
+  - url: WanJu-Cut-Setup-1.6.1-x64.exe
+    sha512: 55fEjQTAO52+PgEbT1bTt/sgv/OgUSDzXBycJE7RrG7pH2w7LRBBbac0DD2LHBsnn2Els4Gl9Dk7noAS4sQNrw==
+    size: 338936926
+path: WanJu-Cut-Setup-1.6.1-x64.exe
+sha512: 55fEjQTAO52+PgEbT1bTt/sgv/OgUSDzXBycJE7RrG7pH2w7LRBBbac0DD2LHBsnn2Els4Gl9Dk7noAS4sQNrw==
+releaseDate: '2026-12-25T05:26:10.966Z'
 releaseNotes: |
   ### 优化改进
-  - 全面对齐原生 Rust 授权核心的多产品与别名授权范围，统一本地与离线验签兼容性；同步升级内置原子更新与跨进程锁核心。
+  - 为内置 AI 剪辑代理新增连续重复工具调用与连错循环熔断（TOOL_LOOP_DETECTED），并全面补齐导出池、字幕轨道翻译与更新弹窗的中文错误与状态码/退出码展示。
 
   ### 问题修复
-  - 修复跨进程共享锁在 Windows 重启后 PID 复用死锁问题，并将进程时间探测切换为异步非阻塞方式彻底消除服务卡顿。
-  - 根治 AI 代理异步启动期间关闭标签或中断时遗留孤儿后台进程的问题，并修复并发编辑合并重试可能复活已删内容的边界缺陷。
-  - 清理内置 AI 引擎报错多余重复的 `-32603` 后缀，全面中文化字幕转写与翻译失败提示并保留状态码与错误码，同时加固批量字幕样式注入校验。
+  - 修复跨进程共享锁在不支持硬链接卷上的活锁恢复安全性、同步锁 PID 复用缓存预热与磁盘满（ENOSPC）误触发硬件编码降级拉黑的问题。
+  - 修复非提权增量更新提前停止工作台后台、浏览器崩溃未触发池自动重启、含百分号文件名报 500 及静帧导出取消漏停转码进程的问题。
