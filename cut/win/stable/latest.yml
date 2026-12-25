@@ -1,16 +1,16 @@
-version: 1.7.0
+version: 1.7.1
 files:
-  - url: WanJu-Cut-Setup-1.7.0-x64.exe
-    sha512: ddLFIriBOJ+go99KWEfXzYDLCUr3X4/OGKJUKXf0Ls7PuTtKhcJYNqSMh9DV4PE140u049G711fFCsmTl6mEoA==
-    size: 339007448
-path: WanJu-Cut-Setup-1.7.0-x64.exe
-sha512: ddLFIriBOJ+go99KWEfXzYDLCUr3X4/OGKJUKXf0Ls7PuTtKhcJYNqSMh9DV4PE140u049G711fFCsmTl6mEoA==
-releaseDate: '2026-12-25T09:01:41.292Z'
+  - url: WanJu-Cut-Setup-1.7.1-x64.exe
+    sha512: dhnuNlhG9Z3+s6zsCAX+6uIIuLU1Vm9U8pnNlQAjGl5NCEx/SlN/Qwh6IQdglrD4N5NYf8K8FvkIy/sh409bwQ==
+    size: 339017303
+path: WanJu-Cut-Setup-1.7.1-x64.exe
+sha512: dhnuNlhG9Z3+s6zsCAX+6uIIuLU1Vm9U8pnNlQAjGl5NCEx/SlN/Qwh6IQdglrD4N5NYf8K8FvkIy/sh409bwQ==
+releaseDate: '2026-12-25T12:59:06.916Z'
 releaseNotes: |
-  ### 新功能
-  - 升级原生 Rust 音频波形与节拍分析引擎：时间轴波形新增同画布重拍与节拍刻度线，右键音频或带音轨视频片段可「智能检测节拍并生成卡点标记」，自动识别 BPM 并生成支持磁吸对齐与一键撤销的橙/黄双色卡点标记。
-  - 升级导出中心商业 4K 包装面板与审片预览：新增 6 套品牌美学三色实时色板、5 种镜头字卡版式与明暗反差实时蒙版预览、4K 商业交付护栏状态条，支持零版权 48kHz 配乐落版切入合成、自动铺入时间线与在线试听，导出队列可直接弹窗查看终检 QA 审片条。
-  - 新增跨端交接与手机伴侣一键批量入轨：共享工程交接简报新增「一键导入时间线」（自动兼容分镜交接包、镜头卡与批量视频素材并标记已接收），手机伴侣新增「一键批量入轨」按拍摄顺序直落时间线。
-
   ### 优化改进
-  - 加固内置对话剪辑引擎子进程退出诊断与发布打包依赖校验：AI 子进程异常退出统一以清晰简体中文展示退出码、机器错误码及最后错误输出摘要。
+  - 加固诊断日志二段式 Ed25519 租约令牌脱敏、FFmpeg 锐化与音视频流标签注入拦截、QA 审片条软链接覆写防护与外部素材项目内审片条落盘，以及短剧与 TVC 接口全中文错误码提示。
+
+  ### 问题修复
+  - 修复原生 Rust 知识库检索、校验包解压与音频分析参数对齐及非有限数值校验，并升级 RIFF/WAVE 多块遍历头解析器（完整支持 16/24/32-bit PCM、32-bit Float 与 WAVE_FORMAT_EXTENSIBLE，拦截损坏或压缩 WAV 误作裸 PCM 解析）。
+  - 升级手机伴侣最近上传列表多选勾选入轨（自动勾选新上传兼容素材、取消已入轨素材防重复铺轨，并对 .heic/.heif 给出清晰提示与自动跳过兼容）。
+  - 持久化保存导出中心商业 4K 三色品牌色板、交付策略与终检 QA 审片条开关，精准校准「4K 商业交付护栏」激活状态提示，并修复跨项目切换时节拍检测竞态串写标记问题。
