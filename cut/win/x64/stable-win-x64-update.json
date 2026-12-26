@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.7.2",
-  "hash": "9d405d2c176d910741d3560f4f453a8e32e2452e713ff9c6185755ab9cc87030",
-  "releaseNotes": "### 优化改进\n- 修复含中文路径或素材名的英文底层报错漏翻问题；为工作台断连横幅、项目库与示例导入、画面预览异常、代理转码与预览缓存及本地模型下载全面补齐简体中文错误码与一键「反馈 / 上传日志」按钮。\n- 加固音频分析非有限/非正采样参数拦截（INVALID_AUDIO_PARAMS）、RIFF/WAVE 块数上限（4096）与 0xFFFFFFFF 流式 WAV 长度兼容，并新增 QA 审片条祖先目录软链接与 Windows 目录联接（Junction）逐级拦截。\n\n### 问题修复\n- 将技能扩展目录、官方示例画廊与视觉分割/追踪模型下载全面切换至玩剧国内加速源并缩短连接超时，远端不可达时无损回退本地内置种子，修复切换音效/特效素材标签误触扩展索引请求与骨架屏常驻问题。\n- 全链路过滤良性 ResizeObserver 布局循环通知，修复拖拽调整剪辑面板尺寸时误触发画面预览崩溃遮罩的问题，并中文化首帧渲染超时报错（PREVIEW_FIRST_FRAME_TIMEOUT）。",
+  "version": "1.7.3",
+  "hash": "c397a18dae12b123d1a37d49954c6f990ab84b211b7faa493d6e1ecac44ba744",
+  "releaseNotes": "### 新功能\n- 新增三部 MV 示例，复制到项目库后就能动手剪辑。\n\n### 优化改进\n- 首次打开空白工程时自动铺入导演镜头。双击工程文件重新打开时，已更新的镜头会自动替换素材，保留你的裁剪、调色和位置。\n\n### 问题修复\n- 修复示例下载卡住、预览时重复下载工程的问题。\n- 修复倒放视频分割后画面顺序错乱的问题，变速后也能按播放顺序切分。\n- 从导演或手机导入的素材不再放到隐藏、静音或锁定的轨道上。\n- 同步镜头时按裁剪、变速和补拍后的实际时长追加，避免新画面与片尾重叠、字幕错位。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 373974430,
-    "sha256": "ce87dab271ff69cf5ffc645bde63b9009d54d872b6dfa72f01a61ba19a84cdfd",
-    "tarSha256": "9d405d2c176d910741d3560f4f453a8e32e2452e713ff9c6185755ab9cc87030"
+    "size": 374765106,
+    "sha256": "d0a341c7688bb493d2d67e8a9e667ff68a77661de6290915d5ee7b69155de082",
+    "tarSha256": "c397a18dae12b123d1a37d49954c6f990ab84b211b7faa493d6e1ecac44ba744"
   },
   "patches": {
-    "bafa7c87b277ee1c61efad74616992f9c197fa61d0c1ccd61e657acf2ef71782": {
-      "file": "stable-win-x64-bafa7c87b277ee1c61efad74616992f9c197fa61d0c1ccd61e657acf2ef71782.patch",
-      "size": 388361,
-      "sha256": "378794a998467a88d28fbea074a16cb14c09d60ef86350c3b31940ede739e106"
+    "9d405d2c176d910741d3560f4f453a8e32e2452e713ff9c6185755ab9cc87030": {
+      "file": "stable-win-x64-9d405d2c176d910741d3560f4f453a8e32e2452e713ff9c6185755ab9cc87030.patch",
+      "size": 1349406,
+      "sha256": "8613eb2182d4c846d34f3d5f0f983009e11d1e7c51be1d5d486546509b17a5ef"
     }
   }
 }

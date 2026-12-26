@@ -1,16 +1,20 @@
-version: 1.7.2
+version: 1.7.3
 files:
-  - url: WanJu-Cut-Setup-1.7.2-x64.exe
-    sha512: H2fw5y3FmpBXH88tARsqpiKZSUIENYB252WQcodJf/rsz6XZTWCb0SHamDoIzLICy/8SAnCmBgJ9hTVXHEKyQw==
-    size: 338915411
-path: WanJu-Cut-Setup-1.7.2-x64.exe
-sha512: H2fw5y3FmpBXH88tARsqpiKZSUIENYB252WQcodJf/rsz6XZTWCb0SHamDoIzLICy/8SAnCmBgJ9hTVXHEKyQw==
-releaseDate: '2026-12-25T16:23:56.697Z'
+  - url: WanJu-Cut-Setup-1.7.3-x64.exe
+    sha512: h0AlORVY2Ma0BTK5xqX35eRqQqzMcrbCA5lo0VnkrBieqVYMyxx1MekQbe0uHQauSN3ZXdYUlzJ+AHr7vv/CAw==
+    size: 339677000
+path: WanJu-Cut-Setup-1.7.3-x64.exe
+sha512: h0AlORVY2Ma0BTK5xqX35eRqQqzMcrbCA5lo0VnkrBieqVYMyxx1MekQbe0uHQauSN3ZXdYUlzJ+AHr7vv/CAw==
+releaseDate: '2026-12-26T19:24:34.797Z'
 releaseNotes: |
+  ### 新功能
+  - 新增三部 MV 示例，复制到项目库后就能动手剪辑。
+
   ### 优化改进
-  - 修复含中文路径或素材名的英文底层报错漏翻问题；为工作台断连横幅、项目库与示例导入、画面预览异常、代理转码与预览缓存及本地模型下载全面补齐简体中文错误码与一键「反馈 / 上传日志」按钮。
-  - 加固音频分析非有限/非正采样参数拦截（INVALID_AUDIO_PARAMS）、RIFF/WAVE 块数上限（4096）与 0xFFFFFFFF 流式 WAV 长度兼容，并新增 QA 审片条祖先目录软链接与 Windows 目录联接（Junction）逐级拦截。
+  - 首次打开空白工程时自动铺入导演镜头。双击工程文件重新打开时，已更新的镜头会自动替换素材，保留你的裁剪、调色和位置。
 
   ### 问题修复
-  - 将技能扩展目录、官方示例画廊与视觉分割/追踪模型下载全面切换至玩剧国内加速源并缩短连接超时，远端不可达时无损回退本地内置种子，修复切换音效/特效素材标签误触扩展索引请求与骨架屏常驻问题。
-  - 全链路过滤良性 ResizeObserver 布局循环通知，修复拖拽调整剪辑面板尺寸时误触发画面预览崩溃遮罩的问题，并中文化首帧渲染超时报错（PREVIEW_FIRST_FRAME_TIMEOUT）。
+  - 修复示例下载卡住、预览时重复下载工程的问题。
+  - 修复倒放视频分割后画面顺序错乱的问题，变速后也能按播放顺序切分。
+  - 从导演或手机导入的素材不再放到隐藏、静音或锁定的轨道上。
+  - 同步镜头时按裁剪、变速和补拍后的实际时长追加，避免新画面与片尾重叠、字幕错位。
