@@ -1,15 +1,17 @@
-version: 1.7.3
+version: 1.7.4
 files:
-  - url: WanJuBot-1.7.3-win-x64-Setup.exe
-    sha512: 7xc3pkfmyqZ0t2wIsVCSzGPKmY1lc9Eym7JFD4Ktseyd2TEqHL7Rl5ZYCDtKHOj+fp/dfGJkaAOuOqMRN2ykuQ==
-    size: 268427006
-path: WanJuBot-1.7.3-win-x64-Setup.exe
-sha512: 7xc3pkfmyqZ0t2wIsVCSzGPKmY1lc9Eym7JFD4Ktseyd2TEqHL7Rl5ZYCDtKHOj+fp/dfGJkaAOuOqMRN2ykuQ==
-releaseDate: '2026-12-26T19:16:47.907Z'
+  - url: WanJuBot-1.7.4-win-x64-Setup.exe
+    sha512: X2l4b0sQlSmiQiIf2mbIZRSv+eE1SrCrNX5fs2mzoTu7/YO9kpL4lyR4ca9fNwydE0I9tRBeFhhUB9cl8dF0GQ==
+    size: 268430949
+path: WanJuBot-1.7.4-win-x64-Setup.exe
+sha512: X2l4b0sQlSmiQiIf2mbIZRSv+eE1SrCrNX5fs2mzoTu7/YO9kpL4lyR4ca9fNwydE0I9tRBeFhhUB9cl8dF0GQ==
+releaseDate: '2026-12-27T05:07:50.191Z'
 releaseNotes: |
   ### 桌面端（Windows）
-  - **避免重复发送。** 启动时连续按回车只发一次。等待授权期间修改消息、切换会话或模型后，不会再发出旧内容或清掉新草稿。
+  - **切换服务地址。** 改用另一家服务时，先填写对应的密钥，再获取模型或测试连接，避免沿用旧账号。
+  - **删除供应商。** 在导演或剪辑中移除共享账号后，助理不再把未改动的旧配置重新加回。清空内置密钥后，也不会自动多出一个相同的供应商。
+  - **保存设置。** 按 Esc 先关闭当前弹窗，不会连同设置页一起退出。更改默认模型后，如果无法确认保存结果，不再把旧模型显示为当前选择。
 
   ### 移动端（Android）
-  - **独立聊天的草稿按会话保留。** 切换会话后，文字和附件不会串到另一段对话，回复回到发起请求的会话。
-  - **附件与发送状态更准确。** 读取中移除的附件不会重新出现，连续点击发送也不会重复提交。
+  - **对话模型。** 手动修改服务地址后，不再把上一个地址的密钥带到新服务。
+  - **本地模型。** 首次获取 Ollama 模型列表后，如果只有一个模型就自动选中；有多个时，由你选择。

@@ -1,20 +1,16 @@
-version: 1.7.3
+version: 1.7.4
 files:
-  - url: WanJu-Cut-Setup-1.7.3-x64.exe
-    sha512: h0AlORVY2Ma0BTK5xqX35eRqQqzMcrbCA5lo0VnkrBieqVYMyxx1MekQbe0uHQauSN3ZXdYUlzJ+AHr7vv/CAw==
-    size: 339677000
-path: WanJu-Cut-Setup-1.7.3-x64.exe
-sha512: h0AlORVY2Ma0BTK5xqX35eRqQqzMcrbCA5lo0VnkrBieqVYMyxx1MekQbe0uHQauSN3ZXdYUlzJ+AHr7vv/CAw==
-releaseDate: '2026-12-26T19:24:34.797Z'
+  - url: WanJu-Cut-Setup-1.7.4-x64.exe
+    sha512: VJsz0g0gGvB/RXtHffvFXuTs/ZYBEHcEkiSiJoMuCI9CZ1zdRkheFy+Q8jGBYfczszgS7cFicoc6tMOJJyZITA==
+    size: 339683590
+path: WanJu-Cut-Setup-1.7.4-x64.exe
+sha512: VJsz0g0gGvB/RXtHffvFXuTs/ZYBEHcEkiSiJoMuCI9CZ1zdRkheFy+Q8jGBYfczszgS7cFicoc6tMOJJyZITA==
+releaseDate: '2026-12-27T05:10:08.572Z'
 releaseNotes: |
-  ### 新功能
-  - 新增三部 MV 示例，复制到项目库后就能动手剪辑。
-
   ### 优化改进
-  - 首次打开空白工程时自动铺入导演镜头。双击工程文件重新打开时，已更新的镜头会自动替换素材，保留你的裁剪、调色和位置。
+  - 共享模型的路由请求头会随配置更新。中转服务和官方账号分别保存，更换域名、端口或 HTTP/HTTPS 协议后不再沿用旧密钥。
 
   ### 问题修复
-  - 修复示例下载卡住、预览时重复下载工程的问题。
-  - 修复倒放视频分割后画面顺序错乱的问题，变速后也能按播放顺序切分。
-  - 从导演或手机导入的素材不再放到隐藏、静音或锁定的轨道上。
-  - 同步镜头时按裁剪、变速和补拍后的实际时长追加，避免新画面与片尾重叠、字幕错位。
+  - 测试连接时，接口报错、返回登录页或模型列表为空，不再显示连接成功。
+  - 粘贴完整接口地址后不再重复拼接路径。同一地址有多个账号时，添加对话模型可以直接选择已有连接，或填写新密钥。
+  - 已停用或未共享给剪辑的账号不再自动导入。无需密钥的本地服务不会在同步后消失。
