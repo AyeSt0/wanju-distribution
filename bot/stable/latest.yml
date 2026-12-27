@@ -1,17 +1,17 @@
-version: 1.7.4
+version: 1.8.0
 files:
-  - url: WanJuBot-1.7.4-win-x64-Setup.exe
-    sha512: X2l4b0sQlSmiQiIf2mbIZRSv+eE1SrCrNX5fs2mzoTu7/YO9kpL4lyR4ca9fNwydE0I9tRBeFhhUB9cl8dF0GQ==
-    size: 268430949
-path: WanJuBot-1.7.4-win-x64-Setup.exe
-sha512: X2l4b0sQlSmiQiIf2mbIZRSv+eE1SrCrNX5fs2mzoTu7/YO9kpL4lyR4ca9fNwydE0I9tRBeFhhUB9cl8dF0GQ==
-releaseDate: '2026-12-27T05:07:50.191Z'
+  - url: WanJuBot-1.8.0-win-x64-Setup.exe
+    sha512: zFqqbPRG/oGiUN4UU+qNj3e+Mq6dJPhpB4SyZsXFj5lPAwzjBenb4fJhq+bB0NsCoVa5kD8xphOjpJnbhNU62g==
+    size: 268467162
+path: WanJuBot-1.8.0-win-x64-Setup.exe
+sha512: zFqqbPRG/oGiUN4UU+qNj3e+Mq6dJPhpB4SyZsXFj5lPAwzjBenb4fJhq+bB0NsCoVa5kD8xphOjpJnbhNU62g==
+releaseDate: '2026-12-27T17:48:43.571Z'
 releaseNotes: |
   ### 桌面端（Windows）
-  - **切换服务地址。** 改用另一家服务时，先填写对应的密钥，再获取模型或测试连接，避免沿用旧账号。
-  - **删除供应商。** 在导演或剪辑中移除共享账号后，助理不再把未改动的旧配置重新加回。清空内置密钥后，也不会自动多出一个相同的供应商。
-  - **保存设置。** 按 Esc 先关闭当前弹窗，不会连同设置页一起退出。更改默认模型后，如果无法确认保存结果，不再把旧模型显示为当前选择。
+  - **用分镜生成视频。** 选择已配置的视频模型后，可以按模型调整提示词，预览修改效果，再决定使用新稿还是还原原文。
+  - **用图片控制画面。** 支持的模型可以指定首帧和尾帧，或添加多张参考图。图片比例不合适时，提交前会提示你调整。
+  - **插件市场更好找了。** 可以从侧边栏直接打开插件市场。切换页面后，不用重新授权已启用的插件。
+  - **登录后激活。** 可以在官网确认账号，直接使用已绑定的授权，不必再复制卡密。
 
   ### 移动端（Android）
-  - **对话模型。** 手动修改服务地址后，不再把上一个地址的密钥带到新服务。
-  - **本地模型。** 首次获取 Ollama 模型列表后，如果只有一个模型就自动选中；有多个时，由你选择。
+  - **设置每个镜头的时长和清晰度。** 在手机上批量生成视频时，可以填写单镜时长、选择分辨率。提交前可在确认页核对画幅、时长和分辨率。

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.7.4",
-  "hash": "d39afd477fbd1cb5d65d18ea9df93975db8bae97a9f0c53ebf02ac218d61d499",
-  "releaseNotes": "### 优化改进\n- 共享模型的路由请求头会随配置更新。中转服务和官方账号分别保存，更换域名、端口或 HTTP/HTTPS 协议后不再沿用旧密钥。\n\n### 问题修复\n- 测试连接时，接口报错、返回登录页或模型列表为空，不再显示连接成功。\n- 粘贴完整接口地址后不再重复拼接路径。同一地址有多个账号时，添加对话模型可以直接选择已有连接，或填写新密钥。\n- 已停用或未共享给剪辑的账号不再自动导入。无需密钥的本地服务不会在同步后消失。",
+  "version": "1.8.0",
+  "hash": "eea454b5811f60fa3df2f42226a2a1ee49e37563d2aa78499fdd91f48b506904",
+  "releaseNotes": "### 新功能\n- 在画布或素材库生成视频时，可用两张图片指定首帧和尾帧，也可选多张参考图。可选方式取决于所用模型。\n- 部分视频模型支持一键调整提示词。调整后可以继续编辑或恢复原文，确认生成前不会提交任务。\n- 项目库侧栏新增「插件市场」入口，不用打开工程就能浏览插件。\n\n### 优化改进\n- 切换视频模型时，如果新模型不支持已选参考图，剪辑会先提示你更换模型或移除图片。\n\n### 问题修复\n- 修复同一账号重新验证已绑定卡密时，仍反复提示绑定的问题。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 374796689,
-    "sha256": "f0c63a96031e98db631b2e5112666c725ec86389ccdb77b63c5402081db24a8a",
-    "tarSha256": "d39afd477fbd1cb5d65d18ea9df93975db8bae97a9f0c53ebf02ac218d61d499"
+    "size": 374810467,
+    "sha256": "27672d9e5f14483d71b67525cc67fa9824086c5215a96388afd7cc9f777f3143",
+    "tarSha256": "eea454b5811f60fa3df2f42226a2a1ee49e37563d2aa78499fdd91f48b506904"
   },
   "patches": {
-    "c397a18dae12b123d1a37d49954c6f990ab84b211b7faa493d6e1ecac44ba744": {
-      "file": "stable-win-x64-c397a18dae12b123d1a37d49954c6f990ab84b211b7faa493d6e1ecac44ba744.patch",
-      "size": 119088,
-      "sha256": "76652b74141c5304d518d648d22c7b152e3c0342bceec3ff30b621ca0411e9c3"
+    "d39afd477fbd1cb5d65d18ea9df93975db8bae97a9f0c53ebf02ac218d61d499": {
+      "file": "stable-win-x64-d39afd477fbd1cb5d65d18ea9df93975db8bae97a9f0c53ebf02ac218d61d499.patch",
+      "size": 301001,
+      "sha256": "8c7bf5de9f3cdd9c9bac461d3f8a877d0d321a9eca6388e55cc329b2c7a6e0fb"
     }
   }
 }
