@@ -1,19 +1,17 @@
-version: 1.8.0
+version: 1.8.1
 files:
-  - url: WanJu-Cut-Setup-1.8.0-x64.exe
-    sha512: yMSvF5J50zeBDvmwEEMQ7SVzxWATilOrgIpd6s62csoNnJqra/k/e/7Cq+Ql0nX1al0MFSwF6kvofY8+IadTfg==
-    size: 339724104
-path: WanJu-Cut-Setup-1.8.0-x64.exe
-sha512: yMSvF5J50zeBDvmwEEMQ7SVzxWATilOrgIpd6s62csoNnJqra/k/e/7Cq+Ql0nX1al0MFSwF6kvofY8+IadTfg==
-releaseDate: '2026-12-27T17:48:03.756Z'
+  - url: WanJu-Cut-Setup-1.8.1-x64.exe
+    sha512: omIMc3/Sh+3Hdlp3+tLsAG7bzAv3ePiuT0D01INImcgShC/WMD3kVlVUTAkiar9Tx5nDZOPaG2lQn9VrKvV51g==
+    size: 339729326
+path: WanJu-Cut-Setup-1.8.1-x64.exe
+sha512: omIMc3/Sh+3Hdlp3+tLsAG7bzAv3ePiuT0D01INImcgShC/WMD3kVlVUTAkiar9Tx5nDZOPaG2lQn9VrKvV51g==
+releaseDate: '2026-12-27T20:12:34.846Z'
 releaseNotes: |
   ### 新功能
-  - 在画布或素材库生成视频时，可用两张图片指定首帧和尾帧，也可选多张参考图。可选方式取决于所用模型。
-  - 部分视频模型支持一键调整提示词。调整后可以继续编辑或恢复原文，确认生成前不会提交任务。
-  - 项目库侧栏新增「插件市场」入口，不用打开工程就能浏览插件。
+  - 首页左侧工具栏、工作台顶栏与「设置 → 软件授权」顶部新增常驻「玩剧账号」登录入口；本机已激活卡密后无需先解绑，即可随时一键同步或切换官网已绑卡密，并使用官方云境模型与算力点。
 
   ### 优化改进
-  - 切换视频模型时，如果新模型不支持已选参考图，剪辑会先提示你更换模型或移除图片。
+  - 对话模型与本地命令行工具（Claude Code / Codex CLI）实时会话默认遵循模型原生思考强度，不足两档的模型自动隐藏「思考强度」设置行。
 
   ### 问题修复
-  - 修复同一账号重新验证已绑定卡密时，仍反复提示绑定的问题。
+  - 修复素材库 AI 生图结果解析与画布未设置默认模型时的回退问题；补齐生成服务简体中文报错提示、状态错误码与一键「反馈 / 上传日志」入口。
