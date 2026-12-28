@@ -1,17 +1,15 @@
-version: 1.8.1
+version: 1.8.2
 files:
-  - url: WanJu-Cut-Setup-1.8.1-x64.exe
-    sha512: omIMc3/Sh+3Hdlp3+tLsAG7bzAv3ePiuT0D01INImcgShC/WMD3kVlVUTAkiar9Tx5nDZOPaG2lQn9VrKvV51g==
-    size: 339729326
-path: WanJu-Cut-Setup-1.8.1-x64.exe
-sha512: omIMc3/Sh+3Hdlp3+tLsAG7bzAv3ePiuT0D01INImcgShC/WMD3kVlVUTAkiar9Tx5nDZOPaG2lQn9VrKvV51g==
-releaseDate: '2026-12-27T20:12:34.846Z'
+  - url: WanJu-Cut-Setup-1.8.2-x64.exe
+    sha512: g62DPsPWQuf941qzauSoO6PH8TE67q5J3AWb/6duzrk0iVkW7BrD7KjpM1Vjgff77YSbyz+bg08jqWXyORM72A==
+    size: 339758167
+path: WanJu-Cut-Setup-1.8.2-x64.exe
+sha512: g62DPsPWQuf941qzauSoO6PH8TE67q5J3AWb/6duzrk0iVkW7BrD7KjpM1Vjgff77YSbyz+bg08jqWXyORM72A==
+releaseDate: '2026-12-28T01:08:55.459Z'
 releaseNotes: |
   ### 新功能
-  - 首页左侧工具栏、工作台顶栏与「设置 → 软件授权」顶部新增常驻「玩剧账号」登录入口；本机已激活卡密后无需先解绑，即可随时一键同步或切换官网已绑卡密，并使用官方云境模型与算力点。
-
-  ### 优化改进
-  - 对话模型与本地命令行工具（Claude Code / Codex CLI）实时会话默认遵循模型原生思考强度，不足两档的模型自动隐藏「思考强度」设置行。
+  - 「玩剧账号」与「设置 → 模型与算力」全新同步 13 款 WanJu_ 官方映射模型目录，配备官方品牌矢量图标、四档品质分级徽章（入门 / 标准 / 优选 / 旗舰）、实时在线/维护状态与「1 分钱 1 点」（10 点/张起，1 毛钱/张）透明算力报价；新老已绑有效订阅统一按月获赠算力点（个人版 3,500 点 / 创作者版 14,000 点 / 团队版每席 11,000 点）。
+  - 玩剧官方通道全面解锁参考图生图、多图参考生视频、首尾帧过渡（Seedance 2.5 Pro 1080P）与全模态参考视频生视频（Seedance 2.0 / 2.6 全模态版、Seedance 2.5 Pro、万相 4.5 Prime），素材库与画布均可直接导入本机图片、视频与音频作为生成参考。
 
   ### 问题修复
-  - 修复素材库 AI 生图结果解析与画布未设置默认模型时的回退问题；补齐生成服务简体中文报错提示、状态错误码与一键「反馈 / 上传日志」入口。
+  - 三代官方模型标识全面无感兼容迁移，完整保留历史工程配置与在途视频任务找回记录，并加固桌面安装包内置 AI 引擎运行时模块校验门禁与全中文错误码/一键上传诊断日志。
