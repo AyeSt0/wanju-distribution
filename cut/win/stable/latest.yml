@@ -1,12 +1,14 @@
-version: 1.8.3
+version: 1.8.4
 files:
-  - url: WanJu-Cut-Setup-1.8.3-x64.exe
-    sha512: VU9y67xPDRElnTKEDolKGBi9quy1A/uu+bA0xh5MQ06INhKRU/01PtcZassV6GtYG8HHn1W4Y3nceyCXYYJBzA==
-    size: 339758982
-path: WanJu-Cut-Setup-1.8.3-x64.exe
-sha512: VU9y67xPDRElnTKEDolKGBi9quy1A/uu+bA0xh5MQ06INhKRU/01PtcZassV6GtYG8HHn1W4Y3nceyCXYYJBzA==
-releaseDate: '2026-12-28T12:43:59.256Z'
+  - url: WanJu-Cut-Setup-1.8.4-x64.exe
+    sha512: CQsM3iiMiNBKgDouH8hkXS8WR6K6hQXbhiexTonEBv2JkvF8JbpzLn76ClklN8f1FJ3TWCAR3lMGZmBy+8L9NQ==
+    size: 339759423
+path: WanJu-Cut-Setup-1.8.4-x64.exe
+sha512: CQsM3iiMiNBKgDouH8hkXS8WR6K6hQXbhiexTonEBv2JkvF8JbpzLn76ClklN8f1FJ3TWCAR3lMGZmBy+8L9NQ==
+releaseDate: '2026-12-28T19:07:10.516Z'
 releaseNotes: |
+  ### 优化改进
+  - 完善安装器与自动更新的异常残留边界保护：原安装目录失效时提示运行完整安装包重装，避免静默安装重复副本，常规原地升级、工程目录安全保护与正常卸载体验保持稳定。
+
   ### 问题修复
-  - 修复玩剧官方生图模型 WanJu_Image_Fast 在 4:3（1536×1152）与 3:4（1152×1536）画幅下的像素尺寸参数偏差，全面对齐 7 种官方画幅规格。
-  - 修复玩剧官方生图模型 WanJu_Midjourney_V7 请求携带像素尺寸导致的 HTTP 400 报错，现仅透传 aspect_ratio 画幅比例并保留三代模型标识兼容。
+  - 修复 Windows 安装器在手动移动或删除安装目录后因残留孤立注册表项锁死无法重装的问题，现可自动识别并清理失效注册表记录后顺利重新安装，绝不触碰已移走的目录与文件。

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "1.8.3",
-  "hash": "bd15f051d6b4a6fd3cddca2f9a1bb6c0139c973596eade2fa75cdb7520422614",
-  "releaseNotes": "### 问题修复\n- 修复玩剧官方生图模型 WanJu_Image_Fast 在 4:3（1536×1152）与 3:4（1152×1536）画幅下的像素尺寸参数偏差，全面对齐 7 种官方画幅规格。\n- 修复玩剧官方生图模型 WanJu_Midjourney_V7 请求携带像素尺寸导致的 HTTP 400 报错，现仅透传 aspect_ratio 画幅比例并保留三代模型标识兼容。",
+  "version": "1.8.4",
+  "hash": "1002a2e809378265b08943676a4f2151ba335405fde7d29cffc76b13d8c0db93",
+  "releaseNotes": "### 优化改进\n- 完善安装器与自动更新的异常残留边界保护：原安装目录失效时提示运行完整安装包重装，避免静默安装重复副本，常规原地升级、工程目录安全保护与正常卸载体验保持稳定。\n\n### 问题修复\n- 修复 Windows 安装器在手动移动或删除安装目录后因残留孤立注册表项锁死无法重装的问题，现可自动识别并清理失效注册表记录后顺利重新安装，绝不触碰已移走的目录与文件。",
   "artifact": {
     "file": "stable-win-x64-wanju-cut.tar.zst",
-    "size": 374804460,
-    "sha256": "527cf9fff1c65257adbf2970b2075877dbc8b16c10a09d77d0f0578677ffdd08",
-    "tarSha256": "bd15f051d6b4a6fd3cddca2f9a1bb6c0139c973596eade2fa75cdb7520422614"
+    "size": 374804162,
+    "sha256": "7652dec69315f3862bef9021ae2a0aabdd37b411d46c815fead7f0b43f7ef426",
+    "tarSha256": "1002a2e809378265b08943676a4f2151ba335405fde7d29cffc76b13d8c0db93"
   },
   "patches": {
-    "f0a5c1f60895fffa80ead08e0ee32dfc8cdc66662aa588e2681990ebb860823a": {
-      "file": "stable-win-x64-f0a5c1f60895fffa80ead08e0ee32dfc8cdc66662aa588e2681990ebb860823a.patch",
-      "size": 7935,
-      "sha256": "fb7eaf29b72f12b5811e34133fcc111731e94a349fe359acb095da9ff4f17148"
+    "bd15f051d6b4a6fd3cddca2f9a1bb6c0139c973596eade2fa75cdb7520422614": {
+      "file": "stable-win-x64-bd15f051d6b4a6fd3cddca2f9a1bb6c0139c973596eade2fa75cdb7520422614.patch",
+      "size": 6462,
+      "sha256": "27661845f2b342b372b7a809a4337b277c3373b45313ffc9eb574c6dd778b4e5"
     }
   }
 }
