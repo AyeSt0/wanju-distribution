@@ -1,14 +1,19 @@
-version: 1.8.4
+version: 1.8.5
 files:
-  - url: WanJu-Cut-Setup-1.8.4-x64.exe
-    sha512: CQsM3iiMiNBKgDouH8hkXS8WR6K6hQXbhiexTonEBv2JkvF8JbpzLn76ClklN8f1FJ3TWCAR3lMGZmBy+8L9NQ==
-    size: 339759423
-path: WanJu-Cut-Setup-1.8.4-x64.exe
-sha512: CQsM3iiMiNBKgDouH8hkXS8WR6K6hQXbhiexTonEBv2JkvF8JbpzLn76ClklN8f1FJ3TWCAR3lMGZmBy+8L9NQ==
-releaseDate: '2026-12-28T19:07:10.516Z'
+  - url: WanJu-Cut-Setup-1.8.5-x64.exe
+    sha512: D+bdregdMyotPYgdgTQL9mEJ88L0D0eNsQAVlLZAmCv7KLZE7qyLqD43kewM6JTs7QzcW+tivIlaoZGQwVxpMg==
+    size: 342854010
+path: WanJu-Cut-Setup-1.8.5-x64.exe
+sha512: D+bdregdMyotPYgdgTQL9mEJ88L0D0eNsQAVlLZAmCv7KLZE7qyLqD43kewM6JTs7QzcW+tivIlaoZGQwVxpMg==
+releaseDate: '2026-12-30T06:35:01.745Z'
 releaseNotes: |
-  ### 优化改进
-  - 完善安装器与自动更新的异常残留边界保护：原安装目录失效时提示运行完整安装包重装，避免静默安装重复副本，常规原地升级、工程目录安全保护与正常卸载体验保持稳定。
+  ### 新功能
+  - 新增本地离线 AI 人声修复：支持一键智能降噪、去削波、去风噪与去混响，提供 10 秒原声/修复 A/B 实时试听与后台无损 WAV 渲染，全流程纯本地运行。
+  - 新增本地视频防抖、背景模糊填充与检视器实时色彩示波器（波形图 / 分量图 / 矢量示波器 / 直方图），并在预览器新增画布圈选标记按钮（快捷键 R）。
+  - 新增 OpenTimelineIO（.otio）专业剪辑工程导出与时间线/片段标记精确落点，同时支持剪映草稿无损 MP4 封装导出。
+  - 新增时间线冻结帧（Shift+F）、音乐节拍点自动检测/清除、镜头自动切点分割、人声下自动闪避背景音乐、组合边缘统一裁切，以及原轨粘贴与成片末尾外粘贴。
+  - 桌面 AI 对话新增助手回复划词引用与评论（Ctrl+Enter 立即发送或挂载草稿并定位原文），并支持按项目隔离的本机加密未发送草稿持久化，切换会话或重启后自动恢复。
+  - 应用菜单与「设置 → 关于」新增「开源协议与致谢」弹窗，随包完整归档第三方开源组件声明与许可全文。
 
-  ### 问题修复
-  - 修复 Windows 安装器在手动移动或删除安装目录后因残留孤立注册表项锁死无法重装的问题，现可自动识别并清理失效注册表记录后顺利重新安装，绝不触碰已移走的目录与文件。
+  ### 优化改进
+  - 强化 Windows 渲染与导出稳定性：新增 NVENC 并发信号量、CUDA 硬件加速与断点续导恢复、内存压力感知预览自动暂停，并完善中文 GBK/ANSI 字幕自动编码识别。
